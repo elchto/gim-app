@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T07:41:19Z",
+ "updatedAt": "2026-11-28T16:50:08Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,34 +13,403 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 80,
+ "count": 78,
  "items": [
   {
-   "title": "Victorian election 2026 live updates: polls point to Coalition win over Labor in state election results – latest news",
-   "summary": "Follow live updates today and results tonight as Labor’s Ben Carroll and Liberal leader Jess Wilson seek victory in Victoria’s state election Victoria election live results: votes tracker, map and seat counts Victorian election 2026 guide: what you need to know Check the parties’ key promises and…",
-   "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-28T16:45:30Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+   "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-28T16:18:58Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+   "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should…",
+   "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
    "source": "The Guardian World",
-   "published": "2026-11-28T07:35:12Z",
+   "published": "2026-11-28T16:00:44Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
+   "summary": "Update to Crown Court Compendium comes after criticism of defence in Russell Brand’s trial Judges have been told they “should always” inform juries to disregard rape myths in trials, as the official guidance was strengthened after criticism of the defence in Russell Brand’s trial. The handbook for…",
+   "link": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
+   "source": "The Guardian World",
+   "published": "2026-11-28T16:00:43Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+   "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc…",
+   "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+   "source": "The Guardian Economics",
+   "published": "2026-11-28T16:00:43Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+   "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T15:59:08Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Mo Salah’s red bus blunder leaves players amused",
+   "summary": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T15:47:31Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
+   "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
+   "link": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T15:37:38Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-   "summary": "The trial targets the less common Bundibugyo strain behind the Ebola outbreak in neighbouring DRC.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T07:22:17Z",
-   "region": "Africa",
+   "title": "Protesters against gender-based violence denounce 149 femicides in France",
+   "summary": "Protesters against gender-based violence took to the streets of Paris on Saturday, flooding the capital with banners that denounced, among other things, the 149 reported femicides that took place in France this year. FRANCE 24 journalist Caroline Baum brings us more from the site ofthe…",
+   "link": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+   "source": "France 24",
+   "published": "2026-11-28T15:35:54Z",
+   "region": "Europe",
    "category": "news"
   },
   {
-   "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’",
-   "summary": "Israel is looking to data centres to boost its data processing, military strength and global clout.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
+   "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+   "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , nearly doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic…",
+   "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+   "source": "The Guardian World",
+   "published": "2026-11-28T15:29:52Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "US environmental agency says no rise in contamination after Iowa detonation",
+   "summary": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
+   "link": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-11-28T07:21:22Z",
+   "published": "2026-11-28T15:22:35Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+   "summary": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York City after severe storms brought heavy rain, winds and flooding that disrupted travel across the…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+   "source": "The Guardian World",
+   "published": "2026-11-28T15:20:13Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Being scammed is 'such a challenge to overcome'",
+   "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-28T15:05:00Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Violence erupts at anti-government protests in Albania",
+   "summary": "Violence erupts at anti-government protests in Albania",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T14:57:51Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
+   "summary": "One man due to be sentenced in January after pleading guilty to sexually assaulting 17-year-old girl Police investigating claims of widespread sexual abuse of children in Southampton have arrested more than 30 people. One man is due to be sentenced in January after pleading guilty to sexually…",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
+   "source": "The Guardian World",
+   "published": "2026-11-28T14:55:46Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Woman, 21, killed in car crash in Staffordshire after police pursuit",
+   "summary": "Staffordshire police reports itself to police watchdog after Seat Ibiza involved in collision with Vauxhall Astra A 21-year-old woman has been killed after the car she was travelling in crashed following a police pursuit. Staffordshire police said it had reported itself to the police watchdog, the…",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+   "source": "The Guardian World",
+   "published": "2026-11-28T14:52:33Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Albania police, protesters clash as thousands rally against the government",
+   "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
+   "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T14:50:01Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+   "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
+   "link": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+   "source": "France 24",
+   "published": "2026-11-28T14:35:57Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+   "summary": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\". The Friday night strike in Gaza City drew swift condemnation from the head of the UN's World Health…",
+   "link": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+   "source": "France 24",
+   "published": "2026-11-28T14:31:26Z",
    "region": "Middle East",
    "category": "conflict"
+  },
+  {
+   "title": "High-security prisoner used soap to escape despite being handcuffed and chained to officer",
+   "summary": "Exclusive: Inmate from HMP Manchester now back in custody after 13 hours on the run A prisoner from one of England and Wales’s most dysfunctional high-security jails is believed to have used soap to help escape from officers while visiting a hospital for treatment. The 36-year-old detained at HMP…",
+   "link": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
+   "source": "The Guardian World",
+   "published": "2026-11-28T14:22:04Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an…",
+   "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "source": "The Guardian World",
+   "published": "2026-11-28T14:11:53Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-28T14:10:01Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+   "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+   "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+   "source": "CNBC World",
+   "published": "2026-11-28T14:06:43Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "US regulators eye kratom as overdose deaths mount",
+   "summary": "Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drug The US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug hurting people is not the same as the…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
+   "source": "The Guardian World",
+   "published": "2026-11-28T14:00:41Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "France holds nationwide protests against violence towards women",
+   "summary": "Demonstrations condemning violence against women are drew thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists taking part. The marches come amid a broader wave of social unrest, with cost-of-living protests entering their seventh…",
+   "link": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+   "source": "France 24",
+   "published": "2026-11-28T14:00:25Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "AI data center boom strains construction labor across the U.S.",
+   "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+   "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+   "source": "CNBC World",
+   "published": "2026-11-28T14:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+   "summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
+   "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+   "source": "CNBC World",
+   "published": "2026-11-28T13:46:46Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+   "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+   "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T13:42:53Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Putin unveils new nuclear submarine",
+   "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T13:32:51Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+   "summary": "An Israeli strike killed two doctors who were working members of Doctors Without Borders in Gaza City on Friday night, drawing widespread condemnation, including from the UN's World Health Organization. Israeli military claims the pair were Hamas \"terrorists\".",
+   "link": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+   "source": "France 24",
+   "published": "2026-11-28T13:32:17Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+   "summary": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.",
+   "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T13:24:24Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+   "summary": "Azerbaijani opposition leader Ali Karimli has been in prison since November 2025. Authorities accuse him of attempting to seize power by force, but human rights groups say his prosecution is politically motivated.",
+   "link": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-28T12:52:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Ukraine's expertise comes in handy for international drone alliances",
+   "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.",
+   "link": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-28T12:52:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Marches planned in France amid alarming global statistics on women’s safety",
+   "summary": "Cynthia Illouz, founder of French-American News media @thewomensvoices, is our guest.",
+   "link": "https://www.france24.com/en/marches-planned-in-france-amid-alarming-global-statistics-on-women-s-safety",
+   "source": "France 24",
+   "published": "2026-11-28T12:39:59Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Credit rating agency S&P may downgrade France's credit rating",
+   "summary": "Credit rating agency S&P on Friday maintained France's A+ credit rating but lowered its outlook for the country to negative from stable, warning of a possible downgrade as the country struggles to bring down its budget deficit.",
+   "link": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
+   "source": "France 24",
+   "published": "2026-11-28T12:35:48Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Christmas market 'absolutely vital' for businesses",
+   "summary": "The Truro market began on 21 November.",
+   "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-28T12:09:09Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "AI data centers in space: Millions of satellites and so many unknowns",
+   "summary": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?",
+   "link": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-28T12:09:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Poundland closure 'big loss' for former mining town",
+   "summary": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
+   "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-28T12:07:08Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-28T11:35:34Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "source": "NPR World",
+   "published": "2026-11-28T11:32:37Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "As Spain votes, what could change for Europe?",
+   "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
+   "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-28T11:24:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+   "summary": "Doctors Without Borders (MSF) said Saturday an Israeli strike killed two staff members at a clinic in Gaza, with the Israeli army labelling the pair as Hamas \"terrorists\". Noga Tarnopolsky is live from Jerusalem.",
+   "link": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+   "source": "France 24",
+   "published": "2026-11-28T11:23:55Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-28T10:34:58Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+   "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-28T07:31:14Z",
+   "region": "Asia-Pacific",
+   "category": "news"
   },
   {
    "title": "Butcher blames costs for closure after 127 years",
@@ -52,15 +421,6 @@
    "category": "economy"
   },
   {
-   "title": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
-   "summary": "Russia shot down 1,200 drones targeting Moscow overnight, Russian authorities said Saturday. Both Russia and Ukraine have stepped up their attacks using projectiles in recent months, with Ukraine confirming on Friday it had downed a Russian jet-powered drone with laser technology for the first…",
-   "link": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
-   "source": "France 24",
-   "published": "2026-11-28T07:12:00Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "‘The key is pricing realistically’: how to sell your home in a falling market",
    "summary": "From small fixes such as decluttering to taking your property off the market for a break, there are ways to seal the deal Selling your home is always a big task, but when the headlines are telling you prices are falling, it can feel even more daunting. Average house prices in the UK fell by 1.2%…",
    "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
@@ -70,74 +430,11 @@
    "category": "economy"
   },
   {
-   "title": "Trump’s tariffs have become America’s new normal",
-   "summary": "Even a Democratic administration may struggle to reverse tariffs that help finance Trump's tax cuts.",
-   "link": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T06:57:19Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Mental health patients refusing NHS treatment over shared therapy notes",
-   "summary": "Exclusive: Uploading of intimate psychiatric information to wider medical records prompts some to shun support altogether Some psychiatric patients are refusing treatment over the NHS adding intimate details from therapy sessions to their medical notes, fuelling fears that breaching privacy is…",
-   "link": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared",
-   "source": "The Guardian World",
-   "published": "2026-11-28T06:47:29Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Taiwan holds local elections under Beijing's watchful gaze",
-   "summary": "Taiwan is electing local leaders across 22 cities and counties on Saturday amid accusations by Taiwanese authorities of attempts by China to interfere and sow distrust in the island-nation’s electoral system. Chinese authorities reject the allegations.",
-   "link": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
-   "source": "France 24",
-   "published": "2026-11-28T06:25:33Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Elon Musk can afford a little MAGA amnesia",
-   "summary": "His failed bet on the Republicans has done nothing to diminish the bipartisan appeal of his fortune.",
-   "link": "https://www.aljazeera.com/opinions/2026/11/28/elon-musk-can-afford-a-little-maga-amnesia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T06:25:24Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "Indian workers fill Germany's labor gaps but face hurdles and risks",
    "summary": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.",
    "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-11-28T06:12:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "US military cloud platform reportedly hacked as Pentagon insists systems are secure",
-   "summary": "Hackers reportedly breached the US Air Force's Cloud One platform late Friday, potentially exposing sensitive military data. The Pentagon did not specifically deny that the system had been accessed, but insists its networks remain secure amid an ongoing spate of cyber-related data incidents.",
-   "link": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
-   "source": "France 24",
-   "published": "2026-11-28T06:04:56Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
-   "summary": "Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’ A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels. He was let go last…",
-   "link": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
-   "source": "The Guardian World",
-   "published": "2026-11-28T06:00:34Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
-   "summary": "The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica They are a key ingredient in many Christmas dinners, but brussels sprouts appearing on diners’ plates this festive season are likely to be smaller than usual, after the hot, dry summer…",
-   "link": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
-   "source": "The Guardian World",
-   "published": "2026-11-28T06:00:34Z",
    "region": "Europe",
    "category": "news"
   },
@@ -160,60 +457,6 @@
    "category": "economy"
   },
   {
-   "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-   "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as…",
-   "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-   "source": "The Guardian World",
-   "published": "2026-11-28T05:00:30Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-   "summary": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through more than 11m death…",
-   "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
-   "source": "The Guardian World",
-   "published": "2026-11-28T05:00:30Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Behind India’s IIT dream: Student suicides and gaps in support",
-   "summary": "Rishikesh Kumar made it to IIT, but died months later in a suspected suicide, reviving questions about student support.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/behind-indias-iit-dream-student-suicides-and-gaps-in-support?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T04:59:50Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-   "summary": "Heavy rains affect 2,000 families in Peru's Piura and 47,000 people in Ecuador, where 34 deaths have been reported.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T04:57:32Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "UN chief frontrunner urged to speak out over Albanese detention",
-   "summary": "Albanese's detention poses a test for Costa Rica's candidate, Rebeca Grynspan, who has led the UN's recent straw poll.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T04:46:16Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-   "summary": "Analysts say that shifting tactics, names and geography challenge claims of win against Kashmir's separatist movement.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T04:30:16Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
    "title": "Eight killed in Peruvian military helicopter crash",
    "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
    "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
@@ -232,25 +475,7 @@
    "category": "news"
   },
   {
-   "title": "The split-second teamwork behind an F1 pit stop",
-   "summary": "Al Jazeera’s Joanna Gasiorowska stepped into the pit lane to find out just how hard it is to be in a F1 pit crew.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/the-split-second-teamwork-behind-an-f1-pit-stop?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T04:01:24Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-   "summary": "Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania Get our breaking news email , free app or daily news podcast The final weekend of Australia’s wettest spring on record for an El Niño year is delivering a deluge…",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-   "source": "The Guardian World",
-   "published": "2026-11-28T02:39:28Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Nigeria's 'ultimate hard man' who become an online meme",
+   "title": "Nigeria's acting legend who was loved across Africa and beyond",
    "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
    "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -259,103 +484,13 @@
    "category": "news"
   },
   {
-   "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-28T00:56:55Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-   "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-   "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-28T00:50:11Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-   "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-28T00:05:17Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Purse found of woman, 24, swept from California beach three weeks ago",
-   "summary": "Se Nah Park was overwhelmed by a wave at the notorious Panther Beach The purse of a 24-year-old who was swept into the ocean at a notorious California beach three weeks ago was found on Wednesday, as the west coast saw record high king tides. The Santa Cruz county sheriff’s office confirmed that Se…",
-   "link": "https://www.theguardian.com/us-news/2026/nov/27/purse-found-woman-california-beach-wave",
-   "source": "The Guardian World",
-   "published": "2026-11-27T23:43:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Schools in England must set aside time for pupils to read for pleasure",
-   "summary": "Education secretary expected to announce measures as part of proposed reforms to national curriculum Schools in England will have to allocate time for children to read for pleasure as part of Labour’s proposed reforms of the national curriculum. The education secretary, Lucy Powell, is expected to…",
-   "link": "https://www.theguardian.com/education/2026/nov/27/schools-in-england-must-set-aside-time-for-pupils-to-read-for-pleasure",
-   "source": "The Guardian World",
-   "published": "2026-11-27T23:34:55Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-   "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-   "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-27T23:02:35Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "S&P revises France's outlook from 'stable' to 'negative'",
-   "summary": "Rating agency S&P revised France’s outlook to \"negative\" from \"stable\" on Friday, citing growing budget pressures as weak economic growth and higher interest costs make it harder to reduce the deficit.",
-   "link": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
-   "source": "France 24",
-   "published": "2026-11-27T22:00:20Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-27T21:55:53Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Uganda to withdraw troops from DR Congo",
-   "summary": "First, Uganda is heading for the exit in eastern DR Congo. Kampala has announced the withdrawal of its troops from a key town in North Kivu, as relations with Kinshasa deteriorate following provocative comments from Uganda's army chief. Then, pregnant women are struggling to cope with extreme heat…",
-   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
-   "source": "France 24",
-   "published": "2026-11-27T21:44:29Z",
+   "title": "Sudan's lost generation: War is stealing the childhood of millions",
+   "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+   "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+   "source": "NPR World",
+   "published": "2026-11-27T22:54:53Z",
    "region": "Africa",
    "category": "conflict"
-  },
-  {
-   "title": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-   "summary": "⁠Ukraine ​made a Black Sea ceasefire offer ​to enable food exports and passed the details on to international allies, a senior Ukrainian official said Friday, adding that Kyiv was waiting for a response from Moscow. The announcement came a day after Russia attacked ​two foreign grain carriers near…",
-   "link": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-   "source": "France 24",
-   "published": "2026-11-27T21:09:12Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Spanish elections: 'Right-wing voters extremely mobilised, left-wing voters not mobilised enough'",
-   "summary": "“His main political platform is to say, I am not Sánchez, I am the opposite of Sánchez.” As Spain heads to the polls, what do Alberto Núñez Feijóo's campaign and political career tell us about the kind of prime minister he might become? Javier Carbonell, Policy Analyst at the European Politics and…",
-   "link": "https://www.france24.com/en/tv-shows/spotlight/20261127-spanish-elections-right-wing-voters-extremely-mobilised-left-wing-voters-not-mobilised-enough",
-   "source": "France 24",
-   "published": "2026-11-27T20:43:44Z",
-   "region": "Europe",
-   "category": "news"
   },
   {
    "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
@@ -364,33 +499,6 @@
    "source": "DW World",
    "published": "2026-11-27T20:43:00Z",
    "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "The End of Spain’s ‘Frankenstein’ Coalition? Presidential Plotting in Paris, Kushner & Kremlin Trap",
-   "summary": "Catch up with the World This Week with Gavin Lee. In just 45 minutes, make sense of seven extraordinary days in global affairs, as Gavin and his handpicked panel of four leading international correspondents unpack the stories shaping the world — and the questions behind the headlines. This week…",
-   "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261127-the-end-of-spain-s-frankenstein-coalition-presidential-plotting-in-paris-kushner-kremlin-trap",
-   "source": "France 24",
-   "published": "2026-11-27T20:14:37Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-   "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-   "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-27T20:06:31Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "The AI revolution: Will I lose my job?",
-   "summary": "Have you heard of FOBO? It stands for fear of being obsolete. So as AI spreads, is it going to impact women in the workforce more than men? And are we right to be fearful of becoming obsolete? The International Labour Organization has already found occupations dominated by women are nearly twice as…",
-   "link": "https://www.france24.com/en/tv-shows/the-51/20261127-the-ai-revolution-will-i-lose-my-job",
-   "source": "France 24",
-   "published": "2026-11-27T18:39:38Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -466,69 +574,6 @@
    "category": "economy"
   },
   {
-   "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-   "summary": "EU leaders failed to break a deadlock over the bloc’s budget, with talks set to resume in December as a key deadline looms.",
-   "link": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-   "source": "CNBC World",
-   "published": "2026-11-27T14:12:55Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "As Gambia gears up for election, can Barrow secure a third term?",
-   "summary": "President Adama Barrow is seeking a third term as Gambians vote on December 5. The election will test the opposition's appeal and the country's progress on democratic reform.",
-   "link": "https://www.dw.com/en/as-gambia-gears-up-for-election-can-barrow-secure-a-third-term/a-80076340?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T13:31:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
-   "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
-   "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T13:28:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Duterte's ICC trial: What is at stake for the Philippines?",
-   "summary": "Former Philippine President Rodrigo Duterte faces trial in The Hague over his deadly war on drugs. The proceedings could determine the political fortunes of a powerful dynasty. Victims' families hope to see justice.",
-   "link": "https://www.dw.com/en/duterte-s-icc-trial-what-is-at-stake-for-the-philippines/a-80075657?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T13:23:00Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles",
-   "summary": "The German arms maker vows a \"more prudent approch\" to forecast sales of tanks and ammunition.",
-   "link": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
-   "source": "CNBC World",
-   "published": "2026-11-27T13:08:07Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "In Iran, child marriage risks complicated by war",
-   "summary": "War, poverty and disrupted schooling could put more girls in Iran at risk of child marriage, rights advocates have warned.",
-   "link": "https://www.dw.com/en/in-iran-child-marriage-risks-complicated-by-war/a-80075473?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T13:06:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
-   "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "source": "CNBC World",
-   "published": "2026-11-27T13:00:42Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
    "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
    "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
@@ -580,24 +625,6 @@
    "source": "BBC Business",
    "published": "2026-11-27T06:11:32Z",
    "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "The food bank helping pet owners with rising bills",
-   "summary": "RSPCA hands out food, vet vouchers, cat litter and toys to pet owners struggling with bills.",
-   "link": "https://www.bbc.co.uk/news/articles/c623jgz7zmg8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-27T06:11:13Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-   "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-27T00:58:49Z",
-   "region": "Global",
    "category": "economy"
   },
   {
@@ -687,51 +714,6 @@
    "link": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
    "source": "The Guardian Economics",
    "published": "2026-11-25T19:25:57Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "German firms eye Africa as global trade shocks hit traditional markets",
-   "summary": "German businesses are optimistic about Africa, but Berlin's cautious approach to risk is holding them back from cashing in on the opportunities that their competitors from countries like the UAE and Turkey are seizing.",
-   "link": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-bus-2091-rdf",
-   "source": "DW Business",
-   "published": "2026-11-25T14:38:00Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "How American Thanksgiving took root — and evolved — in Liberia",
-   "summary": "The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation.",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
-   "source": "NPR World",
-   "published": "2026-11-25T14:14:34Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Army to detonate tons of lead azide after delays. And, Abrego Garcia leaves U.S.",
-   "summary": "Authorities have evacuated a 5-mile radius to prepare to dispose of thousands of pounds of lead azide. And, after a nearly two-year legal battle, Kilmar Abrego Garcia's has voluntarily left the U.S.",
-   "link": "https://www.npr.org/2026/11/25/g-s1-155493/up-first-newsletter-iowa-detonation-kilmar-abrego-garcia-nvidia-jensen-huang",
-   "source": "NPR World",
-   "published": "2026-11-25T12:18:09Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Republican wants FBI and CIA answers before questioning Nvidia chief",
-   "summary": "\"The public is rightly concerned,\" says the Republican lawmaker, who wants to know what the FBI and CIA knew about potential national security threats and whether Jensen Huang was warned.",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation",
-   "source": "NPR World",
-   "published": "2026-11-25T11:50:05Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "German auto workers on back foot as costs, competition bite",
-   "summary": "German auto workers profited during the industry's boom years, but are now increasingly being asked to trade past gains for future job security.",
-   "link": "https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-bus-2091-rdf",
-   "source": "DW Business",
-   "published": "2026-11-25T08:51:00Z",
    "region": "Europe",
    "category": "economy"
   }
