@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T13:18:46Z",
+ "updatedAt": "2026-11-29T21:43:52Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,200 +16,371 @@
  "count": 78,
  "items": [
   {
-   "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
-   "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the…",
-   "link": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+   "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
+   "summary": "PP and Vox expected to clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue…",
+   "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
    "source": "The Guardian World",
-   "published": "2026-11-29T13:00:11Z",
-   "region": "Global",
+   "published": "2026-11-29T21:36:12Z",
+   "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
-   "summary": "New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unit When New York City’s mayor, Zohran Mamdani, unveiled a plan to close the city’s infamous Rikers Island jail last week, he spent much time thanking scores of officials, administrators and…",
-   "link": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
-   "source": "The Guardian World",
-   "published": "2026-11-29T13:00:10Z",
-   "region": "Global",
+   "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+   "summary": "",
+   "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+   "source": "France 24",
+   "published": "2026-11-29T21:34:33Z",
+   "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Flames rise from burning ship near Strait of Hormuz",
-   "summary": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T21:25:49Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+   "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government…",
+   "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "source": "France 24",
+   "published": "2026-11-29T21:15:54Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Egypt football fans pay tribute to victims of road tragedy",
+   "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-11-29T12:55:00Z",
+   "published": "2026-11-29T21:13:20Z",
    "region": "Middle East",
    "category": "news"
   },
   {
-   "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-   "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+   "title": "Harry Styles fan injured after falling from balcony at concert",
+   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T21:00:57Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+   "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T20:55:32Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+   "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands, making it the seventh US bank failure of 2026…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+   "source": "The Guardian World",
+   "published": "2026-11-29T20:53:16Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Sweden’s outgoing PM moves closer to securing second term",
+   "summary": "Sweden’s outgoing conservative prime minister on Sunday took a major step towards forming a new four-party minority government after winning the political support from a kingmaker party. Lawmakers will vote on the country’s prime minister on Monday, nearly three months after the general elections…",
+   "link": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
+   "source": "France 24",
+   "published": "2026-11-29T20:50:13Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Spanish general election 2026: live results",
+   "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more…",
+   "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+   "source": "The Guardian World",
+   "published": "2026-11-29T20:49:00Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+   "summary": "Armen Georgian gives us his analysis.",
+   "link": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+   "source": "France 24",
+   "published": "2026-11-29T20:27:56Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Spain vote count under way in election that could see right unseat Sanchez",
+   "summary": "Sarah Morris is live from Madrid.",
+   "link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+   "source": "France 24",
+   "published": "2026-11-29T20:23:22Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Estonia - Closing the Russian Border: Fair or Folly?",
+   "summary": "Reports of chaotic scenes at the Russian border with Estonia, as queues of people line up to leave before the Tallinn closes the border in 72 hours. Estonia triggered the move after suspected Russian sabatage acts, including attempts to destroy an Estononia drone factory. Moscow, which denies the…",
+   "link": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
+   "source": "France 24",
+   "published": "2026-11-29T20:20:21Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+   "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T20:17:47Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+   "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T20:16:24Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "source": "CNBC World",
+   "published": "2026-11-29T20:10:34Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+   "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+   "source": "CNBC World",
+   "published": "2026-11-29T20:05:52Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Spain holds breath as polls close in vote on Sanchez era",
+   "summary": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations closed on the Spanish mainland ‌at 8 p.m.",
+   "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+   "source": "France 24",
+   "published": "2026-11-29T20:01:04Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Is AIPAC losing power in the US?",
+   "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
+   "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T20:00:00Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
+   "summary": "Renaud Foucart, Senior Lecturer in Economics at Lancaster University Management School, is our guest.",
+   "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
+   "source": "France 24",
+   "published": "2026-11-29T19:56:47Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+   "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+   "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+   "source": "CNBC World",
+   "published": "2026-11-29T19:55:37Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+   "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:34:45Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+   "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+   "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:34:45Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+   "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:32:45Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+   "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+   "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:30:23Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+   "summary": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when Downing Street has said it will bring forward legislation to strip Peter Mandelson of his peerage, after reports the government had shelved plans to remove his title. No 10 said it…",
+   "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
+   "source": "The Guardian World",
+   "published": "2026-11-29T19:25:47Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
+   "summary": "France held off a remarkable second-half comeback from South Africa to win the Nations Championships on Sunday. Les Bleus fought off the Springboks 40-34 in a nail-biting final of the inaugural tournament.",
+   "link": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
+   "source": "France 24",
+   "published": "2026-11-29T19:17:17Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+   "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+   "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-29T19:14:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+   "summary": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer Jilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation. The 1985 novel allegedly borrows from books by the champion…",
+   "link": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+   "source": "The Guardian World",
+   "published": "2026-11-29T18:47:11Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+   "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote on Tuesday, but…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+   "source": "The Guardian World",
+   "published": "2026-11-29T18:33:17Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Switzerland votes to ease strict restrictions on arms exports",
+   "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s traditional neutrality. In a referendum…",
+   "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+   "source": "The Guardian World",
+   "published": "2026-11-29T18:02:14Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+   "source": "The Guardian World",
+   "published": "2026-11-29T17:48:30Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T17:36:28Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+   "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm Creditors to troubled Thames Water are expected to offer the UK government a “golden share” in the utility, giving ministers influence over its future as part of a…",
+   "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+   "source": "The Guardian World",
+   "published": "2026-11-29T17:18:09Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Labour must go further in tackling child poverty, UK voters say",
+   "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds Most voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan. Polling of more than…",
+   "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+   "source": "The Guardian Economics",
+   "published": "2026-11-29T15:16:13Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+   "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-11-29T12:51:56Z",
+   "published": "2026-11-29T14:47:03Z",
    "region": "Middle East",
    "category": "news"
   },
   {
-   "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
-   "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T12:50:44Z",
+   "title": "Why solo dining is a rising self-care trend",
+   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-29T14:37:52Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
+   "summary": "2026 has been a year of political setbacks for the Kurds in their traditional areas of residence. Even in Iraq, they are now facing increasing pressure.",
+   "link": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-29T14:33:00Z",
    "region": "Middle East",
    "category": "news"
   },
   {
-   "title": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
-   "summary": "",
-   "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-   "source": "France 24",
-   "published": "2026-11-29T12:47:31Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Israel: Netanyahu-Einsenkot coalition talks have ended",
-   "summary": "Noga Tarnopolsky is live from Jerusalem.",
-   "link": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
-   "source": "France 24",
-   "published": "2026-11-29T12:30:40Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-   "summary": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national…",
-   "link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-   "source": "France 24",
-   "published": "2026-11-29T12:27:26Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-   "summary": "Likud leader Netanyahu, who is fighting for political survival, has offered to rotate top job with main rival Gadi Eisenkot has met Benjamin Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister…",
-   "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "source": "The Guardian World",
-   "published": "2026-11-29T12:23:02Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Spain votes in snap election: PM Sanchez fights to stay in power",
-   "summary": "Antonia Kerringan is live from Madrid.",
-   "link": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
-   "source": "France 24",
-   "published": "2026-11-29T12:21:58Z",
+   "title": "Switzerland votes to ease strict arms export rules",
+   "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T14:09:46Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-   "summary": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T12:16:59Z",
-   "region": "Asia-Pacific",
    "category": "conflict"
   },
   {
-   "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-   "summary": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport.The quake was centered off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey…",
-   "link": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
-   "source": "France 24",
-   "published": "2026-11-29T12:15:56Z",
+   "title": "Why are there so many systems for tracking inequality and deprivation?",
+   "summary": "President Donald Trump says US poverty is at a record low. Senator Bernie Sanders says it's a global disgrace. Statistics say they're both right. DW looks at how governments and global organizations track poverty.",
+   "link": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-29T13:51:00Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-   "summary": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T12:15:03Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-   "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T12:05:31Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
-   "summary": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances I’ll wrap up the blog there for now: Users of streaming services like Netflix, Amazon Prime and Disney+ may have to pay for the BBC licence fee – even if they don’t use the public broadcaster –…",
-   "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-11-29T12:02:57Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-   "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot A new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war” is led by a former Heritage Foundation…",
-   "link": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-   "source": "The Guardian World",
-   "published": "2026-11-29T12:00:09Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Are Britain’s railways becoming less safe?",
-   "summary": "After derailments, a rise in assaults and worrying summer heat, a regulator admits there are ‘lots of things that keep me awake’ One remarkable feat of transport systems is making passengers all but forget, whether crossing the air bridge for a flight or stepping through the sliding doors for a…",
-   "link": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
-   "source": "The Guardian World",
-   "published": "2026-11-29T12:00:08Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-   "summary": "Isabelle Defourny, President of MSF France, is live from Paris.",
-   "link": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-   "source": "France 24",
-   "published": "2026-11-29T11:54:58Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
-   "summary": "Clashes broke out Saturday between police and protesters in Albania's capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama in the latest of a long series of anti-government protests.",
-   "link": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
-   "source": "France 24",
-   "published": "2026-11-29T11:50:40Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-   "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T11:44:09Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Surprise top 3 in Ligue 1: Brest join PSG and Paris FC at the summit",
-   "summary": "Thanks to a goal from Ivorian defender Luck Zogbé, Stade Brestois secured a fine victory over Paris FC, climbing onto the podium in the process. Paris FC remain second behind PSG in an unprecedented league table. Today, league leaders PSG face Lorient. Paris Saint-Germain, decimated by injuries…",
-   "link": "https://www.france24.com/en/tv-shows/sports/20261129-surprise-top-3-in-ligue-1-brest-join-psg-and-paris-fc-at-the-summit",
-   "source": "France 24",
-   "published": "2026-11-29T11:43:06Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-   "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
-   "link": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T11:37:11Z",
+   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+   "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "source": "NPR World",
+   "published": "2026-11-29T11:46:08Z",
    "region": "Middle East",
    "category": "news"
   },
@@ -232,76 +403,22 @@
    "category": "economy"
   },
   {
-   "title": "Reconstruction: How America rewrote the end of slavery",
-   "summary": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
-   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T11:26:00Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
-   "summary": "Swiss voters cast their ballots Sunday on a referendum deciding whether the neutral country would ease restrictions on arms exports that currently prevent Switzerland from selling weapons to countries actively engaged in armed conflicts. An exit poll released shortly after voting finished suggested…",
-   "link": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
-   "source": "France 24",
-   "published": "2026-11-29T11:21:19Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-   "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a…",
-   "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-   "source": "The Guardian World",
-   "published": "2026-11-29T11:15:05Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Who will reap the riches of the AI Gilded Age?",
    "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial…",
    "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-   "source": "The Guardian World",
+   "source": "The Guardian Economics",
    "published": "2026-11-29T11:00:07Z",
    "region": "Global",
-   "category": "news"
+   "category": "economy"
   },
   {
-   "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-   "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m If the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was…",
-   "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-   "source": "The Guardian World",
-   "published": "2026-11-29T11:00:06Z",
+   "title": "The Beach Boys co-founder Mike Love dies aged 85",
+   "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T10:50:34Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-   "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T10:50:38Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
-   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-29T10:42:17Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-   "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "source": "CNBC World",
-   "published": "2026-11-29T09:49:53Z",
-   "region": "Europe",
-   "category": "economy"
   },
   {
    "title": "Spaniards vote in contentious election that could see far-right gains",
@@ -323,20 +440,11 @@
   },
   {
    "title": "Why Spain's election is so important",
-   "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+   "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
    "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-11-29T08:41:47Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Spaniards vote in general election with PM Sanchez in tight race",
-   "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T08:04:28Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -385,6 +493,15 @@
    "category": "economy"
   },
   {
+   "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+   "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+   "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T05:44:25Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
    "title": "Google halts 'illegal construction' of Belgian AI data centre",
    "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
    "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
@@ -392,51 +509,6 @@
    "published": "2026-11-29T02:28:05Z",
    "region": "Europe",
    "category": "news"
-  },
-  {
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T02:17:31Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-   "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-   "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T00:58:01Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Watch: Flight aborts landing at LAX due to earthquake",
-   "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-   "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T00:15:37Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-   "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T00:01:11Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-28T23:14:55Z",
-   "region": "Global",
-   "category": "conflict"
   },
   {
    "title": "Why Spain's upcoming election matters to the world",
@@ -481,15 +553,6 @@
    "source": "BBC Business",
    "published": "2026-11-28T15:05:00Z",
    "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-   "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-   "source": "CNBC World",
-   "published": "2026-11-28T14:34:51Z",
-   "region": "Middle East",
    "category": "economy"
   },
   {
@@ -601,15 +664,6 @@
    "category": "economy"
   },
   {
-   "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-   "summary": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-   "link": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-   "source": "CNBC World",
-   "published": "2026-11-28T06:00:01Z",
-   "region": "Africa",
-   "category": "economy"
-  },
-  {
    "title": "Sudan's lost generation: War is stealing the childhood of millions",
    "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
@@ -637,28 +691,10 @@
    "category": "news"
   },
   {
-   "title": "Divisions deepen between EU member states after tense budget summit",
-   "summary": "An EU leaders summit on the bloc's seven-year budget fell apart amid divisions over how to fund Ukraine. The budget proposal also includes a 3% tax on US tech companies, in a bid for the EU to generate additional funds.",
-   "link": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T16:51:00Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
-   "summary": "The tiny Vallarta mud turtle was only discovered in 2018. It's critically endangered with around 300 thought to live in the wild. Almost one tenth of that number were stashed in a traveler's luggage, bound in duct tape.",
-   "link": "https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T15:48:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
    "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.",
-   "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
+   "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-bus-2091-rdf",
+   "source": "DW Business",
    "published": "2026-11-27T14:20:00Z",
    "region": "Middle East",
    "category": "economy"
@@ -680,42 +716,6 @@
    "published": "2026-11-27T09:46:13Z",
    "region": "Global",
    "category": "news"
-  },
-  {
-   "title": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence",
-   "summary": "In a bitter Thanksgiving post, president seeks investigation after blue wave of Democrats unseated Republicans Donald Trump has alleged without evidence that economic figures published by the US federal government before this month’s midterm elections were “fake” and demanded an investigation after…",
-   "link": "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
-   "source": "The Guardian Economics",
-   "published": "2026-11-26T19:41:37Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "David Collard obituary",
-   "summary": "My friend and colleague David Collard, who has died aged 89, was an economist of unusual breadth: a theorist steeped in the history of ideas who never accepted that people act from self-interest alone. Based at the University of Bath for nearly 25 years, he joined as professor of economics in 1978…",
-   "link": "https://www.theguardian.com/education/2026/nov/26/david-collard-obituary",
-   "source": "The Guardian Economics",
-   "published": "2026-11-26T17:59:13Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-   "summary": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU’s biggest countries Spain’s Pablo Hernández de Cos has been chosen as the next president of the European Central Bank, to succeed Christine Lagarde, after winning support from the EU’s biggest countries…",
-   "link": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-   "source": "The Guardian Economics",
-   "published": "2026-11-26T17:50:54Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "EU-Indonesia trade deal opens new markets, but challenges remain",
-   "summary": "The agreement offers new export and investment opportunities for Jakarta and Brussels. But can Indonesia turn Europe's growing interest in its markets and critical minerals into sustainable gains at home?",
-   "link": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
-   "source": "DW Business",
-   "published": "2026-11-26T13:41:00Z",
-   "region": "Europe",
-   "category": "economy"
   }
  ]
 }
