@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T03:23:58Z",
+ "updatedAt": "2026-11-30T15:19:44Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,320 +13,275 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 77,
+ "count": 76,
  "items": [
   {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– business live",
+   "summary": "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market. The Company notes two fraudulent announcements published today, 30 November 2026…",
+   "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-11-30T15:17:44Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-30T15:11:54Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Burnham tells liaison committee cyber-attack on DWP was ‘enabled by AI’ – UK politics live",
+   "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Downing Street said…",
+   "link": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-11-30T15:10:07Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+   "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+   "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
    "source": "CNBC World",
-   "published": "2026-11-30T03:20:02Z",
+   "published": "2026-11-30T15:09:23Z",
    "region": "Asia-Pacific",
    "category": "economy"
   },
   {
-   "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-   "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-   "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first…",
+   "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-11-30T15:08:01Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Treasury yields rise on final November trading day as markets await jobs data",
+   "summary": "Yields were higher as investors geared up for a busy week of domestic economic data releases.",
+   "link": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
    "source": "CNBC World",
-   "published": "2026-11-30T03:13:41Z",
+   "published": "2026-11-30T15:07:49Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Two admit breaking into William and Catherine’s Norfolk home and stealing cufflinks",
+   "summary": "Mirgen Doku and Arilen Ndoci, who scaled drainpipe at Anmer Hall, said in court they were ‘so sorry’ Two men have apologised and asked for “forgiveness” after admitting to breaking into the Prince and Princess of Wales’s country mansion in Norfolk and stealing six pairs of cufflinks and a clock…",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/30/two-admit-breaking-into-william-and-catherine-norfolk-home-anmer-hall",
+   "source": "The Guardian World",
+   "published": "2026-11-30T15:05:08Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+   "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress. I…",
+   "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+   "source": "The Guardian World",
+   "published": "2026-11-30T15:01:14Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "New California commissioner has bold plan for state-run wildfire insurance",
+   "summary": "Jane Kim’s election could transform how California insures homes against increasingly devastating wildfires The ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a big transformation of how the state insures homes against…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+   "source": "The Guardian World",
+   "published": "2026-11-30T15:00:56Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+   "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "source": "CNBC World",
+   "published": "2026-11-30T15:00:21Z",
    "region": "Americas",
    "category": "economy"
   },
   {
-   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-   "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
-   "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-   "source": "CNBC World",
-   "published": "2026-11-30T02:49:12Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "China's factory activity contracts for a second month in November as economy falters",
-   "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
-   "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-   "source": "CNBC World",
-   "published": "2026-11-30T02:47:28Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Kim Jong Un to visit China, says state media",
-   "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-30T02:41:45Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
-   "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-   "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-30T02:40:09Z",
+   "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
+   "summary": "⁠Spain's caretaker ​Prime Minister Pedro Sanchez stepped down on Monday as ​secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a ​televised address. \"Today, ‌I am taking the first ⁠step so that this great party, this…",
+   "link": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
+   "source": "France 24",
+   "published": "2026-11-30T14:53:54Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Paris court to rule on Nicolas Sarkozy’s appeal in Libyan campaign funding case",
-   "summary": "A Paris court will rule Monday on former French President Nicolas Sarkozy’s appeal in a case over alleged Libyan financing for his 2007 presidential election campaign. Sarkozy, who denies wrongdoing, spent 20 days in jail last year before being released pending appeal. He served as president from…",
-   "link": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
-   "source": "France 24",
-   "published": "2026-11-30T02:38:26Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-   "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-   "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-   "source": "CNBC World",
-   "published": "2026-11-30T02:34:00Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
-   "title": "North Korean leader Kim Jong Un to visit China, says state media",
-   "summary": "North Korean leader Kim Jong Un will visit China at President Xi Jinping’s invitation, state media in both countries said on Monday, without giving a date. The trip, Kim’s seventh since taking office in 2011, is expected to focus on expanding cooperation and follows his visit to China last month.",
-   "link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-   "source": "France 24",
-   "published": "2026-11-30T02:28:04Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
-   "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily news podcast Snowy Hydro warned the federal government of “significant pressure” on the already blown-out cost of its…",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
-   "source": "The Guardian World",
-   "published": "2026-11-30T02:26:21Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-   "summary": "Spain’s conservative leader Alberto Nunez Feijoo hailed “sweeping change” on Sunday after his Popular Party and the far right won a clear parliamentary majority in a snap election, ending Socialist Prime Minister Pedro Sanchez’s eight-year rule. Anger over the cost of living had eroded support for…",
-   "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
-   "source": "France 24",
-   "published": "2026-11-30T02:13:04Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-   "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a…",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
-   "source": "The Guardian World",
-   "published": "2026-11-30T02:06:10Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Israel to seek death penalty for Palestinian in first case under new law",
-   "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-   "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
+   "summary": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.",
+   "link": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-11-30T02:04:11Z",
-   "region": "Middle East",
+   "published": "2026-11-30T14:50:50Z",
+   "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-   "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-   "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-30T02:00:50Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "ICE agent drags man out of shop, sprays people trying to intervene",
-   "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T01:55:24Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-   "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment…",
-   "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+   "title": "Victims’ commissioner joins calls for Channel 4 not to air Huw Edwards documentary",
+   "summary": "Claire Waxman echos former minister Jess Phillips in saying focus of programme must be on survivors Channel 4 should not air its documentary on the child sexual abuse offender and former BBC news presenter Huw Edwards unless the focus is squarely on survivors, the victims’ commissioner for England…",
+   "link": "https://www.theguardian.com/media/2026/nov/30/sex-offenders-huw-edwards-interviews-jess-phillips-observer-channel-4",
    "source": "The Guardian World",
-   "published": "2026-11-30T01:47:56Z",
+   "published": "2026-11-30T14:47:56Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-   "summary": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T01:39:59Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Live: Israel approves 'initial pilot' deployment of Gaza stabilisation force",
-   "summary": "Israel's caretaker government on Sunday approved the initial deployment of a multinational ​force to Gaza, but under a narrower mandate than the one set out in a United Nations Security Council resolution a year ago authorising its creation. Follow our liveblog for the latest updates.",
-   "link": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
-   "source": "France 24",
-   "published": "2026-11-30T01:34:53Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-   "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
-   "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T00:47:55Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
-   "summary": "Two Chinese astronauts and a Pakistani astronaut returned to Earth on Monday after the first mission to China’s space station to include a foreign national. The Shenzhou 23 capsule landed in China’s Inner Mongolia region, and all three crew members were in good physical condition, China’s state…",
-   "link": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
-   "source": "France 24",
-   "published": "2026-11-30T00:46:32Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
-   "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Former Liberal party executive Colleen Harkin has been…",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+   "title": "Scottish Mortgage manager warns over ‘fraudulent’ claims it is in liquidation",
+   "summary": "Baillie Gifford, manager of FTSE 100 investment trust, says it will take legal action over statements made online Business live – latest updates The manager of Scottish Mortgage Investment Trust has warned that two announcements published suggesting it had been put into compulsory liquidation were…",
+   "link": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
    "source": "The Guardian World",
-   "published": "2026-11-30T00:34:39Z",
+   "published": "2026-11-30T14:47:56Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
-   "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
-   "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T00:29:00Z",
+   "title": "Vox party vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+   "summary": "Far-right party’s leader cites national priority and remigration policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Europe live – latest updates Spain’s…",
+   "link": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+   "source": "The Guardian World",
+   "published": "2026-11-30T14:44:46Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+   "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "source": "CNBC World",
+   "published": "2026-11-30T14:40:45Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Pregnant New Mexico prisoner escaped custody and spent four days on the run before capture",
+   "summary": "Authorities say Rebecca Taylor, 26, was incarcerated and stole prison transport vehicle after a prenatal appointment A New Mexico woman who is pregnant and incarcerated managed to steal a prison transport vehicle after a prenatal appointment and spend four days on the run before being captured on…",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape",
+   "source": "The Guardian World",
+   "published": "2026-11-30T14:39:36Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
-   "summary": "Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies Get our breaking news email , free app or daily news podcast Beau Lamarre-Condon’s mother visited him in jail more than 80 times, speaking with him…",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-11-30T00:27:21Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
-   "summary": "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’ A Harry Styles fan has been hospitalised with multiple injuries after she fell from a balcony at the singer’s concert in Melbourne . Footage taken at the end of the show at…",
-   "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
-   "source": "The Guardian World",
-   "published": "2026-11-30T00:17:27Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-   "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T00:14:34Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "How Gambian women turn plastic waste into livelihoods",
-   "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
-   "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T00:11:05Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
-   "summary": "After eight years at the helm of minority governments, Spain's great political survivor finally conceded defeat in a general election on Sunday after failing to hold off a challenge from the right and far right. Pedro Sanchez's defeat strips the European left of one of its last leaders; an…",
-   "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+   "title": "'In Plural Form': Bravinsan's Tamil-language love letter to his roots",
+   "summary": "In this arts24 music show, Jennifer Ben Brahim chats with multi-cultural and multi-hyphenate artist Bravinsan. The composer, pianist, producer and songwriter blends neoclassical and electronic influences with the atmospheric textures of film and television scores; something he knows all too well…",
+   "link": "https://www.france24.com/en/tv-shows/arts24/20261130-in-plural-form-bravinsan-s-tamil-language-love-letter-to-his-roots",
    "source": "France 24",
-   "published": "2026-11-30T00:02:36Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-   "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
-   "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T00:02:34Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-30T00:02:13Z",
+   "published": "2026-11-30T14:33:00Z",
    "region": "Global",
-   "category": "economy"
+   "category": "news"
   },
   {
-   "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-   "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-   "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+   "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-11-30T00:01:40Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "What's a tax code? And why you should check yours",
-   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-30T00:01:31Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
-   "summary": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’ Children as young as five will be taught to create digital content and spot misinformation in news sources as part of the government’s plans to weave media literacy and…",
-   "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
-   "source": "The Guardian World",
-   "published": "2026-11-30T00:01:22Z",
+   "published": "2026-11-30T14:28:39Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Triumph of the right in Spain will send shockwaves across Europe",
-   "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states Spain’s rightwing parties win majority, ending Sánchez era People across Spain turned up in record numbers to vote on Sunday, setting the stage for the far right to enter government for…",
-   "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
-   "source": "The Guardian World",
-   "published": "2026-11-30T00:00:22Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Iran war live: Tehran says no progress in US talks; ISF to enter Gaza",
-   "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-30T00:00:00Z",
-   "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
-   "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
-   "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-11-29T23:47:35Z",
+   "title": "🔴 Paris appeals court upholds former president Sarkozy's five-year sentence over seeking Libya financing",
+   "summary": "",
+   "link": "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case",
+   "source": "France 24",
+   "published": "2026-11-30T14:14:21Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
+   "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his \"war on drugs\". France 24's Fernande Van Tets has the latest from The Hague.",
+   "link": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
+   "source": "France 24",
+   "published": "2026-11-30T14:05:25Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Paris appeals court upholds Sarkozy's conspiracy conviction",
+   "summary": "A Paris appeals court on Monday upheld former French President Nicolas ​Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya, but found him not guilty of corruption due to presidential immunity at the time. While presiding ​judge Olivier ‌Géron ruled out…",
+   "link": "https://www.france24.com/en/video/20261130-paris-appeals-court-upholds-sarkozy-s-conspiracy-conviction",
+   "source": "France 24",
+   "published": "2026-11-30T14:03:56Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Spain's left ‘utterly distraught’ as far right poised to enter government",
+   "summary": "France 24's Antonia Kerrigan reports from Madrid following the victory by right-wing and far-right parties in the country's election. She says that Socialist Party supporters were left \"utterly distraught\" by the defeat as it will see the far-right return to power for the first time since Franco's…",
+   "link": "https://www.france24.com/en/video/20261130-spain-s-left-utterly-distraught-as-far-right-set-to-return-to-power",
+   "source": "France 24",
+   "published": "2026-11-30T14:02:13Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+   "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+   "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T14:00:16Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
+   "summary": "Gadi Eisenkot, leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former…",
+   "link": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
+   "source": "France 24",
+   "published": "2026-11-30T13:59:17Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+   "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:57:58Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Wilson Ngoni: 'Painting is my way of showing the world how beautiful Botswana is'",
+   "summary": "A painter who's been described as Botswana's best-known contemporary artist and even the Botswana Picasso has told FRANCE 24 that art is his way of showing the world how beautiful his country is. Wilson Ngoni is in France for a residency at La Halle Tropisme in Montpellier. He says painting is his…",
+   "link": "https://www.france24.com/en/tv-shows/perspective/20261130-wilson-ngoni-painting-is-my-way-of-showing-the-world-how-beautiful-botswana-is",
+   "source": "France 24",
+   "published": "2026-11-30T13:55:56Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
+   "summary": "Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.",
+   "link": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:44:06Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+   "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+   "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "source": "CNBC World",
+   "published": "2026-11-30T13:39:19Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Why North Korea expelled Switzerland's diplomats",
+   "summary": "Switzerland reopened its mission in Pyongyang only last month. So why did North Korea suddenly order its diplomats out? The answer lies in sanctions, Ukrainian children and ties with Russia.",
+   "link": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-30T13:39:00Z",
    "region": "Europe",
    "category": "news"
   },
@@ -335,36 +290,243 @@
    "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
    "source": "CNBC World",
-   "published": "2026-11-29T23:43:42Z",
+   "published": "2026-11-30T13:35:59Z",
    "region": "Middle East",
    "category": "economy"
   },
   {
-   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-   "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+   "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:33:30Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "French appeal court confirms Sarkozy’s 5-year sentence in Libya funds case",
+   "summary": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:32:07Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
+   "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-30T13:27:48Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+   "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:22:22Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Ex-Philippine President Duterte pleads not guilty in ICC trial",
+   "summary": "Former Philippine President Rodrigo Duterte has pleaded not guilty to three counts of murder or attempted murder.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:10:52Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+   "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "source": "CNBC World",
+   "published": "2026-11-30T13:10:12Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+   "summary": "Spain’s outgoing Prime Minister Pedro Sanchez has resigned as leader of the Socialist Party after their election defeat.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:10:03Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat",
+   "summary": "Left-wing leader hopes party 'can rise to its feet once again' as he declines to take up his Senate seat.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T13:00:09Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-11-29T23:19:35Z",
+   "published": "2026-11-30T12:45:13Z",
+   "region": "Africa",
+   "category": "economy"
+  },
+  {
+   "title": "Africa's HIV fight crumbles as US funding cuts bite",
+   "summary": "As people mark World AIDS Day on December 1, concerns about Africa's response to HIV are growing. US aid cuts are causing prevention services and testing to collapse. Can African countries close the financing gap?",
+   "link": "https://www.dw.com/en/africa-s-hiv-fight-crumbles-as-us-funding-cuts-bite/a-80095832?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-30T12:45:00Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
+   "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
+   "link": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
+   "source": "DW Business",
+   "published": "2026-11-30T12:35:00Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+   "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+   "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+   "source": "CNBC World",
+   "published": "2026-11-30T12:22:25Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+   "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+   "source": "NPR World",
+   "published": "2026-11-30T12:20:11Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+   "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T12:15:33Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Russian tourist killed in South Africa hippo attack",
+   "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+   "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T12:09:09Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-30T11:56:56Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+   "summary": "Jensen Huang prepares to face a series of congressional hearings.",
+   "link": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+   "source": "CNBC World",
+   "published": "2026-11-30T11:54:51Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Why Senegal's president is threatening to dissolve parliament",
+   "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+   "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T11:35:34Z",
+   "region": "Africa",
+   "category": "economy"
+  },
+  {
+   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+   "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T10:37:42Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T10:17:10Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-30T10:13:20Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Modi revives bill to dramatically redraw India's political map",
+   "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T10:07:27Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+   "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+   "source": "NPR World",
+   "published": "2026-11-30T10:00:00Z",
    "region": "Asia-Pacific",
    "category": "conflict"
   },
   {
-   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-   "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-   "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "source": "CNBC World",
-   "published": "2026-11-29T23:03:44Z",
+   "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+   "summary": "It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.",
+   "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-11-30T09:54:00Z",
    "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Are you paying too much tax? Here's how to check",
+   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-11-30T09:33:20Z",
+   "region": "Global",
    "category": "economy"
   },
   {
-   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-   "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "source": "CNBC World",
-   "published": "2026-11-29T22:26:45Z",
-   "region": "Europe",
-   "category": "economy"
+   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+   "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+   "source": "NPR World",
+   "published": "2026-11-30T08:40:34Z",
+   "region": "Asia-Pacific",
+   "category": "news"
   },
   {
    "title": "Spain's conservative party wins, but will need far-right to govern",
@@ -394,74 +556,11 @@
    "category": "conflict"
   },
   {
-   "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-   "source": "France 24",
-   "published": "2026-11-29T21:34:33Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T21:25:49Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-   "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government…",
-   "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-   "source": "France 24",
-   "published": "2026-11-29T21:15:54Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Harry Styles fan injured after falling from balcony at concert",
-   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-   "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T21:00:57Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Sweden’s outgoing PM moves closer to securing second term",
-   "summary": "Sweden’s outgoing conservative prime minister on Sunday took a major step towards forming a new four-party minority government after winning the political support from a kingmaker party. Lawmakers will vote on the country’s prime minister on Monday, nearly three months after the general elections…",
-   "link": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
-   "source": "France 24",
-   "published": "2026-11-29T20:50:13Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-   "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-   "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-   "source": "CNBC World",
-   "published": "2026-11-29T19:55:37Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
    "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
    "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-11-29T19:14:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T17:36:28Z",
    "region": "Europe",
    "category": "news"
   },
@@ -472,24 +571,6 @@
    "source": "The Guardian Economics",
    "published": "2026-11-29T15:16:13Z",
    "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-   "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-11-29T14:47:03Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Why solo dining is a rising self-care trend",
-   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-29T14:37:52Z",
-   "region": "Global",
    "category": "economy"
   },
   {
@@ -511,9 +592,9 @@
    "category": "news"
   },
   {
-   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-   "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+   "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
    "source": "NPR World",
    "published": "2026-11-29T11:46:08Z",
    "region": "Middle East",
@@ -556,60 +637,6 @@
    "category": "conflict"
   },
   {
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-29T08:54:20Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Independent shops pin hopes on Christmas events",
-   "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
-   "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-29T07:36:49Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "How to cut the cost of Christmas, from dinners to days out",
-   "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-   "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-29T07:08:06Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "What do people think of Translink's off-peak discount ending?",
-   "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
-   "link": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-11-29T06:50:21Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Why Spain's upcoming election matters to the world",
-   "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-   "source": "NPR World",
-   "published": "2026-11-28T22:31:17Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-   "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-   "source": "NPR World",
-   "published": "2026-11-28T22:24:42Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
    "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
    "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc…",
    "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
@@ -646,24 +673,6 @@
    "category": "news"
   },
   {
-   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-   "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-   "source": "NPR World",
-   "published": "2026-11-28T11:32:37Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "As Spain votes, what could change for Europe?",
-   "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
-   "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-28T11:24:00Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "‘The key is pricing realistically’: how to sell your home in a falling market",
    "summary": "From small fixes such as decluttering to taking your property off the market for a break, there are ways to seal the deal Selling your home is always a big task, but when the headlines are telling you prices are falling, it can feel even more daunting. Average house prices in the UK fell by 1.2%…",
    "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
@@ -675,11 +684,11 @@
   {
    "title": "Indian workers fill Germany's labor gaps but face hurdles and risks",
    "summary": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.",
-   "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
+   "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-bus-2091-rdf",
+   "source": "DW Business",
    "published": "2026-11-28T06:12:00Z",
    "region": "Europe",
-   "category": "news"
+   "category": "economy"
   },
   {
    "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
@@ -688,24 +697,6 @@
    "source": "The Guardian Economics",
    "published": "2026-11-27T22:10:08Z",
    "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
-   "summary": "Quebec's government passed Bill 21 to ban religious symbols for public servants, arguing it was necessary to protect its secularist society. Critics argue the bill weakens legal protections for fundamental rights.",
-   "link": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-11-27T20:43:00Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-   "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.",
-   "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-bus-2091-rdf",
-   "source": "DW Business",
-   "published": "2026-11-27T14:20:00Z",
-   "region": "Middle East",
    "category": "economy"
   }
  ]
