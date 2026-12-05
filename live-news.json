@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:28:39Z",
+ "updatedAt": "2026-12-05T04:18:18Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,39 +16,273 @@
  "count": 80,
  "items": [
   {
+   "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
+   "summary": "At least two Australians are among the hostages seized at a Canadian-run mining project in Pakistan, while two other captives appear to be South African.",
+   "link": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-05T04:04:00Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+   "summary": "Transcript shows Jensen Huang said 'I don't recall' and 'I don’t know' at least 200 times during closed-door testimony.",
+   "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T03:48:59Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-04T22:26:29Z",
+   "published": "2026-12-05T03:48:08Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-   "source": "CNBC World",
-   "published": "2026-12-04T22:26:22Z",
+   "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+   "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
+   "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T03:10:28Z",
    "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+   "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T03:04:37Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
+   "summary": "This blog is now closed. Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-05T03:01:07Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump strongly defends war with Iran even after midterms drubbing",
+   "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue wave Donald Trump vigorously defend the war with Iran during remarks at the Reagan National Defense Forum on Friday, even as his party’s midterm drubbing shone a light into voters’ deep…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+   "source": "The Guardian World",
+   "published": "2026-12-05T02:37:29Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T02:34:15Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+   "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned…",
+   "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+   "source": "The Guardian World",
+   "published": "2026-12-05T02:32:25Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "ICC hears testimony linking ex-Philippines president to death squads",
+   "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T02:27:54Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+   "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+   "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T02:14:48Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-05T02:08:26Z",
+   "region": "Americas",
    "category": "economy"
+  },
+  {
+   "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "summary": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strange Fruit. The 1939 protest anthem…",
+   "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+   "source": "The Guardian World",
+   "published": "2026-12-05T02:04:44Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T02:00:24Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+   "summary": "Detainees at eight US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in two separate facilities announced a hunger strike recently, raising the number of Immigration and Customs Enforcement ( ICE ) detention centers that experienced…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
+   "source": "The Guardian World",
+   "published": "2026-12-05T01:45:52Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+   "summary": "President calls actor ‘amazing man’ days after airport in southern California voted to drop name over racist remarks Donald Trump signed an executive order renaming a national forest and a mountain peak in California after John Wayne after Orange county stripped the actor’s name from its airport…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+   "source": "The Guardian World",
+   "published": "2026-12-05T01:37:51Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-05T01:32:28Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Second US judge blocks Trump's plan to build giant arch",
+   "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+   "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T01:32:05Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+   "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+   "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T01:21:19Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+   "summary": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
+   "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-05T00:33:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+   "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to “relentless press intrusion” and “constant attacks” aimed at “undermining” the party. In…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+   "source": "The Guardian World",
+   "published": "2026-12-05T00:11:21Z",
+   "region": "Europe",
+   "category": "conflict"
   },
   {
    "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
    "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
    "source": "CNBC World",
-   "published": "2026-12-04T22:22:46Z",
+   "published": "2026-12-05T00:09:30Z",
    "region": "Global",
    "category": "economy"
   },
   {
-   "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-   "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the…",
-   "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+   "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+   "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T00:00:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Russia: What really happened at the nuclear research center blast?",
+   "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
+   "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-04T23:59:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+   "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+   "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-04T23:47:16Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+   "summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-04T23:45:38Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+   "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their scheme, marking the end of a “historic injustice” after decades of campaigning. The…",
+   "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
    "source": "The Guardian World",
-   "published": "2026-12-04T22:13:48Z",
+   "published": "2026-12-04T23:38:44Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "source": "CNBC World",
+   "published": "2026-12-04T22:51:45Z",
    "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "source": "CNBC World",
+   "published": "2026-12-04T22:49:55Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, & Beijing’s ‘Dictator Diplomacy’",
+   "summary": "Welcome to the World This Week with Gavin Lee. In a week where another European border closes with Russia and Moscow summons the French and British ambasadors; President Macron assesses his presidency and his one regret; Spain’s new leader in waiting outlines his plans for a new era, if the radical…",
+   "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy",
+   "source": "France 24",
+   "published": "2026-12-04T22:36:44Z",
+   "region": "Europe",
    "category": "news"
   },
   {
@@ -61,6 +295,15 @@
    "category": "economy"
   },
   {
+   "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
+   "summary": "First, Ethiopian lawmakers change the country's 1995 constitution - moving from a parliamentary system to presidential one - permitting PM Abiy Ahmed to remain in power as the country's first president. Then, Ugandan human rights activist Praise Aloikin Opoloje remains missing. 10 days since she…",
+   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
+   "source": "France 24",
+   "published": "2026-12-04T22:03:42Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
    "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
@@ -70,57 +313,12 @@
    "category": "economy"
   },
   {
-   "title": "New York City chef dies after being beaten by teens in subway station",
-   "summary": "Three teenagers have been charged with attempted murder after attacking Jacky Jie Cai Liang, a Chinese immigrant, on a train platform in Brooklyn A 42-year-old Brooklyn chef has reportedly died after New York City police say he was beaten by teenagers inside a Sunset Park subway station. Jacky Jie…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
-   "source": "The Guardian World",
-   "published": "2026-12-04T22:02:42Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
    "title": "Trump posthumously pardons jazz legend Billie Holiday",
    "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-12-04T21:55:57Z",
    "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-   "summary": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-04T21:54:28Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-   "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:50:58Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-   "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:35:44Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Daughter of Uzbekistan’s president elected governing party leader",
-   "summary": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
-   "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:33:05Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -133,33 +331,6 @@
    "category": "news"
   },
   {
-   "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-   "summary": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
-   "link": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:31:42Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump says he ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
-   "summary": "President gave no indication on whether he would sign the measure, which passed in Congress and would allow challenges to DoJ withholding the records Donald Trump on Friday said he would look at the measure passed by ⁠Congress to force the release ⁠of more files ​related to the late convicted sex…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
-   "source": "The Guardian World",
-   "published": "2026-12-04T21:31:20Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-   "summary": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:30:18Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
@@ -167,15 +338,6 @@
    "published": "2026-12-04T21:28:07Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-   "summary": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
-   "link": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:27:47Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Business leaders warn AI boom could be leaving Black Americans behind",
@@ -203,60 +365,6 @@
    "published": "2026-12-04T21:14:42Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-04T21:13:36Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Colombia arrests three linked to bombing attacks on media outlets",
-   "summary": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-   "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:12:19Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
-   "summary": "Detainees at eight US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in two separate facilities announced a hunger strike recently, raising the number of Immigration and Customs Enforcement ( ICE ) detention centers that experienced…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
-   "source": "The Guardian World",
-   "published": "2026-12-04T21:11:25Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-   "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:05:05Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-   "summary": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
-   "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-04T21:04:24Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-04T21:00:52Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
@@ -331,42 +439,6 @@
    "category": "conflict"
   },
   {
-   "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-   "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity College’s Old…",
-   "link": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-   "source": "The Guardian World",
-   "published": "2026-12-04T19:14:04Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-04T19:02:19Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-   "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone…",
-   "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-   "source": "The Guardian World",
-   "published": "2026-12-04T18:49:14Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-   "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans…",
-   "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-   "source": "The Guardian World",
-   "published": "2026-12-04T18:38:47Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "Crete: Protests as more and more refugees arrive from Libya",
    "summary": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
    "link": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf",
@@ -439,15 +511,6 @@
    "category": "economy"
   },
   {
-   "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-   "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-   "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-   "source": "CNBC World",
-   "published": "2026-12-04T16:50:00Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "Photo reveals Starlink equipment in the ranks of Iran’s Revolutionary Guards",
    "summary": "Iran’s Islamic Revolutionary Guard Corps (IRGC) is using Starlink terminals within its military ranks, FRANCE 24 can confirm, based on a photograph published by Iranian social media accounts close to the IRGC. The image challenges recent denials by Elon Musk’s Starlink of reports of Iranian…",
    "link": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
@@ -484,24 +547,6 @@
    "category": "conflict"
   },
   {
-   "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-   "summary": "Russia's Foreign Ministry on Friday summoned the ambassadors of the U.K. and France over what Moscow claims is a transcript — branded as bogus by Western officials — of a compromising conversation between the countries' leaders about prolonging the war in Ukraine. The British and French governments…",
-   "link": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-   "source": "France 24",
-   "published": "2026-12-04T16:30:03Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
-   "summary": "The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her side. Wangi, a 26-year-old martial arts fighter, was killed Oct. 23 in a shooting that left seven people wounded…",
-   "link": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
-   "source": "France 24",
-   "published": "2026-12-04T16:28:06Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
    "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
@@ -520,29 +565,11 @@
    "category": "economy"
   },
   {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "summary": "Economists had expected the economy to add 90,000 in the month.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-04T14:59:42Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
    "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on…",
    "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
    "source": "The Guardian Economics",
    "published": "2026-12-04T13:41:07Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Wall Street to launch all-night share trading",
-   "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-   "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-04T13:26:00Z",
    "region": "Americas",
    "category": "economy"
   },
@@ -628,24 +655,6 @@
    "category": "news"
   },
   {
-   "title": "New hope in DRC after introduction of trial Ebola vaccine",
-   "summary": "The development of vaccines targeting the Bundibugyo virus marks a new step in the fight against Ebola, which has left communities in DR Congo devastated. Survivors say the research is giving them hope.",
-   "link": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-04T08:21:00Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
-   "summary": "An Emirati diplomat, who denied UN reports about UAE ties to war crimes in Sudan, is in the running to become the UN's next Secretary General. If she gets the job, will Lana Nusseibeh work for the UAE or the world?",
-   "link": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-04T07:40:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
    "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
@@ -689,15 +698,6 @@
    "published": "2026-12-03T16:08:00Z",
    "region": "Africa",
    "category": "economy"
-  },
-  {
-   "title": "What's behind Israel's warning about chemical weapons in Iran?",
-   "summary": "As Netanyahu ally Israel Katz warns of a new chemical weapons threat from Iran, experts tell DW the allegations deserve scrutiny but do not yet prove an imminent danger.",
-   "link": "https://www.dw.com/en/what-s-behind-israel-s-warning-about-chemical-weapons-in-iran/a-80130691?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-03T15:26:00Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
