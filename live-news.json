@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T03:16:38Z",
+ "updatedAt": "2026-12-06T11:59:03Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,85 +16,400 @@
  "count": 80,
  "items": [
   {
-   "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-   "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+   "title": "Business secretary warns against laws to slow AI development",
+   "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-06T11:56:35Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+   "summary": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel's capital.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-06T02:51:02Z",
+   "published": "2026-12-06T11:33:05Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Mariella Frostrup denies racism claims after I’m A Celebrity row",
+   "summary": "Broadcaster says anyone who thinks she is racist is very misguided after she called AJ Odudu aggressive Mariella Frostrup has said anyone who thinks she is a racist is very misguided after hundreds of complaints over her calling the presenter AJ Odudu aggressive on an episode of ITV’s I’m A…",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
+   "source": "The Guardian World",
+   "published": "2026-12-06T11:27:01Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+   "summary": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator, Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek re-election in 2028. Schumer’s office…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+   "source": "The Guardian World",
+   "published": "2026-12-06T11:20:17Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-   "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T02:28:16Z",
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-06T11:04:08Z",
    "region": "Middle East",
-   "category": "conflict"
+   "category": "economy"
   },
   {
-   "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-   "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T02:19:56Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-   "summary": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast Police say they have found human remains and part of a surfboard belonging to a missing man…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+   "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+   "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
    "source": "The Guardian World",
-   "published": "2026-12-06T02:05:51Z",
-   "region": "Global",
-   "category": "conflict"
+   "published": "2026-12-06T11:01:20Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
   },
   {
-   "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-   "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T02:02:16Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-   "summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T02:00:38Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
-   "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal election after murmurs…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+   "title": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
+   "summary": "Heather Jones says Robert Sullivan paid her to keep silent about sexual relationship that started when she was 17 A former Alabama priest who was forced to resign from the Roman Catholic clergy – after a woman accused him of predatory behavior when she was a teenager – has evidently joined a…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
    "source": "The Guardian World",
-   "published": "2026-12-06T01:39:25Z",
+   "published": "2026-12-06T11:00:53Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "France to slash Russian tourist visas by half in 2027",
-   "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+   "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+   "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political…",
+   "link": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+   "source": "The Guardian World",
+   "published": "2026-12-06T10:53:08Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+   "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-06T01:31:54Z",
+   "published": "2026-12-06T10:52:20Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-   "summary": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+   "title": "Premier League: Chelsea impress in victory over 10-man Liverpool",
+   "summary": "Chelsea registered successive Premier League wins for the first time since mid-October by beating 10-man Liverpool at Stamford Bridge (3-0).",
+   "link": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
+   "source": "France 24",
+   "published": "2026-12-06T10:51:55Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T10:51:18Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
+   "summary": "Senior party figure distances himself from colleague Zia Yusuf’s remark that he would deny duchess entry to Britain Robert Jenrick has distanced himself from comments by his Reform UK colleague Zia Yusuf, who said over the weekend that he would ban the Duchess of Sussex, Meghan, from the UK…",
+   "link": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
+   "source": "The Guardian World",
+   "published": "2026-12-06T10:50:32Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "France to halve number of tourist visas to Russians says officials",
+   "summary": "France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturday.",
+   "link": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
+   "source": "France 24",
+   "published": "2026-12-06T10:37:46Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+   "summary": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest.",
+   "link": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+   "source": "France 24",
+   "published": "2026-12-06T10:35:23Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+   "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-06T01:04:55Z",
+   "published": "2026-12-06T10:30:54Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+   "summary": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration.",
+   "link": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+   "source": "France 24",
+   "published": "2026-12-06T10:29:52Z",
    "region": "Asia-Pacific",
    "category": "conflict"
+  },
+  {
+   "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+   "summary": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T10:25:33Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+   "source": "CNBC World",
+   "published": "2026-12-06T10:24:14Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+   "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T10:23:58Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "France's Le Pen meets Meloni with eye on new European alliances",
+   "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.",
+   "link": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
+   "source": "France 24",
+   "published": "2026-12-06T10:16:44Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+   "summary": "Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured. Police said a 32-year-old man was arrested hours before the event, without providing further details.",
+   "link": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+   "source": "France 24",
+   "published": "2026-12-06T10:12:51Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
+   "summary": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030 Four major trade union leaders are calling on all MPs to back plans that could reach £40bn to restore the Palace of Westminster this week, warning lives are at risk without action. In a…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
+   "source": "The Guardian World",
+   "published": "2026-12-06T10:00:53Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
+   "summary": "FRANCE 24 looks back at some of the week’s most striking images, from Spain's lurch to the right in a snap election that ended the Pedro Sanchez era to Nvidia boss Jensen Huang's grilling in Congress and French swimming superstar Léon Marchand's four world records at the short course championships…",
+   "link": "https://www.france24.com/en/europe/20261206-the-week-in-pictures-sanchez-defeated-jensen-huang-in-congress-leon-marchand-on-another-level",
+   "source": "France 24",
+   "published": "2026-12-06T10:00:18Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+   "summary": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
+   "link": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+   "source": "France 24",
+   "published": "2026-12-06T09:55:01Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+   "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+   "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T09:54:37Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Pakistan says all attackers are dead following a mining camp attack",
+   "summary": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said Saturday. All seven attackers and a Pakistani soldier were also killed during the rescue…",
+   "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+   "source": "France 24",
+   "published": "2026-12-06T09:52:02Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+   "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+   "source": "The Guardian World",
+   "published": "2026-12-06T09:43:22Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+   "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
+   "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T09:23:33Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+   "source": "NPR World",
+   "published": "2026-12-06T09:20:25Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+   "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T09:16:37Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T09:08:08Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+   "summary": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T09:03:59Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+   "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya , and whose elegant salons fizzed with the ideas, debates and passions of…",
+   "link": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+   "source": "The Guardian World",
+   "published": "2026-12-06T09:00:50Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "'Cutting contact with my family was devastating, but I found peace'",
+   "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T08:58:29Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+   "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+   "source": "NPR World",
+   "published": "2026-12-06T08:53:14Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+   "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-06T07:30:21Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Germany is desperately seeking its fighter jet of the future",
+   "summary": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
+   "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-06T06:10:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+   "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "source": "CNBC World",
+   "published": "2026-12-06T06:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+   "source": "CNBC World",
+   "published": "2026-12-06T06:00:01Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Barrow seeking third term in Gambia's presidential election",
+   "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+   "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-06T05:56:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T03:21:21Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T03:04:45Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+   "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+   "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T02:39:16Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+   "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T01:04:36Z",
+   "region": "Americas",
+   "category": "news"
   },
   {
    "title": "Do you need a back-up bank account? Why millions of people already have one",
@@ -106,24 +421,6 @@
    "category": "economy"
   },
   {
-   "title": "New York City activists rally against plan to raze and rebuild public housing",
-   "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
-   "source": "The Guardian World",
-   "published": "2026-12-06T00:43:28Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Cars swept away as floods devastate Portugal’s Azores",
-   "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T00:21:19Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "People going without heating due to 'diabolical' price of oil",
    "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
    "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
@@ -133,31 +430,13 @@
    "category": "economy"
   },
   {
-   "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-   "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T00:00:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "British businessman released after 18 years’ imprisonment in Dubai",
-   "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was…",
-   "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-   "source": "The Guardian World",
-   "published": "2026-12-05T23:34:30Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "title": "The Pakistani dramas winning fans in India – despite the divide",
+   "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+   "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-05T23:09:51Z",
+   "published": "2026-12-05T23:02:49Z",
    "region": "Asia-Pacific",
-   "category": "conflict"
+   "category": "news"
   },
   {
    "title": "Watch: What we know about attack on Pakistan mine",
@@ -178,121 +457,13 @@
    "category": "news"
   },
   {
-   "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-   "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
-   "source": "The Guardian World",
-   "published": "2026-12-05T22:36:01Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Two men die during Channel crossing, taking toll to three in two days",
-   "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-   "source": "The Guardian World",
-   "published": "2026-12-05T22:01:49Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T21:48:29Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
-   "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast An Australian hostage is among eight people killed ‌after armed militants attacked…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "source": "The Guardian World",
-   "published": "2026-12-05T21:27:32Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "US executes Fort Hood shooter by military firing squad",
-   "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-   "source": "The Guardian World",
-   "published": "2026-12-05T21:03:56Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T20:46:13Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Greece tax site temporarily taken offline over cyber-attack",
-   "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-   "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T20:16:36Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-   "summary": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+   "summary": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
    "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-05T20:01:00Z",
    "region": "Asia-Pacific",
    "category": "conflict"
-  },
-  {
-   "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-   "summary": "",
-   "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-   "source": "France 24",
-   "published": "2026-12-05T19:40:17Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-   "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-   "source": "The Guardian World",
-   "published": "2026-12-05T19:32:56Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Food fighters & the French feast police",
-   "summary": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousands of people. They sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sold…",
-   "link": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-   "source": "France 24",
-   "published": "2026-12-05T19:27:20Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T19:04:15Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Hezbollah says it is launching political movement to defend its existence",
-   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T18:55:01Z",
-   "region": "Middle East",
-   "category": "news"
   },
   {
    "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
@@ -304,84 +475,12 @@
    "category": "economy"
   },
   {
-   "title": "Trump renames California forest after film star John Wayne",
-   "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-   "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T16:59:38Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
    "source": "CNBC World",
    "published": "2026-12-05T16:58:33Z",
    "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Emmanuel Macron defends his legacy",
-   "summary": "French President Emmanuel Macron is constitutionally barred from a third consecutive term in office, but he said in a recent interview with Time Magazine that he might consider running again in five years’ time. I discussed his legacy and impact with our guest Vivienne Walt. She’s interviewed the…",
-   "link": "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy",
-   "source": "France 24",
-   "published": "2026-12-05T16:39:25Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-   "summary": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed…",
-   "link": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-   "source": "France 24",
-   "published": "2026-12-05T16:25:48Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-   "summary": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950…",
-   "link": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-   "source": "France 24",
-   "published": "2026-12-05T16:24:29Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
-   "summary": "UNESCO has added Algeria’s zellige mosaic art to its intangible heritage list. A form of glazed ceramic mosaic art known for its intricate geometric patterns, Zellige has adorned monuments, palaces, and traditional homes across North Africa for centuries. While Algeria's ambassador to the UN hailed…",
-   "link": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions",
-   "source": "France 24",
-   "published": "2026-12-05T15:57:18Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-   "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T15:55:50Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-   "summary": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts in Ukraine. The European Union has described the alleged…",
-   "link": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-   "source": "France 24",
-   "published": "2026-12-05T15:55:18Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "In Nigeria, the economic crisis is forcing corporate workers to turn to street trading",
-   "summary": "In Nigeria, economic hardship is forcing many professionals to turn to street trading. In the southern city of Ibadan, one former banker is doing just that - without giving up his corporate attire. Story by Olivia Bizot.",
-   "link": "https://www.france24.com/en/in-nigeria-the-economic-crisis-is-forcing-corporate-workers-to-turn-to-street-trading",
-   "source": "France 24",
-   "published": "2026-12-05T15:36:37Z",
-   "region": "Africa",
    "category": "economy"
   },
   {
@@ -475,13 +574,13 @@
    "category": "economy"
   },
   {
-   "title": "Barrow seeking third term in Gambia's presidential election",
-   "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
-   "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-05T10:56:00Z",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-05T10:59:40Z",
    "region": "Global",
-   "category": "news"
+   "category": "economy"
   },
   {
    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
@@ -493,15 +592,6 @@
    "category": "conflict"
   },
   {
-   "title": "Thousands of toys on offer from £1 at charity sale",
-   "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
-   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-05T07:16:33Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
    "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
    "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
@@ -509,51 +599,6 @@
    "published": "2026-12-05T06:25:00Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-   "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-   "source": "CNBC World",
-   "published": "2026-12-05T06:00:01Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-   "summary": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
-   "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
-   "source": "CNBC World",
-   "published": "2026-12-05T06:00:01Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-05T02:34:15Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-05T02:08:26Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-05T01:32:28Z",
-   "region": "Global",
-   "category": "economy"
   },
   {
    "title": "US F-16 fighter jet goes down near Strait of Hormuz",
@@ -565,15 +610,6 @@
    "category": "conflict"
   },
   {
-   "title": "The Path: A mother's fight to treat Angelman Syndrome",
-   "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
-   "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
-   "source": "CNBC World",
-   "published": "2026-12-05T00:25:32Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Russia: What really happened at the nuclear research center blast?",
    "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
    "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
@@ -583,24 +619,6 @@
    "category": "conflict"
   },
   {
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-04T21:14:42Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Chancellor confirms £1.2bn miners' pension cash move",
-   "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-04T20:51:29Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
    "summary": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
    "link": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf",
@@ -608,15 +626,6 @@
    "published": "2026-12-04T20:03:00Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Crete: Protests as more and more refugees arrive from Libya",
-   "summary": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
-   "link": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-04T18:33:00Z",
-   "region": "Africa",
-   "category": "news"
   },
   {
    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
@@ -709,30 +718,21 @@
    "category": "economy"
   },
   {
-   "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-   "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-   "source": "NPR World",
-   "published": "2026-12-04T10:00:00Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-   "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-   "source": "NPR World",
-   "published": "2026-12-04T07:12:34Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "AI to create and destroy millions of jobs by 2032, says WEF",
    "summary": "The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.",
    "link": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
    "source": "DW Business",
    "published": "2026-12-03T17:16:00Z",
    "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "African leaders push to end reliance on outside money",
+   "summary": "Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.",
+   "link": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-bus-2091-rdf",
+   "source": "DW Business",
+   "published": "2026-12-03T16:08:00Z",
+   "region": "Africa",
    "category": "economy"
   }
  ]
