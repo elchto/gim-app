@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T22:16:17Z",
+ "updatedAt": "2026-12-06T03:16:38Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,12 +16,174 @@
  "count": 80,
  "items": [
   {
+   "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+   "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T02:51:02Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+   "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T02:28:16Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+   "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T02:19:56Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+   "summary": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast Police say they have found human remains and part of a surfboard belonging to a missing man…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+   "source": "The Guardian World",
+   "published": "2026-12-06T02:05:51Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+   "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T02:02:16Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+   "summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T02:00:38Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+   "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal election after murmurs…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+   "source": "The Guardian World",
+   "published": "2026-12-06T01:39:25Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "France to slash Russian tourist visas by half in 2027",
+   "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T01:31:54Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+   "summary": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T01:04:55Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-06T00:57:49Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "New York City activists rally against plan to raze and rebuild public housing",
+   "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+   "source": "The Guardian World",
+   "published": "2026-12-06T00:43:28Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Cars swept away as floods devastate Portugal’s Azores",
+   "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T00:21:19Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "People going without heating due to 'diabolical' price of oil",
+   "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-06T00:04:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+   "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T00:00:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "British businessman released after 18 years’ imprisonment in Dubai",
+   "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was…",
+   "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+   "source": "The Guardian World",
+   "published": "2026-12-05T23:34:30Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-05T22:02:07Z",
+   "published": "2026-12-05T23:09:51Z",
    "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Watch: What we know about attack on Pakistan mine",
+   "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+   "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T22:59:01Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Young Nigerians going off campus and getting online as social media industry booms",
+   "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+   "source": "NPR World",
+   "published": "2026-12-05T22:48:43Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+   "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+   "source": "The Guardian World",
+   "published": "2026-12-05T22:36:01Z",
+   "region": "Global",
    "category": "conflict"
   },
   {
@@ -43,57 +205,12 @@
    "category": "conflict"
   },
   {
-   "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-   "summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
-   "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T21:46:35Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-   "summary": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.",
-   "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T21:44:31Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
-   "summary": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T21:37:14Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "One Australian hostage killed by militants in Pakistan mine attack",
-   "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage was among those killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in…",
+   "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+   "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast An Australian hostage is among eight people killed ‌after armed militants attacked…",
    "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
    "source": "The Guardian World",
    "published": "2026-12-05T21:27:32Z",
    "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-   "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-   "source": "CNBC World",
-   "published": "2026-12-05T21:18:36Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Iran’s national identity in the face of the US-Israeli War",
-   "summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
-   "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T21:11:39Z",
-   "region": "Middle East",
    "category": "conflict"
   },
   {
@@ -106,48 +223,12 @@
    "category": "conflict"
   },
   {
-   "title": "Man United fans block team bus, delaying Coventry match",
-   "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T20:52:02Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-12-05T20:46:13Z",
    "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-   "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T20:34:40Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-   "summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T20:34:22Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Hezbollah supporters block roads in protest over disarmament",
-   "summary": "Hezbollah supporters block roads in protest over disarmament",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T20:31:14Z",
-   "region": "Middle East",
    "category": "news"
   },
   {
@@ -158,15 +239,6 @@
    "published": "2026-12-05T20:16:36Z",
    "region": "Europe",
    "category": "conflict"
-  },
-  {
-   "title": "Is Iran’s influence weakening in Iraq?",
-   "summary": "Drive for state control of oil and arms rises tension with Tehran.",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-05T20:06:41Z",
-   "region": "Middle East",
-   "category": "news"
   },
   {
    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
@@ -205,57 +277,12 @@
    "category": "news"
   },
   {
-   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-   "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-   "source": "The Guardian World",
-   "published": "2026-12-05T19:15:21Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-   "summary": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-   "source": "The Guardian World",
-   "published": "2026-12-05T19:09:49Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-12-05T19:04:15Z",
    "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-   "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-05T19:00:35Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-   "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily news podcast When Bob Russell did the maths earlier this month, he found the…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-   "source": "The Guardian World",
-   "published": "2026-12-05T19:00:33Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-   "summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there. In a statement issued on Friday, the Indiana department of…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
-   "source": "The Guardian World",
-   "published": "2026-12-05T18:58:52Z",
-   "region": "Asia-Pacific",
    "category": "news"
   },
   {
@@ -385,15 +412,6 @@
    "category": "news"
   },
   {
-   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-   "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-   "source": "CNBC World",
-   "published": "2026-12-05T13:52:30Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "'Act now' on AI weapons threat, warns UK spy chief",
    "summary": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
    "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
@@ -427,6 +445,15 @@
    "source": "DW Business",
    "published": "2026-12-05T12:11:00Z",
    "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+   "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+   "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+   "source": "CNBC World",
+   "published": "2026-12-05T12:00:01Z",
+   "region": "Americas",
    "category": "economy"
   },
   {
@@ -464,15 +491,6 @@
    "published": "2026-12-05T10:43:08Z",
    "region": "Asia-Pacific",
    "category": "conflict"
-  },
-  {
-   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-05T10:04:08Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Thousands of toys on offer from £1 at charity sale",
@@ -547,6 +565,15 @@
    "category": "conflict"
   },
   {
+   "title": "The Path: A mother's fight to treat Angelman Syndrome",
+   "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
+   "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
+   "source": "CNBC World",
+   "published": "2026-12-05T00:25:32Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
    "title": "Russia: What really happened at the nuclear research center blast?",
    "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
    "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
@@ -583,15 +610,6 @@
    "category": "economy"
   },
   {
-   "title": "State pension and child maintenance sites back online after cyber-attack",
-   "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-04T19:29:18Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
    "title": "Crete: Protests as more and more refugees arrive from Libya",
    "summary": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
    "link": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf",
@@ -599,15 +617,6 @@
    "published": "2026-12-04T18:33:00Z",
    "region": "Africa",
    "category": "news"
-  },
-  {
-   "title": "Race to find new home for town centre post office",
-   "summary": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close.",
-   "link": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-04T18:04:45Z",
-   "region": "Global",
-   "category": "economy"
   },
   {
    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
@@ -714,15 +723,6 @@
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
    "source": "NPR World",
    "published": "2026-12-04T07:12:34Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-   "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-   "source": "NPR World",
-   "published": "2026-12-04T06:32:22Z",
    "region": "Americas",
    "category": "news"
   },
