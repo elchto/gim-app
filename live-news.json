@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T20:25:49Z",
+ "updatedAt": "2026-12-07T02:30:20Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,8 +13,332 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 79,
+ "count": 78,
  "items": [
+  {
+   "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+   "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+   "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+   "source": "CNBC World",
+   "published": "2026-12-07T02:20:00Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+   "summary": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican Turkish Party took 25 of 50 seats with 40.3% of the vote, falling one short of a majority, a year…",
+   "link": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+   "source": "France 24",
+   "published": "2026-12-07T02:05:38Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "US government seeks oversight of AI cryptography work, Altman says",
+   "summary": "OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptography, including how algorithms are verified and who gets access to them. His remarks, in a podcast posted on Sunday, follow media reports that US intelligence officials have…",
+   "link": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+   "source": "France 24",
+   "published": "2026-12-07T01:40:14Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Eisenkot says he's ready to form Israeli government",
+   "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-07T01:32:32Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+   "summary": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol Creme Kevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love…",
+   "link": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
+   "source": "The Guardian World",
+   "published": "2026-12-07T01:30:55Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Eisenkot wants to be different from Netanyahu",
+   "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T01:24:56Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Context as Eisenkot says he has formed a new government in Israel",
+   "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T01:22:26Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+   "summary": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
+   "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T01:14:39Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating…",
+   "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+   "source": "The Guardian World",
+   "published": "2026-12-07T01:05:11Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "source": "CNBC World",
+   "published": "2026-12-07T00:52:54Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+   "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-07T00:47:03Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-07T00:45:21Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "US military launches another boat strike in Caribbean Sea, killing two",
+   "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+   "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T00:40:11Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-07T00:28:13Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-07T00:05:38Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-07T00:05:33Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+   "summary": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
+   "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T00:04:59Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+   "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T00:00:00Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
+   "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+   "source": "The Guardian World",
+   "published": "2026-12-06T23:53:31Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+   "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T23:48:53Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+   "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-06T23:44:08Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+   "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T23:36:49Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+   "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+   "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T23:28:36Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+   "source": "The Guardian World",
+   "published": "2026-12-06T23:24:58Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+   "source": "The Guardian World",
+   "published": "2026-12-06T23:12:36Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+   "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step…",
+   "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-06T23:04:10Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "I See Buildings Fall Like Lightning named best British independent film",
+   "summary": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top…",
+   "link": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
+   "source": "The Guardian World",
+   "published": "2026-12-06T22:57:41Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+   "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+   "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T22:51:59Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Israel's Gadi Eisenkot announces formation of government",
+   "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+   "source": "NPR World",
+   "published": "2026-12-06T22:49:07Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+   "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+   "source": "NPR World",
+   "published": "2026-12-06T22:49:03Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Twenty-five years of repression through the lens of exile",
+   "summary": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories from within are more difficult to gain. What is seen and not…",
+   "link": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
+   "source": "France 24",
+   "published": "2026-12-06T21:58:58Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Hezbollah supporters block Beirut airport route amid government clashes",
+   "summary": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President…",
+   "link": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+   "source": "France 24",
+   "published": "2026-12-06T21:46:25Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Watch: Destruction as tornadoes hit southern US states",
+   "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+   "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-06T21:27:27Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+   "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+   "source": "NPR World",
+   "published": "2026-12-06T20:46:57Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+   "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+   "source": "CNBC World",
+   "published": "2026-12-06T20:36:32Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Thousands take to Mexico's streets to protest electoral rules",
+   "summary": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party…",
+   "link": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+   "source": "France 24",
+   "published": "2026-12-06T20:35:09Z",
+   "region": "Americas",
+   "category": "news"
+  },
   {
    "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
    "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
@@ -23,15 +347,6 @@
    "published": "2026-12-06T20:23:06Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-   "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Benjamin Netanyahu ’s party claimed on Sunday that rival Gadi Eisenkot , who announced he will form a minority government, is relying on “enemies” through the backing of the…",
-   "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-06T20:19:12Z",
-   "region": "Middle East",
-   "category": "news"
   },
   {
    "title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
@@ -43,24 +358,6 @@
    "category": "news"
   },
   {
-   "title": "Southern California beaches close after storm-related sewage spills into ocean",
-   "summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
-   "source": "The Guardian World",
-   "published": "2026-12-06T20:00:04Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-   "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T19:50:15Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
    "title": "Runner hurt in Colombia crash improving, say team",
    "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
    "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
@@ -70,65 +367,11 @@
    "category": "news"
   },
   {
-   "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-   "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T19:37:35Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-   "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his…",
-   "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-   "source": "The Guardian World",
-   "published": "2026-12-06T19:34:09Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Schumer’s victory: The Establishment Strikes Back",
-   "summary": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
-   "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T19:30:25Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-   "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T19:28:45Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
    "summary": "",
    "link": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
    "source": "France 24",
    "published": "2026-12-06T19:28:32Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-   "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot is set to become Israel’s new prime minister, ousting…",
-   "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-   "source": "The Guardian World",
-   "published": "2026-12-06T19:22:11Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
-   "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscription A protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arrested. The footage was posted online by the…",
-   "link": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
-   "source": "The Guardian World",
-   "published": "2026-12-06T19:10:44Z",
    "region": "Middle East",
    "category": "news"
   },
@@ -142,49 +385,13 @@
    "category": "news"
   },
   {
-   "title": "Flash floods tear through villages in Indonesia’s Aceh",
-   "summary": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T18:48:24Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
-   "summary": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
-   "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T18:38:57Z",
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-06T18:46:09Z",
    "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
-   "summary": "Incoming Senate majority leader will seek to transform America into the ‘shining city on the hill’ before retiring Chuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
-   "source": "The Guardian World",
-   "published": "2026-12-06T18:36:15Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Why are right-wing parties winning more votes in Europe?",
-   "summary": "Vote share for right-wing parties is on the rise across the European Union.",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T18:25:05Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Burnham to make decision on BBC funding within days, sources say",
-   "summary": "PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer…",
-   "link": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-   "source": "The Guardian World",
-   "published": "2026-12-06T18:10:24Z",
-   "region": "Europe",
-   "category": "news"
+   "category": "economy"
   },
   {
    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
@@ -193,15 +400,6 @@
    "source": "BBC World",
    "published": "2026-12-06T18:02:44Z",
    "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Iran grants women motorcycle licences, requires hijab",
-   "summary": "Female officers and instructors to train and test women for new licenses.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T18:00:11Z",
-   "region": "Middle East",
    "category": "news"
   },
   {
@@ -215,21 +413,12 @@
   },
   {
    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-   "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+   "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
    "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-12-06T17:18:09Z",
    "region": "Europe",
    "category": "news"
-  },
-  {
-   "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-   "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-06T17:18:08Z",
-   "region": "Africa",
-   "category": "conflict"
   },
   {
    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
@@ -250,69 +439,6 @@
    "category": "news"
   },
   {
-   "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-   "summary": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
-   "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-06T16:49:47Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-   "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-06T16:45:42Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-06T16:45:33Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-   "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-   "source": "The Guardian World",
-   "published": "2026-12-06T16:42:22Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-   "summary": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
-   "link": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-   "source": "France 24",
-   "published": "2026-12-06T16:37:53Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Targeted ‘neighbourhood recovery teams’ in England would stop billions in waste, report says",
-   "summary": "Intensive support tackling challenges faced by 258 communities would pay for itself, a Labour-backed commission finds Labour risks wasting billions of pounds of additional spending on public services unless it intervenes to tackle entrenched deprivation in England’s poorest neighbourhoods, a new…",
-   "link": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
-   "source": "The Guardian World",
-   "published": "2026-12-06T16:30:01Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Incumbent Gambian President Barrow secures third term after marble count",
-   "summary": "Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success marks his third term as president, following initial…",
-   "link": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
-   "source": "France 24",
-   "published": "2026-12-06T16:07:15Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Some scientists have linked tear gas to reproduction issues",
    "summary": "Cramps, bleeding, even miscarriages: That is what respondents to a French survey described after being exposed to police tear gas. Is the harm caused by tear gas underestimated? And should it be banned?",
    "link": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-world-4025-rdf",
@@ -320,33 +446,6 @@
    "published": "2026-12-06T16:03:00Z",
    "region": "Europe",
    "category": "news"
-  },
-  {
-   "title": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-   "summary": "",
-   "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-   "source": "France 24",
-   "published": "2026-12-06T15:44:27Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Israel : Opposition parties devided over how to end Netanyahu's rule",
-   "summary": "Nitzan Horowitz, journalist, frmer Israeli Minister of Health and former leader of the Meretz party, is our guest.",
-   "link": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
-   "source": "France 24",
-   "published": "2026-12-06T15:43:36Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-   "summary": "A firing squad executed Fort Hood gunman Nidal Hasan ​on Saturday for his deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.",
-   "link": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-   "source": "France 24",
-   "published": "2026-12-06T15:37:26Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "AI is changing the labor market — even if it’s not killing jobs",
@@ -367,15 +466,6 @@
    "category": "conflict"
   },
   {
-   "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-   "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
-   "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-   "source": "CNBC World",
-   "published": "2026-12-06T14:55:04Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Business secretary warns against laws to slow AI development",
    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -392,24 +482,6 @@
    "published": "2026-12-06T14:19:33Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-   "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-   "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-06T14:08:35Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-06T13:24:41Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
@@ -484,15 +556,6 @@
    "category": "economy"
   },
   {
-   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-   "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
-   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-   "source": "CNBC World",
-   "published": "2026-12-06T06:00:01Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
    "title": "Barrow seeking third term in Gambia's presidential election",
    "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
    "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
@@ -502,33 +565,6 @@
    "category": "news"
   },
   {
-   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-   "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-06T01:04:36Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Do you need a back-up bank account? Why millions of people already have one",
-   "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-06T00:57:49Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "People going without heating due to 'diabolical' price of oil",
-   "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-06T00:04:01Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Young Nigerians going off campus and getting online as social media industry booms",
    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
@@ -536,15 +572,6 @@
    "published": "2026-12-05T22:48:43Z",
    "region": "Africa",
    "category": "news"
-  },
-  {
-   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-   "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-   "source": "CNBC World",
-   "published": "2026-12-05T21:18:36Z",
-   "region": "Global",
-   "category": "economy"
   },
   {
    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
@@ -574,15 +601,6 @@
    "category": "conflict"
   },
   {
-   "title": "Community cafe tackles food poverty and isolation",
-   "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-05T12:20:06Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "AI and economic stagnation reshape employment prospects for youths",
    "summary": "As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.",
    "link": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
@@ -608,15 +626,6 @@
    "published": "2026-12-05T11:00:24Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-   "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-   "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-   "source": "NPR World",
-   "published": "2026-12-05T10:43:08Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
@@ -655,15 +664,6 @@
    "category": "economy"
   },
   {
-   "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-   "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-   "source": "NPR World",
-   "published": "2026-12-04T17:45:22Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "AI and the power to transform society",
    "summary": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M Lewin and Charles Walker Your editorial on artificial intelligence and the Riemann hypothesis ( 27 November ) rightly…",
    "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
@@ -680,15 +680,6 @@
    "published": "2026-12-04T16:43:55Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-   "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
-   "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-   "source": "NPR World",
-   "published": "2026-12-04T16:21:45Z",
-   "region": "Europe",
-   "category": "news"
   },
   {
    "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
