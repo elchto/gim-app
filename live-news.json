@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T14:17:22Z",
+ "updatedAt": "2026-12-09T01:17:19Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,100 +13,523 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 71,
+ "count": 73,
  "items": [
   {
-   "title": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live",
-   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-08T14:13:31Z",
-   "region": "Americas",
+   "title": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+   "summary": "Bayern Munich suffered a shock 5-3 home defeat to Slavia Prague on Tuesday, ending a 40-match unbeaten Champions League run, while Manchester City lost to Barcelona and Paris Saint-Germain were held by Aston Villa. The results left several European heavyweights facing a fight to secure automatic…",
+   "link": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
+   "source": "France 24",
+   "published": "2026-12-09T01:11:26Z",
+   "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
+   "summary": "",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
    "source": "CNBC World",
-   "published": "2026-12-08T14:13:23Z",
+   "published": "2026-12-09T01:06:26Z",
    "region": "Americas",
    "category": "economy"
   },
   {
-   "title": "Far-right victory in German state for first time since second world war marks ‘profound turning point’, says Merz – Europe live",
-   "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in…",
-   "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+   "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+   "summary": "Jon Ossoff, Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
    "source": "The Guardian World",
-   "published": "2026-12-08T14:13:10Z",
+   "published": "2026-12-09T01:02:20Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+   "summary": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
+   "link": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T00:54:28Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Nigeria decentralises police in bid to counter armed violence",
+   "summary": "The reform establishes national policing standards and independent state police service commissions.",
+   "link": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T00:51:56Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "source": "CNBC World",
+   "published": "2026-12-09T00:45:54Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+   "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+   "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+   "source": "CNBC World",
+   "published": "2026-12-09T00:43:18Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school…",
+   "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+   "source": "The Guardian World",
+   "published": "2026-12-09T00:37:21Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+   "summary": "Afghanistan said Wednesday it had carried out airstrikes on Pakistani military and intelligence sites in Balochistan, escalating a cross-border conflict that Islamabad has called an \"open war\". Kabul said the operation was retaliation for a Pakistani attack, as efforts by regional powers to broker…",
+   "link": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+   "source": "France 24",
+   "published": "2026-12-09T00:33:27Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+   "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10…",
+   "link": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+   "source": "The Guardian World",
+   "published": "2026-12-09T00:32:15Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+   "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+   "link": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+   "source": "CNBC World",
+   "published": "2026-12-09T00:24:32Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "source": "CNBC World",
+   "published": "2026-12-09T00:23:14Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+   "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "source": "The Guardian World",
+   "published": "2026-12-09T00:07:34Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+   "summary": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
+   "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T00:02:21Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
+   "summary": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights Act Many of the 100,000 retail jobs that are typically created over Christmas could be at risk from rising employment costs and reforms to guaranteed working hours, the British Retail Consortium has warned…",
+   "link": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
+   "source": "The Guardian World",
+   "published": "2026-12-09T00:01:52Z",
    "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
+   "summary": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a year Universities have been urged to be more transparent about their finances after spending watchdogs warned that 44,000 students in England are enrolled at 15 institutions at risk of…",
+   "link": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+   "source": "The Guardian World",
+   "published": "2026-12-09T00:01:52Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+   "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+   "source": "NPR World",
+   "published": "2026-12-09T00:00:54Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-09T00:00:11Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "A resurgence for the soap that grows on trees",
+   "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-09T00:00:08Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+   "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T00:00:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "source": "CNBC World",
+   "published": "2026-12-08T23:58:53Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
+   "summary": "Slavia inflicted a first league or group stage defeat on the Bavarian giants' home soil since 2013.",
+   "link": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T23:57:03Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+   "summary": "CNBC's Jim Cramer warned that the Federal Reserve's expected interest rate hike will do little to tame inflation.",
+   "link": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+   "source": "CNBC World",
+   "published": "2026-12-08T23:51:12Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+   "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T23:49:34Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
+   "summary": "Hezbollah supporters clashed with police in Beirut on Tuesday night and blocked major roads, as the Iran-backed group mobilised against a judicial investigation into a seizure of explosives. President Joseph Aoun vowed to press ahead with the case, saying the state would not tolerate the movement's…",
+   "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+   "source": "France 24",
+   "published": "2026-12-08T23:41:50Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "source": "CNBC World",
+   "published": "2026-12-08T23:41:07Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+   "summary": "Another 124 sailors on carrier groups attempted suicide in same period, raising questions about strain of deployment Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain of increased operational tempo…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+   "source": "The Guardian World",
+   "published": "2026-12-08T23:32:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "source": "CNBC World",
+   "published": "2026-12-08T23:19:51Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+   "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+   "source": "NPR World",
+   "published": "2026-12-08T23:15:44Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T23:10:52Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
+   "summary": "Sheila Pickering, 69, died in hospital after incident on Saturday night in Thornaby Three teenage boys have been arrested on suspicion of murder after a woman was hit by a brick thrown at a bus, police have said. Sheila Pickering, 69, died in hospital after the incident, which happened at about…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
+   "source": "The Guardian World",
+   "published": "2026-12-08T23:03:39Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+   "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
+   "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T22:58:28Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+   "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T22:38:48Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+   "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The…",
+   "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "source": "The Guardian World",
+   "published": "2026-12-08T22:37:46Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Plateau attack victims say security forces didn't help",
+   "summary": "In tonight's programme, Nigeria's plateau state struggles to come to terms with the dozens of lives lost in a brutal attack on farming communities. Also, another high-achieving East African sportswoman has been killed in a suspected domestic abuse attack. And a coastal village near Cape Town has…",
+   "link": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
+   "source": "France 24",
+   "published": "2026-12-08T22:28:15Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+   "summary": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T22:23:32Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+   "summary": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporian data firm previously run by Alice Huang, a suspected Chinese spy with whom Nvidia CEO Jensen Huang had an affair. Shuzei \"Sam\" Shao is charged with…",
+   "link": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+   "source": "France 24",
+   "published": "2026-12-08T21:59:17Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "'A test of the health and of the resilience of German democracy'",
+   "summary": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. FRANCE 24's Sharon Gaffney speaks with Grégoire Roos, Director of the Europe and Russia and Eurasia…",
+   "link": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy",
+   "source": "France 24",
+   "published": "2026-12-08T21:53:19Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "AfD embraces 'good old times' of GDR: 'Quite ironic' far-right seeks to 'capture' Soviet nostalgia",
+   "summary": "Newly sworn-in Minister-President of the German state of Saxony-Anhalt, Ulrich Siegmund, was born weeks after German reunification. What explains the appeal of the AfD among a generation that never even lived in the former GDR? FRANCE 24's François Picard is pleased to welcome Marcus Böick…",
+   "link": "https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia",
+   "source": "France 24",
+   "published": "2026-12-08T20:46:07Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+   "summary": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders. FRANCE 24's Gulliver Cragg reports from Kyiv.",
+   "link": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+   "source": "France 24",
+   "published": "2026-12-08T20:40:47Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+   "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+   "source": "NPR World",
+   "published": "2026-12-08T20:34:56Z",
+   "region": "Middle East",
    "category": "conflict"
   },
   {
    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-   "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
+   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-08T14:10:15Z",
+   "published": "2026-12-08T19:31:06Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her…",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-08T14:08:18Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
-   "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast A single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
-   "source": "The Guardian World",
-   "published": "2026-12-08T14:07:36Z",
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T19:15:56Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
-   "summary": "The attack is considered the worst hate-motivated shooting against Black people by a lone US gunman in 100 years A white supremacist who killed 10 Black people at a New York grocery store after spending months planning the attack hoped the attack would inspire others, a prosecutor said on Monday at…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/08/buffalo-shooter-new-york-hate-crime",
-   "source": "The Guardian World",
-   "published": "2026-12-08T14:05:28Z",
-   "region": "Americas",
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T18:58:15Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T17:47:05Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T17:18:43Z",
+   "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
-   "summary": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-   "source": "The Guardian World",
-   "published": "2026-12-08T14:00:41Z",
-   "region": "Global",
-   "category": "news"
+   "title": "Far right takes power in German state for first time since World War Two",
+   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T16:56:50Z",
+   "region": "Europe",
+   "category": "conflict"
   },
   {
-   "title": "Disabled girl seeking asylum left sleeping on hostel floor after Home Office hotel ban",
-   "summary": "Internal documents reveal shortage of accessible properties for asylum seekers as 12-year-old remains in hostel after five months A 12-year-old asylum seeker with complex disabilities has been left in a hostel for five months, sometimes having to sleep on the floor, because the Home Office has…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/08/disabled-girl-seeking-asylum-left-sleeping-on-hostel-floor-after-home-office-hotel-ban",
-   "source": "The Guardian World",
-   "published": "2026-12-08T14:00:40Z",
-   "region": "Global",
-   "category": "news"
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T16:42:33Z",
+   "region": "Africa",
+   "category": "conflict"
   },
   {
-   "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-   "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
-   "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T14:00:01Z",
+   "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+   "summary": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?",
+   "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-08T16:20:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
+   "summary": "A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.",
+   "link": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-08T16:18:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+   "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-08T15:47:05Z",
    "region": "Global",
    "category": "economy"
   },
   {
-   "title": "Chinese chef's US death sparks outrage in China as Asian stars pay tribute",
+   "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+   "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-08T15:45:53Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Is the North Korea-Russia alliance on the rocks?",
+   "summary": "Reports of a complete rift between Moscow and Pyongyang may be overblown, but changes on the battlefield in Ukriane mean the alliance may hold less appeal.",
+   "link": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-08T15:31:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Germany treads carefully in 'de-risking' China partnership",
+   "summary": "For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.",
+   "link": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-08T15:29:00Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+   "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+   "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-08T15:16:32Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "What Barrow's third term means for Gambia",
+   "summary": "Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is now a firm part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.",
+   "link": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-08T15:00:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Serbia: Muted presidential race after a political earthquake",
+   "summary": "Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.",
+   "link": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-08T14:36:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
    "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
    "source": "NPR World",
@@ -124,183 +547,12 @@
    "category": "economy"
   },
   {
-   "title": "Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-   "summary": "US congresswoman says she’ll run to succeed Chuck Schumer when he retires, after speculation about presidential run US politics live – latest updates Alexandria Ocasio-Cortez has announced she will run for the US Senate in 2028. The progressive Democratic congresswoman , who has served in the House…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
-   "source": "The Guardian World",
-   "published": "2026-12-08T13:48:05Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
-   "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party’s candidate, to be the governor of Saxony-Anhalt. Siegmund lost the first vote but prevailed on the second ballot with an…",
-   "link": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
-   "source": "France 24",
-   "published": "2026-12-08T13:45:30Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "FTSE 100 hits new all-time high; US trade deficit widens – business live",
-   "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European…",
-   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-08T13:44:47Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Far right takes power in German state for first time since World War Two",
-   "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T13:44:12Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T13:44:05Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-   "summary": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:43:34Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Mpox outbreak declared in Toronto: What we know",
-   "summary": "Toronto health officials confirm 113 new cases of the viral infection since September.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:42:23Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Syrians want the film industry to show their country in a positive light",
-   "summary": "On the second anniversary of the fall of Bashar al-Assad, FRANCE 24 speaks to internationally renowned film maker, Anne Poiret on her latest documentary project, which she filmed in Syria. The feature, Syria: Filming after Assad, goes behind the scenes of the country's television and film industry…",
-   "link": "https://www.france24.com/en/tv-shows/perspective/20261208-syrians-want-the-film-industry-to-show-their-country-in-a-positive-light",
-   "source": "France 24",
-   "published": "2026-12-08T13:41:32Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "AOC announces 2028 Senate bid following Schumer retirement news",
-   "summary": "The New York congresswoman enters the race for the seat Schumer will vacate.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:41:23Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
    "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "published": "2026-12-08T13:37:16Z",
    "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-   "summary": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
-   "link": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T13:35:52Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
-   "summary": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art.",
-   "link": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:28:26Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
-   "summary": "Analysts said Hezbollah's protests have had little impact but the group may be waiting for a regional agreement.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:26:57Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Belgian prison break: How did a murderer escape dressed as her daughter?",
-   "summary": "Jessica Lancini, serving 30 years for killing her ex-husband, swapped places with her daughter during a prison visit.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:23:37Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Israeli government rushes through settlement changes to entrench occupation",
-   "summary": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:13:31Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-   "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
-   "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T13:12:17Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
-   "source": "France 24",
-   "published": "2026-12-08T13:09:57Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win",
-   "summary": "Chess.com's Spanish commentators accused of racism after using an exaggerated Indian accent while making remarks.",
-   "link": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T13:04:43Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Donald Trump given NBA championship ring",
-   "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
-   "link": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-08T12:59:47Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
-   "summary": "Israel is building a new barrier in the northern Jordan Valley in the occupied West Bank. Residents and activists have condemned the project, warning that it de facto cuts off access to thousands of hectares of land and isolates Palestinian communities. While Israel has framed the construction as a…",
-   "link": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
-   "source": "France 24",
-   "published": "2026-12-08T12:55:10Z",
-   "region": "Middle East",
    "category": "economy"
   },
   {
@@ -313,42 +565,6 @@
    "category": "conflict"
   },
   {
-   "title": "NASA’s new telescope captures 300 million stars in an image",
-   "summary": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T12:46:34Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-08T12:40:14Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-   "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-   "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T12:34:08Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-   "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-   "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T12:33:16Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "A far-right party will lead a German state for the first time since the Nazi era",
    "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
    "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
@@ -358,33 +574,6 @@
    "category": "conflict"
   },
   {
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T12:18:11Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T12:00:01Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-   "summary": "The AI infrastructure industry is racing to adjust to new U.S. rules concerning remote access to advanced computing.",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T11:59:31Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
    "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
    "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
@@ -392,69 +581,6 @@
    "published": "2026-12-08T11:57:52Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
-   "summary": "NASA released the first set of images on Monday from the new $4.3bn Nancy Grace Roman Space Telescope, showing breathtaking cosmic scenes including vast gas clouds, a “ghost galaxy” and the teeming centre of the Milky Way.",
-   "link": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
-   "source": "France 24",
-   "published": "2026-12-08T11:54:40Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
-   "summary": "A rebound for tech stocks lifts sentiment despite government shutdown concerns.",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
-   "source": "CNBC World",
-   "published": "2026-12-08T11:52:24Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
-   "source": "France 24",
-   "published": "2026-12-08T11:41:38Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T11:35:44Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
-   "summary": "In South Korea, where technological progress has witnessed a recent boom, a new industry is emerging: grief counselling using artificial intelligence. Some businesses propose to bring the deceased \"back to life\" in virtual reality. It’s an approach that may seem controversial, but one that is…",
-   "link": "https://www.france24.com/en/tv-shows/focus/20261208-grieving-south-koreans-find-comfort-in-ai-resurrections-of-the-deceased",
-   "source": "France 24",
-   "published": "2026-12-08T11:29:32Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-   "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T11:15:45Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "India to release bulk whisky held in trade tariff row",
-   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-08T11:13:22Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
   },
   {
    "title": "Soaring prices: Can central banks bring inflation under control?",
@@ -475,39 +601,12 @@
    "category": "news"
   },
   {
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T10:17:17Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
    "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
    "source": "NPR World",
    "published": "2026-12-08T09:43:55Z",
    "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-   "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T09:21:13Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-   "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-08T08:53:27Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -527,15 +626,6 @@
    "published": "2026-12-08T06:00:51Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
-   "summary": "Pakistani authorities want to attract more investors to mining and infrastructure projects, but a recent militant attack has provided a grim reminder of security risks.",
-   "link": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-07T15:54:00Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
@@ -565,42 +655,6 @@
    "category": "news"
   },
   {
-   "title": "Taliban crackdown forces Afghan women into informal jobs",
-   "summary": "Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses to support their families.",
-   "link": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-07T13:15:00Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
-   "summary": "Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.",
-   "link": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-07T13:09:00Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-   "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-   "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-   "source": "NPR World",
-   "published": "2026-12-07T12:09:08Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
-   "summary": "Two years after the end of the Assad dictatorship, Syria's new leadership has international recognition and reconstruction aid. But inside the country, problems with security, justice, politics and human rights remain.",
-   "link": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-07T11:07:00Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
    "summary": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance A walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish meals, crafts handmade at home instead of new gifts. Courtship in the time of…",
    "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
@@ -617,42 +671,6 @@
    "published": "2026-12-07T05:00:16Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "Israel's Gadi Eisenkot announces formation of government",
-   "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-   "source": "NPR World",
-   "published": "2026-12-06T22:49:07Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-   "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-   "source": "NPR World",
-   "published": "2026-12-06T22:49:03Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Some scientists have linked tear gas to reproduction issues",
-   "summary": "Cramps, bleeding, even miscarriages: That is what respondents to a French survey described after being exposed to police tear gas. Is the harm caused by tear gas underestimated? And should it be banned?",
-   "link": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-06T16:03:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Germany is desperately seeking its fighter jet of the future",
-   "summary": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
-   "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-06T06:10:00Z",
-   "region": "Europe",
-   "category": "conflict"
   }
  ]
 }
