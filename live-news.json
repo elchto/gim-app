@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T22:31:47Z",
+ "updatedAt": "2026-12-11T12:00:01Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,438 +13,528 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 79,
+ "count": 78,
  "items": [
   {
-   "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-   "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
    "source": "CNBC World",
-   "published": "2026-12-10T22:21:10Z",
+   "published": "2026-12-11T11:57:02Z",
    "region": "Global",
    "category": "economy"
   },
   {
-   "title": "More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live",
-   "summary": "Lawmakers voted against the rule that would send the National Defense Authorization Act and the Foreign Intelligence Surveillance Act to the House floor for a full vote Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "title": "Eritrea condemns UK’s visa ban over migrant returns",
+   "summary": "Home Office has banned all visitors from Eritrea it refused to accept migrant returns Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. On Friday, Eritrea’s information minister, Yemane Meskel, told Agence France-Presse that his country’s government…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
    "source": "The Guardian World",
-   "published": "2026-12-10T22:13:20Z",
+   "published": "2026-12-11T11:48:18Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+   "summary": "A security researcher claims he discovered security flaws in immigration systems of six nations It’s been a quiet morning in Westminster, so we are going to close the blog for the time being. Thanks for following along. Here is a round-up of the headlines in relation to the hack story, plus a few…",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-11T11:46:47Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+   "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email to get newsletter alerts in your inbox in Washington The US House of Representatives on Thursday for a fourth time approved a…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-11T11:46:28Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-   "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9%…",
-   "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-   "source": "The Guardian World",
-   "published": "2026-12-10T22:02:47Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
-   "summary": "Leaders of France, UK, EU and Ukraine welcome swearing in of Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s…",
-   "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-10T22:01:47Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-10T21:51:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Sudan RSF chief says three and a half year war isn't his fault",
-   "summary": "In tonight's programme, the Nobel Peace Prize winner South-Africa's Navi Pillay slammed both the United States and Russia for their \"disgraceful\" attacks on the International Criminal Court as she accepted her award in Oslo. Also, in a rare interview with AP journalist Sam Mednick, RSF chief…",
-   "link": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
-   "source": "France 24",
-   "published": "2026-12-10T21:46:58Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-   "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T21:44:43Z",
+   "published": "2026-12-11T11:40:39Z",
    "region": "Middle East",
    "category": "news"
   },
   {
-   "title": "Israel's economy poised for post-Netanyahu era",
-   "summary": "Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen…",
-   "link": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
-   "source": "France 24",
-   "published": "2026-12-10T21:43:57Z",
-   "region": "Middle East",
+   "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+   "summary": "UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel Full story: UK economy stalled in October as consumers faced higher energy costs US stocks tumble amid fears over AI overspending and higher interest rates The oil price has dropped to…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-11T11:39:07Z",
+   "region": "Europe",
    "category": "economy"
   },
   {
-   "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
-   "summary": "Treasurer says ‘tough but necessary decisions’ have been made to take pressure off inflation as he releases midyear economic and fiscal outlook Myefo 2026 live updates Get our daily political email , free app or daily news podcast Jim Chalmers will delay infrastructure and defence spending into the…",
-   "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+   "title": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
+   "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The…",
+   "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
    "source": "The Guardian World",
-   "published": "2026-12-10T21:39:26Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
-   "summary": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
-   "link": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T21:36:58Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-   "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
-   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T21:36:33Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
-   "summary": "François Picard is pleased to welcome Fabrice Pothier, CEO at the Rasmussen Global think tank, former NATO director of policy planning. “There is some discontent simmering at the surface.” Pothier points to the contrast between the Russian president's account of the war and the situation inside…",
-   "link": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
-   "source": "France 24",
-   "published": "2026-12-10T21:33:10Z",
+   "published": "2026-12-11T11:38:06Z",
    "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-   "summary": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose quixotic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81. The Vincent singer…",
-   "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+   "title": "‘Remorse? For what?’: Podcaster James English convicted of attacking pregnant ex-partner",
+   "summary": "Podcast host with links to the far right sentenced to community payback order for engaging in sustained abuse The manosphere podcaster James English has been sentenced to unpaid community work after he was convicted of attacking his pregnant former partner. The 43-year-old father of three was found…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
    "source": "The Guardian World",
-   "published": "2026-12-10T21:33:07Z",
+   "published": "2026-12-11T11:36:31Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump orders scrutiny of ‘pardon industry’ while becoming an honorary FBI agent | First Thing",
+   "summary": "US president also issues executive order seeking stronger action against minors who commit violent offenses. Plus an astounding revelation about William Shakespeare Good morning. Donald Trump has asked lawyers for the White House to gather information about the lucrative industry surrounding…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+   "source": "The Guardian World",
+   "published": "2026-12-11T11:27:05Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-   "summary": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
-   "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+   "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+   "summary": "Eyeing political and legal pressure, the fallen leader pledges to topple the 'evil, leftist and dangerous government'.",
+   "link": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-10T21:23:28Z",
+   "published": "2026-12-11T11:26:09Z",
    "region": "Middle East",
-   "category": "conflict"
+   "category": "news"
   },
   {
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T21:17:19Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-   "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
-   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T21:14:53Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-   "summary": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T21:08:34Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-   "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-   "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-10T21:05:53Z",
+   "published": "2026-12-11T11:15:53Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "GTA VI sweeps the board at Video Game Awards 2026 with eight wins",
+   "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only…",
+   "link": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+   "source": "The Guardian World",
+   "published": "2026-12-11T11:14:40Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Michigan auto industry under pressure from China, Southern states",
-   "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
-   "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T21:00:01Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-   "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
-   "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T20:59:16Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-   "summary": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu. Fifty-eight lawmakers voted in favour and 50 against Eisenkot's government, with 12 lawmakers abstaining or…",
-   "link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-   "source": "France 24",
-   "published": "2026-12-10T20:54:44Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-   "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-   "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T20:48:22Z",
-   "region": "Global",
    "category": "conflict"
   },
   {
-   "title": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
-   "summary": "Benjamin Netanyahu survived for three decades on and off at the top of Israeli politics, making him the country's longest serving prime minister. The eternal political survivor finally lost his bid to continue on Thursday, outmanoeuvred by a newcomer, former head of the IDF Gadi Eisenkot.",
-   "link": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
-   "source": "France 24",
-   "published": "2026-12-10T20:43:27Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Sindarov beats Gukesh to become world chess champion",
-   "summary": "Uzbek grandmaster Javokhir Sindarov has defeated India's Gukesh Dommaraju to become world chess champion.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+   "title": "Sections of huge medieval church are unearthed in Sudan",
+   "summary": "Archaeologists in Sudan have uncovered more sections of a vast medieval cathedral in Old Dongola",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-10T20:42:20Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-   "summary": "Days after Elon Musk’s SpaceX denied reports that Iran had used Starlink to attack US forces, FRANCE 24 uncovered a photograph of the satellite internet equipment within the ranks of Iran’s Revolutionary Guards. The image, published on a Telegram channel close to the Iranian military, was deleted…",
-   "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-   "source": "France 24",
-   "published": "2026-12-10T20:40:32Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-   "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T20:37:02Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-   "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right…",
-   "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-   "source": "The Guardian World",
-   "published": "2026-12-10T20:28:53Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-   "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday after becoming…",
-   "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-   "source": "The Guardian World",
-   "published": "2026-12-10T20:24:42Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-   "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone…",
-   "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-   "source": "The Guardian World",
-   "published": "2026-12-10T20:24:24Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-   "summary": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T20:22:42Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "summary": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's rule.",
-   "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T20:21:38Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
-   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T20:21:05Z",
+   "published": "2026-12-11T11:11:03Z",
    "region": "Africa",
-   "category": "conflict"
+   "category": "news"
   },
   {
-   "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-   "summary": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
-   "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-   "source": "CNBC World",
-   "published": "2026-12-10T20:17:50Z",
+   "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+   "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
+   "link": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T11:05:38Z",
    "region": "Middle East",
-   "category": "economy"
+   "category": "news"
   },
   {
-   "title": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
+   "title": "🔴 French PM survives no-confidence motions over social security budget plans",
    "summary": "",
-   "link": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+   "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
    "source": "France 24",
-   "published": "2026-12-10T20:16:13Z",
-   "region": "Middle East",
+   "published": "2026-12-11T11:04:34Z",
+   "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+   "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+   "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan UK politics live – latest updates Europe live – latest updates The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders…",
+   "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
    "source": "The Guardian World",
-   "published": "2026-12-10T20:13:00Z",
+   "published": "2026-12-11T11:04:05Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "AI is about to bestow income inequality we’ve never seen before",
+   "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not…",
+   "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+   "source": "The Guardian World",
+   "published": "2026-12-11T11:00:04Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Women in Yemen face growing hardship as war rages on",
-   "summary": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T20:12:28Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Palestinian teenager buried after Israel returns body held for a year",
-   "summary": "The body of 15-year-old Bilal Sabarneh was returned to his family after being held by Israel for more than a year.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-10T20:09:00Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Art Basel Miami Beach sales signal a top-heavy art market",
-   "summary": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
-   "link": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+   "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
    "source": "CNBC World",
-   "published": "2026-12-10T20:00:01Z",
-   "region": "Global",
+   "published": "2026-12-11T10:58:42Z",
+   "region": "Europe",
    "category": "economy"
   },
   {
-   "title": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-   "summary": "Does it mark the start of a new era for Israel? Former army chief of staff Gadi Eisenkot corralling a larger-than-expected left to right, Arab to Jewish ultra-Orthodox coalition to unseat the country’s longest-serving prime minister. We’ll ask about that vote of confidence in parliament and whether…",
-   "link": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
-   "source": "France 24",
-   "published": "2026-12-10T19:50:36Z",
+   "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T10:43:59Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T19:28:58Z",
-   "region": "Asia-Pacific",
+   "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+   "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+   "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T10:32:28Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "In Gaza, I dream of tomatoes and baby clothes",
+   "summary": "For a young woman expecting her first child, even the simplest foods have become a luxury.",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T10:27:09Z",
+   "region": "Middle East",
    "category": "news"
   },
   {
-   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T19:23:11Z",
+   "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+   "summary": "Russia is trying to split Ukraine in two by striking key bridges that divide the country, says President Zelenskyy.",
+   "link": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T10:26:24Z",
    "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "ACROSS AFRICA | New Jack City's Mario Van Peebles tours the Old Continent",
-   "summary": "Tech Education across Africa is on the rise. We head to Ghana to meet students of a Tech accelerator in Accra run by HACSA, an organisation celebrating its 10th anniversary of keeping continents' learners and creators at the cutting edge. Also, families determined to see their kids get ahead in…",
-   "link": "https://www.france24.com/en/across-africa-new-jack-city-s-mario-van-peebles-tours-the-old-continent",
-   "source": "France 24",
-   "published": "2026-12-10T18:44:26Z",
+   "title": "Reframing Morocco: Fatna’s Story",
+   "summary": "A human rights activist brings cinema to young prisoners while confronting her own incarceration in 1970s Morocco.",
+   "link": "https://www.aljazeera.com/video/witness/2026/12/11/reframing-morocco-fatnas-story?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T10:19:00Z",
    "region": "Africa",
    "category": "news"
   },
   {
-   "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-   "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-   "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T18:01:01Z",
+   "title": "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup",
+   "summary": "Utah Jazz comeback to beat Los Angeles Lakers in 120-119 NBA win; victories also for Rockets, Warriors and Mavericks.",
+   "link": "https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T10:13:45Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "summary": "Global stock markets fall over fears US will continue to raise interest rates Business live – latest updates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s…",
+   "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-11T10:10:35Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "What is a US government shutdown?",
+   "summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?",
+   "link": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-11T10:09:00Z",
    "region": "Americas",
    "category": "news"
+  },
+  {
+   "title": "Huge medieval church unearthed in Sudan after centuries",
+   "summary": "In the vast expanse of Sudan's northern desert, archaeologists have resumed work after a hiatus imposed by war on a dig that has uncovered what could be the country's largest medieval church. The discovery offers a rare glimpse into a little-known chapter of African history, when the Christian…",
+   "link": "https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries",
+   "source": "France 24",
+   "published": "2026-12-11T10:08:52Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "UK economy stalls in October but overall growth robust",
+   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-11T10:07:51Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "French PM likely to survive confidence votes, then ram budget through parliament",
+   "summary": "French Prime Minister Sebastien Lecornu ⁠is likely to ​survive two no-confidence votes on Friday, when he is also expected to ram his 2027 budget through parliament, ​exposing his weak minority government to renewed threats to its hold on power. Lecornu has been trying to steer the budget through a…",
+   "link": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+   "source": "France 24",
+   "published": "2026-12-11T10:06:49Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "French PM Lecornu set to survive no-confidence votes with far right support",
+   "summary": "On Tuesday French PM Sebastien Lecornu rammed a social security bill through parliament by invoking Article 49.3 — a constitutional ‌mechanism enabling the government to force legislation through without a vote, unless lawmakers topple it ⁠via a no-confidence motion — triggering two such motions…",
+   "link": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support",
+   "source": "France 24",
+   "published": "2026-12-11T10:05:58Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+   "summary": "Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes…",
+   "link": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+   "source": "France 24",
+   "published": "2026-12-11T10:04:47Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+   "summary": "PRESS REVIEW – Friday, December 11: There is relief but also caution in the Israeli press after Gadi Eisenkot is sworn in as Israel's new prime minister. Also in the news: El Pais reports on the Mexican state of Michoacan, where cartels have evolved in two decades to become organised paramilitary…",
+   "link": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister",
+   "source": "France 24",
+   "published": "2026-12-11T09:58:54Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+   "summary": "President Abelardo De La Espriella has overseen a clampdown on rebel groups and drug gangs since taking power.",
+   "link": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T09:57:12Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+   "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T09:45:23Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+   "summary": "Kozo Tashima expresses concern for FIFA's future should president Gianni Infantino be re-elected in the March election.",
+   "link": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T09:21:52Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+   "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+   "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T08:58:59Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-11T08:45:53Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+   "summary": "A Taliban ban on women delivering polio vaccines has \"serious implications\" for public health, said the World Health Organization (WHO), since female medical staff were essential for an immunisation drive in Afghanistan, where cases of the infectious disease are rising.",
+   "link": "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk",
+   "source": "France 24",
+   "published": "2026-12-11T08:19:28Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "French clubs enjoy an unbeaten night in Europe",
+   "summary": "All four French clubs involved in European competitions on Thursday remained unbeaten. In the Europa League, Marseille (24th) drew 1-1 with Celta Vigo. Lyon (18th) also shared the points with Union Saint-Gilloise (2-2), while Rennes (17th) came from behind to beat Dinamo Zagreb (2-1). In the…",
+   "link": "https://www.france24.com/en/tv-shows/sports/20261211-french-clubs-enjoy-an-unbeaten-night-in-europe",
+   "source": "France 24",
+   "published": "2026-12-11T08:12:09Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Eritreans flee to the mountains as military call-up intensifies",
+   "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+   "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T08:02:42Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+   "summary": "Russia conducted overnight ballistic missile strikes on Dnipro, Kyiv and other Ukrainian regions, including an “extremely loud” attack on a Dnipro street from where FRANCE 24’s Gulliver Cragg reported Friday. Kyiv’s Southern Bridge was damaged and was closed Thursday night, and was reopened for…",
+   "link": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
+   "source": "France 24",
+   "published": "2026-12-11T08:00:03Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+   "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T07:26:54Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+   "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T07:02:01Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "UK economy stalled in October as consumers faced higher energy costs",
+   "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Business live – latest updates Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East. Figures from the…",
+   "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+   "source": "The Guardian Economics",
+   "published": "2026-12-11T07:01:21Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "What GWR renationalisation means for passengers",
+   "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-11T06:20:05Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Mice destroy £10k of donated toys before Christmas",
+   "summary": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
+   "link": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-11T06:19:42Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Christmas gifts donated for 1,400 children",
+   "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
+   "link": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-11T06:15:25Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Cubans' mental health at breaking point as US blockade bites",
+   "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T06:03:06Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+   "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T06:02:14Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+   "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+   "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T06:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Africa's $10bn startup boom in question as firms close shop",
+   "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+   "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T04:57:17Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Who is Time Person of The Year Dario Amodei?",
+   "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T04:44:15Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-11T04:17:38Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Ursula von der Leyen rules out third term as EU chief",
+   "summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
+   "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-11T04:01:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "source": "CNBC World",
+   "published": "2026-12-11T01:35:49Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+   "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-11T01:34:21Z",
+   "region": "Global",
+   "category": "economy"
   },
   {
    "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
    "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to…",
    "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
    "source": "The Guardian Economics",
-   "published": "2026-12-10T17:35:49Z",
+   "published": "2026-12-10T23:21:48Z",
    "region": "Global",
    "category": "economy"
   },
   {
-   "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T17:31:39Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "How much crime is there on the New York City subway?",
-   "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T16:46:44Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "What can Germany's far-right AfD do with its new power in east?",
-   "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-10T16:12:12Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-   "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-   "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T15:32:07Z",
-   "region": "Global",
+   "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+   "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9%…",
+   "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "source": "The Guardian Economics",
+   "published": "2026-12-10T22:02:47Z",
+   "region": "Americas",
    "category": "economy"
   },
   {
@@ -457,33 +547,6 @@
    "category": "economy"
   },
   {
-   "title": "Gatwick Airport announces £7bn investment",
-   "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
-   "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T14:54:14Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "US inflation steady at 3.7% - here's what is happening with prices",
-   "summary": "US inflation eased slightly in November due to lower petrol prices.",
-   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T14:37:50Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-   "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T14:17:21Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
    "title": "Can India's rare earth industry challenge China's dominance?",
    "summary": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
    "link": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf",
@@ -493,15 +556,6 @@
    "category": "news"
   },
   {
-   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-   "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T13:26:22Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
    "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
@@ -509,24 +563,6 @@
    "published": "2026-12-10T13:18:59Z",
    "region": "Europe",
    "category": "conflict"
-  },
-  {
-   "title": "Politicians approve budget 'to steady ship'",
-   "summary": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
-   "link": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T13:11:28Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-   "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-10T12:48:14Z",
-   "region": "Europe",
-   "category": "economy"
   },
   {
    "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
@@ -557,7 +593,7 @@
   },
   {
    "title": "What to know about Israel's new government",
-   "summary": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday night local time, following the historic elections in October.",
+   "summary": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
    "source": "NPR World",
    "published": "2026-12-10T09:44:44Z",
@@ -628,24 +664,6 @@
    "category": "conflict"
   },
   {
-   "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
-   "summary": "Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.",
-   "link": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-09T18:00:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Nigeria: Can technology deliver credible 2027 elections?",
-   "summary": "As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they help to rebuild public trust in an electoral process plagued by questions of credibility?",
-   "link": "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-09T15:52:00Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
    "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
    "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
    "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
@@ -696,33 +714,6 @@
    "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
    "source": "The Guardian Economics",
    "published": "2026-12-09T06:00:05Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
-   "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European…",
-   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "source": "The Guardian Economics",
-   "published": "2026-12-08T15:45:53Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Soaring prices: Can central banks bring inflation under control?",
-   "summary": "Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.",
-   "link": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
-   "source": "DW Business",
-   "published": "2026-12-08T10:52:00Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Grand Theft Auto VI helps drive UK card spending to next level",
-   "summary": "Barclays figures show transactions rose 2.6% year on year in November to reach highest level since April last year Britain’s retailers have reported a sales increase driven by Grand Theft Auto VI after card spending rose to the highest level for more than a year and a half in November. In a…",
-   "link": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-   "source": "The Guardian Economics",
-   "published": "2026-12-08T06:00:51Z",
    "region": "Europe",
    "category": "economy"
   }
