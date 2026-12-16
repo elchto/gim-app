@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:55:58Z",
+ "updatedAt": "2026-12-16T23:59:37Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,13 +16,463 @@
  "count": 80,
  "items": [
   {
+   "title": "Senate passes bill banning Chinese automakers in U.S.",
+   "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T23:54:43Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T23:48:39Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+   "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T23:48:08Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+   "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she struggled with “psychological challenges” and…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+   "source": "The Guardian World",
+   "published": "2026-12-16T23:44:59Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+   "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks, with Woolworths online shopping to remain down until 2027. Follow the latest news about data breaches today. Parliamentary inquiry weighing up Australia’s preparedness in…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-16T23:43:47Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+   "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "source": "NPR World",
+   "published": "2026-12-16T23:35:16Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-16T23:29:28Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+   "summary": "Rule change is a further expansion of gun rights across national park system and in general under Trump administration Visitors to US national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, the National Park Service announced…",
+   "link": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+   "source": "The Guardian World",
+   "published": "2026-12-16T23:20:51Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+   "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T23:18:14Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
    "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
    "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
    "source": "CNBC World",
-   "published": "2026-12-16T17:52:01Z",
+   "published": "2026-12-16T23:11:24Z",
    "region": "Americas",
    "category": "economy"
+  },
+  {
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T23:10:02Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+   "summary": "Corals around the world are at risk as well, a new report says, with 30% of Australia’s world heritage site under threat Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming…",
+   "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+   "source": "The Guardian World",
+   "published": "2026-12-16T23:09:10Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+   "summary": "Case presents the court with another chance to address scope of gun rights, which it has broadened in other rulings The US supreme court agreed on Wednesday to weigh the legality of ⁠a New Jersey law ⁠limiting how much ammunition a ​gun’s magazine can hold, giving the justices another chance to…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+   "source": "The Guardian World",
+   "published": "2026-12-16T23:07:00Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+   "summary": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwarted suspected plans…",
+   "link": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+   "source": "France 24",
+   "published": "2026-12-16T23:03:40Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
+   "summary": "Liberals and Nationals fall short of 21 seats needed for upper house majority as results for Legislative Council declared Victorian election results: map and seat counts See all our Victoria state election coverage The Victorian Coalition government will need support from One Nation, the Greens or…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-16T22:50:11Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Banksy confirms new mural on Newport vape shop is his work",
+   "summary": "Artwork depicting a yellow hot air balloon crashing into two electricity pylons was first spotted in November The street artist Banksy has confirmed that a mural depicting a yellow hot air balloon with a large smiley face crashing into two electricity pylons is his work. The mural was painted on…",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
+   "source": "The Guardian World",
+   "published": "2026-12-16T22:49:24Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+   "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T22:45:46Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
+   "summary": "Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on Wednesday in his ancestral village of Piaracu. The Kayapo chief, who died on Monday aged 94, was mourned by members of his community and…",
+   "link": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+   "source": "France 24",
+   "published": "2026-12-16T22:45:20Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T22:44:02Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+   "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T22:38:57Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+   "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which…",
+   "link": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+   "source": "France 24",
+   "published": "2026-12-16T22:37:13Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-16T22:33:13Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T22:32:00Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-16T22:31:12Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "What to expect in Andy Burnham’s 10-year plan",
+   "summary": "The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with Europe Andy Burnham’s 10-year plan is coming, and just before Christmas as promised. The prime minister will set out the blueprint for, not just this parliament, but what…",
+   "link": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+   "source": "The Guardian World",
+   "published": "2026-12-16T22:30:56Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Latvian security guard jailed for spying for Russia",
+   "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T22:15:30Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "source": "CNBC World",
+   "published": "2026-12-16T21:58:12Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "EU, India sign 'mother of all trade deals'",
+   "summary": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for electrical equipment, autos, textiles…",
+   "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+   "source": "France 24",
+   "published": "2026-12-16T21:56:57Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T21:50:42Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Google agrees to $1bn settlement over AI use in schools",
+   "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+   "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T21:48:39Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Uganda arrests former army chief on subversion charges",
+   "summary": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group, formerly known as the M23, have advanced to within a few kilometers of the town of Uvira. And a gloomy outcome for South Africa's Mamelodi Sundowns after…",
+   "link": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+   "source": "France 24",
+   "published": "2026-12-16T21:33:18Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T21:30:21Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-16T21:27:42Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+   "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+   "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T21:19:43Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-16T21:15:58Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T21:04:10Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T20:59:38Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+   "summary": "Speaking with FRANCE 24's Monte Francis, Sean Wiswesser, Former CIA Chief of Station and Author of “Tradecraft, Tactics, and Dirty Tricks: Russian Intelligence and Putin’s Secret War”, says that Russia \"is capable of absorbing incredible losses\" while NATO has been \"engaging in largely empty…",
+   "link": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+   "source": "France 24",
+   "published": "2026-12-16T20:52:44Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+   "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+   "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+   "source": "NPR World",
+   "published": "2026-12-16T20:51:51Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+   "summary": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T20:50:26Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T20:46:34Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
+   "summary": "",
+   "link": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+   "source": "France 24",
+   "published": "2026-12-16T20:41:07Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "summary": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
+   "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-16T20:36:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Alaska says no criminality in same-name US Senate race investigation",
+   "summary": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T20:35:55Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
+   "summary": "Did Donald Trump really tell Emmanuel Macron he had “absolutely no respect” for him at the G20 summit? A viral video purports to show the US president insulting his French counterpart, with some posts claiming he endorsed Marine Le Pen for 2027. While Trump did express his lack of respect for some…",
+   "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+   "source": "France 24",
+   "published": "2026-12-16T20:34:51Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+   "summary": "",
+   "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+   "source": "France 24",
+   "published": "2026-12-16T20:13:49Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T20:08:52Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "summary": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-16T20:04:59Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+   "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T19:26:16Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-16T19:05:16Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+   "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-16T18:10:29Z",
+   "region": "Americas",
+   "category": "news"
   },
   {
    "title": "Florida couple charged after pet raccoon kills baby at nursery",
@@ -43,85 +493,13 @@
    "category": "news"
   },
   {
-   "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
-   "summary": "Ilyas Akhtar, 22, told police he travelled to Windsor in 2025 to ‘carry out a stabbing attack and a soldier beheading’ A self-styled “lone wolf” terrorist who plotted to behead a soldier in Windsor and wrote about his wish to behead members of the royal family has been jailed for 20 years. Ilyas…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:43:48Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T17:37:36Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
-   "summary": "Homewares retailer Lakeland reports separate hack involving third-party provider while shoppers at The Range advised to change their passwords after payment card details accessed Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’…",
-   "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:37:19Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Burnham to bring in laws to shine light on lobbying after Mandelson scandal",
-   "summary": "Exclusive: Government promises overhaul of system, saying register lacks detail of what lobbying has taken place Andy Burnham’s government is to bring in new laws to shine more light on lobbying in the wake of the Peter Mandelson scandal. The government promised on Wednesday to increase…",
-   "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:32:12Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:31:35Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-   "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow…",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:30:57Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-   "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
-   "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T17:30:02Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
-   "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached its 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home…",
+   "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells…",
    "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-   "source": "The Guardian World",
+   "source": "The Guardian Economics",
    "published": "2026-12-16T17:28:12Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
-   "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old pupils. The 54-year-old teacher taped the…",
-   "link": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:25:18Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "Could US President Trump push for military intervention in Cuba?",
@@ -133,274 +511,13 @@
    "category": "conflict"
   },
   {
-   "title": "\"There is no democracy without free, independent, verified and balanced information\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
-   "source": "France 24",
-   "published": "2026-12-16T17:19:41Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "\"People need reliable information to make their own opinion based on facts\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts",
-   "source": "France 24",
-   "published": "2026-12-16T17:19:24Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
-   "source": "France 24",
-   "published": "2026-12-16T17:19:06Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-also-about-protecting-journalists-that-are-more-and-more-under-pressure",
-   "source": "France 24",
-   "published": "2026-12-16T17:18:46Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "\"We can never be complacent about the risk of interference in our elections\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-we-can-never-be-complacent-about-the-risk-of-interference-in-our-elections",
-   "source": "France 24",
-   "published": "2026-12-16T17:18:24Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.",
-   "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T17:18:16Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "\"We need independent and trustworthy information so that people can make up their mind\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-we-need-independent-and-trustworthy-information-so-that-people-can-make-up-their-mind",
-   "source": "France 24",
-   "published": "2026-12-16T17:17:57Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Chipotle to ditch Teflon grills and cookware after social media backlash",
-   "summary": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns Chipotle has announced it will ditch its Teflon grills and cookware as it faces social media outrage over the company’s use of toxic chemicals to prepare meat for its Mexican fare…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:17:05Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Shocking video of farmed Norwegian salmon prompts call for ban",
-   "summary": "European consumer group Foodwatch is calling for a ban on Norwegian salmon after releasing footage documenting what it describes as a \"food scandal\" at fish farms. According to Foodwatch, the images were taken last summer at three fish farms in Norway operated by Mowi, the world's largest producer…",
-   "link": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
-   "source": "France 24",
-   "published": "2026-12-16T17:16:50Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Burnham ready to cut public spending to fund 10-year plan as he warns of ‘tough decisions’",
-   "summary": "PM says strategy will radically redraw UK’s energy system and essential services to reduce costs, but rules out tax cuts UK politics live – latest updates Andy Burnham has said he is prepared to cut public spending to fund his 10-year-plan for Britain , warning there would be “tough decisions” in…",
-   "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-cut-spending-10-year-plan-tough-decisions",
-   "source": "The Guardian World",
-   "published": "2026-12-16T17:00:49Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T17:00:01Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-   "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-   "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T16:59:29Z",
+   "title": "Two arrested in fraud investigation at Evri",
+   "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+   "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-16T16:53:13Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T16:54:50Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "\"It is essential for the EU to have its own cloud, social networks and AI\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-it-is-essential-for-the-eu-to-have-its-own-cloud-social-networks-and-ai",
-   "source": "France 24",
-   "published": "2026-12-16T16:49:44Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "\"I very much like the initiative presented by French and German journalists\"",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261216-it-is-important-for-journalists-to-work-together-to-counter-disinformation",
-   "source": "France 24",
-   "published": "2026-12-16T16:47:29Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T16:46:13Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T16:42:26Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-   "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T16:39:42Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-   "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T16:20:50Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "source": "CNBC World",
-   "published": "2026-12-16T16:20:01Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-   "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T16:15:23Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "International coalition appeals to church leaders to act on Palestine",
-   "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-   "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T16:14:11Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Israeli forces raid school, detain students in occupied West Bank",
-   "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T16:07:43Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T16:02:12Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "US states seek moratorium on AI development without safeguards",
-   "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-   "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T15:55:41Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Beyond politics: Viral moments from this year’s G20 summit",
-   "summary": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T15:47:14Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-   "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-   "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T15:46:04Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-   "summary": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T15:42:52Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-   "summary": "Gaza families struggle to survive winter as rain floods displacement tents",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T15:29:24Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Khelif empowering a new generation of female boxers",
-   "summary": "Khelif empowering a new generation of female boxers",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-16T15:25:20Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "Iran: How war and poverty are militarizing classrooms",
@@ -430,24 +547,6 @@
    "category": "economy"
   },
   {
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T14:22:58Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-   "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-   "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T14:21:56Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Travelodge criticised for ending bookings for rough sleepers",
    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
    "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
@@ -475,38 +574,11 @@
    "category": "news"
   },
   {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-16T13:27:46Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
    "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
    "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "published": "2026-12-16T12:59:23Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Why cyber hacking is helping revive technology many thought obsolete",
-   "summary": "A family business is helping Kodak's return to the international microfilm market.",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-16T12:39:36Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "What is happening to UK prices?",
-   "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-16T12:28:25Z",
    "region": "Europe",
    "category": "economy"
   },
@@ -518,24 +590,6 @@
    "published": "2026-12-16T12:21:39Z",
    "region": "Asia-Pacific",
    "category": "news"
-  },
-  {
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-16T12:01:59Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Is Christmas more expensive this year?",
-   "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
-   "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-16T11:50:47Z",
-   "region": "Europe",
-   "category": "economy"
   },
   {
    "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
@@ -556,17 +610,8 @@
    "category": "economy"
   },
   {
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-16T09:11:30Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
    "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Business live – latest updates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured…",
+   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index…",
    "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
    "source": "The Guardian Economics",
    "published": "2026-12-16T08:27:48Z",
@@ -689,51 +734,6 @@
    "published": "2026-12-15T13:58:16Z",
    "region": "Asia-Pacific",
    "category": "news"
-  },
-  {
-   "title": "India-EU trade deal: The real test begins for Indian firms",
-   "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?",
-   "link": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-15T13:22:00Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-   "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-   "source": "NPR World",
-   "published": "2026-12-15T12:31:01Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-   "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "source": "NPR World",
-   "published": "2026-12-15T11:11:00Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "source": "NPR World",
-   "published": "2026-12-15T10:16:20Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "UK wage growth grinds to halt and unemployment rises",
-   "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to the latest official snapshot of the jobs market…",
-   "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "source": "The Guardian Economics",
-   "published": "2026-12-15T08:24:26Z",
-   "region": "Europe",
-   "category": "economy"
   }
  ]
 }
