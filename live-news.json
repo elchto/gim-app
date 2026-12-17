@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T12:55:26Z",
+ "updatedAt": "2026-12-17T18:23:57Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,177 +13,510 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 78,
+ "count": 79,
  "items": [
   {
-   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-   "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+   "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
    "source": "CNBC World",
-   "published": "2026-12-17T12:48:31Z",
-   "region": "Asia-Pacific",
+   "published": "2026-12-17T18:13:56Z",
+   "region": "Global",
    "category": "economy"
   },
   {
-   "title": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
-   "summary": "Prime minister addresses Commons on his 10-year plan and says an elected senate of the nations and regions will replace the upper chamber Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a…",
+   "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+   "summary": "Commerce secretary adds Nvidia CEO should not face criminal charges during combative Senate banking hearing Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday that he expected Alice Huang, the…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "source": "The Guardian World",
+   "published": "2026-12-17T18:12:02Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Epstein files showdown: why did Trump try to stop the release? - The Latest",
+   "summary": "Donald Trump’s last minute attempt to stop the release of more Epstein files has been overwhelmingly rejected by Congress. The president had tried to veto the Epstein Files Transparency Act II, a bill that would have forced his administration to release more files. The legislation had overwhelming…",
+   "link": "https://www.theguardian.com/news/audio/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
+   "source": "The Guardian World",
+   "published": "2026-12-17T18:07:47Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
+   "summary": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+   "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T18:06:30Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T18:03:06Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+   "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T18:01:52Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care…",
    "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
    "source": "The Guardian World",
-   "published": "2026-12-17T12:48:04Z",
+   "published": "2026-12-17T18:00:13Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-   "summary": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland Poundland has been sold to a little-known Blackburn-based businessman in a last-ditch rescue deal that is set to save more than 10,000 jobs just before Christmas. Salim Patel, the co-founder of the…",
-   "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+   "title": "House overrides Trump’s veto of Epstein bill – live",
+   "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US email The House debate on overriding…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
    "source": "The Guardian World",
-   "published": "2026-12-17T12:47:10Z",
-   "region": "Europe",
-   "category": "economy"
+   "published": "2026-12-17T17:56:54Z",
+   "region": "Americas",
+   "category": "news"
   },
   {
-   "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
-   "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision Bank of England leaves interest rates on hold at 4% Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard. Trainline are down 15% this morning, after the PM…",
-   "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-   "source": "The Guardian Economics",
-   "published": "2026-12-17T12:43:03Z",
-   "region": "Europe",
-   "category": "economy"
+   "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+   "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from…",
+   "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+   "source": "The Guardian World",
+   "published": "2026-12-17T17:52:54Z",
+   "region": "Americas",
+   "category": "news"
   },
   {
-   "title": "CPS releases new guidance on gangs and drill music to prevent racial bias in trials",
-   "summary": "Campaigners welcome development but say further ‘statutory safeguards’ requiring expert evidence are needed Criminal prosecutors have announced a shake-up of how they deal with gangs and drill music as a result of concerns young black men are being unjustly affected by bias and stereotyping. In an…",
-   "link": "https://www.theguardian.com/law/2026/dec/17/cps-new-guidance-gangs-drill-music-prevent-racial-bias",
+   "title": "Smartphone ban and free buses among measures in Burnham’s 10-year plan to ‘reclaim childhood’",
+   "summary": "The plans, which also took aim at the impact of ‘big tech’ on children, got a mixed response from experts A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among a raft of measures intended to “reclaim childhood” in Andy Burnham’s 10-year…",
+   "link": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
    "source": "The Guardian World",
-   "published": "2026-12-17T12:42:08Z",
+   "published": "2026-12-17T17:48:35Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+   "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T17:46:04Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Florida woman, 86, arrested 56 years after husband’s beheaded body found on country road",
+   "summary": "Clyde Coppage’s body was found in a New York snow drift in 1970 with no head, no hands and an X carved into its chest An 86-year-old Florida woman has been charged with murdering her husband more than 50 years after his body was found in upstate New York with no head, no hands and an X carved into…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/florida-woman-arrested-50-year-old-murder",
+   "source": "The Guardian World",
+   "published": "2026-12-17T17:44:45Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Ginette Kolinka: Macron leads tribute to Holocaust survivor",
-   "summary": "French President Emmanuel Macron lead a national tribute on Thursday to Holocaust survivor anti-discrimination campaigner Ginette Kolinka, who died earlier this month at the age of 101. \"She knew how to put words to the unspeakableness of the Shoah. To save the traces of what had happened. Telling…",
-   "link": "https://www.france24.com/en/video/20261217-ginette-kolinka-macron-leads-tribute-to-holocaust-survivor",
-   "source": "France 24",
-   "published": "2026-12-17T12:35:56Z",
+   "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T17:40:41Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+   "summary": "While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited UK politics live – latest updates Continue reading...",
+   "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+   "source": "The Guardian World",
+   "published": "2026-12-17T17:39:14Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Bank of England holds interest rates at 4%, against expectations",
-   "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T17:37:09Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+   "summary": "Tammy Bruce ousted amid reports that her relationship with Trump officials had been strained over the last year Tammy Bruce , the deputy US ambassador to the United Nations, has been fired after reports that Donald Trump had grown frustrated with her. “Yesterday was my last day serving in the Trump…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+   "source": "The Guardian World",
+   "published": "2026-12-17T17:32:22Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+   "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
    "source": "CNBC World",
-   "published": "2026-12-17T12:34:42Z",
+   "published": "2026-12-17T17:08:07Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Banksy: New artwork unveiled in Wales",
+   "summary": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a smiley face tangled in power lines.",
+   "link": "https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales",
+   "source": "France 24",
+   "published": "2026-12-17T17:03:32Z",
    "region": "Europe",
    "category": "economy"
   },
   {
-   "title": "House moves to override Trump’s last-minute veto of Epstein bill – live",
-   "summary": "Republican House speaker to call vote to override Trump’s veto; president called bill ‘unconstitutional’ in a statement as he denied the measure from becoming law Sign up for the Breaking News US email to get newsletter alerts in your inbox in Washington Howard Lutnick , the US commerce secretary…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-17T12:29:28Z",
+   "title": "Nike is set to report earnings after the bell. Here's what to expect",
+   "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
+   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T17:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+   "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:51:48Z",
    "region": "Americas",
    "category": "news"
+  },
+  {
+   "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+   "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:50:34Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T16:47:40Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Landslide in Peru’s Andean region kills at least 13",
+   "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:43:08Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+   "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:42:17Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T16:38:34Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
+   "summary": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given local businesses an…",
+   "link": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
+   "source": "France 24",
+   "published": "2026-12-17T16:38:27Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "France scraps legal obligation for married couples to have sex",
+   "summary": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex.",
+   "link": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+   "source": "France 24",
+   "published": "2026-12-17T16:37:33Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-17T16:30:26Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+   "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:27:32Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Bank of England leaves interest rates on hold at 4%",
+   "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills…",
+   "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "source": "The Guardian Economics",
+   "published": "2026-12-17T16:19:44Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "source": "CNBC World",
+   "published": "2026-12-17T16:17:21Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+   "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T16:16:57Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "France ends legal obligation for married couples to have sex",
+   "summary": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which…",
+   "link": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
+   "source": "France 24",
+   "published": "2026-12-17T15:56:53Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+   "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T15:55:52Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Trump claims will veto Epstein bill 'again and again'",
+   "summary": "US President Donald Trump claimed he would veto a bill forcing the release of more Jeffrey Epstein files \"again and again\" if Congress overrides his veto Thursday, despite not having the constitutional power to do so. Lawmakers have said they will vote on overriding Trump's announcement minutes…",
+   "link": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+   "source": "France 24",
+   "published": "2026-12-17T15:54:53Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T15:54:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+   "summary": "A former Ugandan army commander was arrested on Tuesday on charges of subversion and other crimes against the state, the military said, in the latest crackdown on opposition figures. Prominent opposition leader Gregory Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and…",
+   "link": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+   "source": "France 24",
+   "published": "2026-12-17T15:53:31Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
+   "summary": "The US Justice Department will \"very soon\" indict Alice Huang, the Chinese businesswoman at the heart of the Nvidia scandal, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday. Beijing has denied claims that Alice Huang, who had an affair with Nvidia CEO Jensen Huang…",
+   "link": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+   "source": "France 24",
+   "published": "2026-12-17T15:53:04Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+   "summary": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding an already difficult situation. Fighters from the FRN group – formerly known as the M23 – have advanced to within a…",
+   "link": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+   "source": "France 24",
+   "published": "2026-12-17T15:51:49Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Dakar 2026: Workers claim unpaid wages after African Olympic event",
+   "summary": "Dakar 2026 may be over, but for hundreds of people who helped organise Africa's first-ever Olympic event, the story is far from over. Around 700 workers say they are still waiting to receive their November salaries and end-of-contract benefits. In a petition that gathered more than 1,600 signatures…",
+   "link": "https://www.france24.com/en/video/20261217-dakar-2026-workers-claim-unpaid-wages-after-african-olympic-event",
+   "source": "France 24",
+   "published": "2026-12-17T15:50:00Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened",
+   "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision Bank of England leaves interest rates on hold at 4% Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard. Trainline are down 15% this morning, after the PM…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-17T15:46:03Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+   "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T15:43:36Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-17T15:34:08Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+   "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+   "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T15:30:49Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
+   "summary": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia",
+   "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
+   "source": "DW Business",
+   "published": "2026-12-17T15:24:00Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+   "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T14:55:05Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "ECB raises interest rates again amid Iran war energy inflation",
+   "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+   "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-17T14:54:00Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T14:42:20Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+   "summary": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
+   "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-17T14:28:00Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "India's energy security faces major test amid Middle East conflict",
+   "summary": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
+   "link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-17T14:27:00Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-17T14:04:59Z",
+   "region": "Europe",
+   "category": "economy"
   },
   {
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-17T12:29:05Z",
+   "published": "2026-12-17T14:03:48Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "France's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute",
-   "summary": "French President Emmanuel Macron Thursday took aim at the father of far-right frontrunner Marine Le Pen over remarks describing the Nazi gas chambers as a \"detail of history\" during a tribute to late Holocaust survivor Ginette Kolinka. Macron presided over the ceremony in Paris honouring Kolinka…",
-   "link": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute",
-   "source": "France 24",
-   "published": "2026-12-17T12:28:56Z",
-   "region": "Europe",
+   "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+   "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+   "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T13:52:29Z",
+   "region": "Global",
    "category": "news"
-  },
-  {
-   "title": "‘Streets on fire’: Political violence grips Israel for another night",
-   "summary": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T12:27:16Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-   "summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T12:25:37Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-   "summary": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
-   "link": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T12:23:30Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-   "summary": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T12:20:40Z",
-   "region": "Europe",
-   "category": "conflict"
   },
   {
    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
    "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
-   "published": "2026-12-17T12:20:07Z",
+   "published": "2026-12-17T13:43:08Z",
    "region": "Europe",
    "category": "economy"
   },
   {
-   "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
-   "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "title": "Staff and customers relieved budget retailer Poundland saved",
+   "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
+   "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
-   "published": "2026-12-17T12:18:37Z",
+   "published": "2026-12-17T13:35:42Z",
    "region": "Global",
    "category": "economy"
   },
   {
-   "title": "Danish police seize seven reindeer from van and launch search for owner",
-   "summary": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van headed for Germany. The animals were discovered during a check at a motorway rest area in southern Denmark. Continue…",
-   "link": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-   "source": "The Guardian World",
-   "published": "2026-12-17T12:17:34Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-   "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-   "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T12:17:23Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable",
-   "summary": "In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light back in 2024, when the Cambodian authorities arrested 20 pregnant Filipino women involved in an illegal surrogacy ring. Since then, the…",
-   "link": "https://www.france24.com/en/tv-shows/focus/20261217-surrogacy-in-the-philippines-lack-of-legal-framework-leaves-women-vulnerable",
-   "source": "France 24",
-   "published": "2026-12-17T12:13:43Z",
-   "region": "Asia-Pacific",
+   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+   "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T12:55:51Z",
+   "region": "Global",
    "category": "news"
   },
   {
@@ -192,42 +525,6 @@
    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
    "source": "NPR World",
    "published": "2026-12-17T12:13:24Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-   "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T12:13:04Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Senate of the nations to replace House of Lords under Burnham’s 10-year plan",
-   "summary": "PM plans to replace unelected peers by 2030 with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to replace the House of Lords with a senate of the nations and regions by 2030, as he gears up for a showdown…",
-   "link": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
-   "source": "The Guardian World",
-   "published": "2026-12-17T12:09:15Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-17T12:08:21Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Congress looks set to overturn Trump’s veto on more Epstein disclosures | First Thing",
-   "summary": "Two-thirds majority in House and Senate would pass bill without Trump’s signature. Plus, a stunning interactive look at spectacular new Nasa images Don’t already get First Thing in your inbox? Sign up here Good morning. Congress is likely to override Donald Trump’s last minute veto of a bill that…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
-   "source": "The Guardian World",
-   "published": "2026-12-17T12:06:02Z",
    "region": "Americas",
    "category": "news"
   },
@@ -241,192 +538,12 @@
    "category": "economy"
   },
   {
-   "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-   "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining…",
-   "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-17T12:01:08Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Bank of England leaves interest rates on hold at 4%",
-   "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for a winter rise in energy bills…",
-   "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-   "source": "The Guardian World",
-   "published": "2026-12-17T12:00:49Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-   "summary": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T11:56:50Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-   "summary": "Gaurav Srivastava is accused of impersonating a CIA operative.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T11:44:57Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-   "summary": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T11:42:25Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T11:40:02Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "LIVE: Coffin of holocaust survivor Ginette Kolinka arrives at Les Invalides for national tribute",
-   "summary": "The coffin of Ginette Kolinka, Holocaust survivor and tireless witness of the horrors of Auschwitz, has arrived at Les Invalides in Paris, where a national tribute is currently being held in her honour. The ceremony pays tribute to a life devoted to remembrance, passing on the memory of the…",
-   "link": "https://www.france24.com/en/video/20261217-live-coffin-of-holocaust-survivor-ginette-kolinka-arrives-at-les-invalides-for-national-tribute",
-   "source": "France 24",
-   "published": "2026-12-17T11:30:14Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T11:22:57Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T11:20:14Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
-   "summary": "PRESS REVIEW – Thursday, December 17: British papers are reacting to the BBC’s funding shakeup and the universal levy of £150 on all households. Next: A Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine. Also: A world-first study will give cocaine vapes to crack addicts…",
-   "link": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
-   "source": "France 24",
-   "published": "2026-12-17T11:08:53Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-   "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T11:08:12Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Going overboard for Christmas: German family sets decorated tree world record",
-   "summary": "A christmas forest... in the middle of the living room. A German family has just broken its own world record for the largest amount of decorated christmas trees in one place. Meet Thomas Jeromin, a man whose passion for christmas goes far beyond a simple dinner and presents.",
-   "link": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
-   "source": "France 24",
-   "published": "2026-12-17T11:07:13Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Is China's AI boom starting to show signs of being a bubble?",
    "summary": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
    "link": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-17T11:07:00Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Pre-loved presents: France turns to secondhand shopping this Christmas",
-   "summary": "As inflation continues to squeeze household budgets, more and more people in France are turning to secondhand goods for their Christmas shopping. A recent survey found that nine in ten consumers are now open to buying pre-owned gifts to put under the tree. So what are savvy shoppers snapping up…",
-   "link": "https://www.france24.com/en/video/20261217-pre-loved-presents-france-turns-to-secondhand-shopping-this-christmas",
-   "source": "France 24",
-   "published": "2026-12-17T11:04:57Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "EU leaders agree Ukraine can take further step in membership bid",
-   "summary": "European Union ⁠leaders agreed on Wednesday ​to advance Ukraine's bid to join the bloc by opening up the ​full range of membership negotiations even as the country battles Russia's invasion. The ‌EU accession process generally involves years-long negotiations, further complicated in ⁠the case of…",
-   "link": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
-   "source": "France 24",
-   "published": "2026-12-17T11:04:00Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
-   "summary": "Russia continues to pound Ukraine’s energy infrastructure. In parts of the capital, Kyiv, and other cities, power cuts have become so frequent that, this winter, the lights are off more often than they’re on. FRANCE 24’s correspondent Gulliver Cragg has been granted rare access to one of Ukraine’s…",
-   "link": "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations",
-   "source": "France 24",
-   "published": "2026-12-17T11:02:12Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-   "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-   "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T10:59:20Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T10:58:14Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-   "summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:58:02Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-   "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-   "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T10:55:00Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-   "summary": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T10:49:08Z",
-   "region": "Europe",
    "category": "news"
   },
   {
@@ -439,48 +556,12 @@
    "category": "news"
   },
   {
-   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T10:07:29Z",
+   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+   "source": "NPR World",
+   "published": "2026-12-17T09:26:44Z",
    "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-17T10:07:16Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Treasury yields rise as stocks recover and oil climbs",
-   "summary": "Treasury yields continued to push higher on Thursday morning, as stocks rebounded and oil prices climbed.",
-   "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T09:59:56Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Rising demand for charity's food and fuel vouchers",
-   "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
-   "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-17T09:36:04Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Nigeria hit by nationwide blackout after power grid collapse",
-   "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T09:33:39Z",
-   "region": "Africa",
    "category": "news"
   },
   {
@@ -493,36 +574,9 @@
    "category": "conflict"
   },
   {
-   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T08:56:23Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "source": "CNBC World",
-   "published": "2026-12-17T08:01:06Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-   "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-17T07:58:48Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Between hope and regret: South African refugees in the US",
+   "title": "South African refugees in US live between hope and regret",
    "summary": "The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
-   "link": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-world-4025-rdf",
+   "link": "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-17T07:28:00Z",
    "region": "Americas",
@@ -592,9 +646,9 @@
    "category": "economy"
   },
   {
-   "title": "Could US President Trump push for military intervention in Cuba?",
-   "summary": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
-   "link": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+   "title": "Could Trump push for military intervention in Cuba?",
+   "summary": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is President Trump hoping for a repeat of what happened in Venezuela?",
+   "link": "https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-16T17:22:00Z",
    "region": "Americas",
@@ -608,15 +662,6 @@
    "published": "2026-12-16T14:31:00Z",
    "region": "Middle East",
    "category": "conflict"
-  },
-  {
-   "title": "India-US trade deal: What's at stake for the Indian economy?",
-   "summary": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
-   "link": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-16T14:27:00Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
   },
   {
    "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
@@ -646,15 +691,6 @@
    "category": "news"
   },
   {
-   "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-   "summary": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-   "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-16T11:11:00Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
    "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
    "summary": "Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously…",
    "link": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
@@ -682,15 +718,6 @@
    "category": "economy"
   },
   {
-   "title": "Cocaine consumption on the rise in Europe, US, Australia",
-   "summary": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
-   "link": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-16T07:08:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
    "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
@@ -698,24 +725,6 @@
    "published": "2026-12-16T06:48:18Z",
    "region": "Europe",
    "category": "conflict"
-  },
-  {
-   "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
-   "summary": "While dozens of Australian companies have suffered cyber-attacks, developing threats to encryption technology could pose an even bigger risk Get our breaking news email , free app or daily news podcast The unprecedented scale of cyber breaches in the last fortnight has left the data of millions of…",
-   "link": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
-   "source": "The Guardian Economics",
-   "published": "2026-12-16T03:48:29Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-   "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-   "source": "NPR World",
-   "published": "2026-12-15T19:10:20Z",
-   "region": "Middle East",
-   "category": "news"
   }
  ]
 }
