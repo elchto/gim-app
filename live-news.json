@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:40:17Z",
+ "updatedAt": "2026-12-19T05:02:34Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,12 +16,228 @@
  "count": 80,
  "items": [
   {
+   "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+   "summary": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T04:54:24Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T04:47:47Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
    "source": "CNBC World",
-   "published": "2026-12-18T23:35:23Z",
+   "published": "2026-12-19T04:28:46Z",
    "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+   "summary": "Hezbollah supporters launch fireworks toward govt headquarters",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T04:06:15Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T03:33:24Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T03:28:14Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Bolivian teachers clash with police at rally against education reforms",
+   "summary": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T03:16:04Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+   "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T03:10:23Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Secret burial sites found in Mexico amid outcry over missing",
+   "summary": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T03:06:36Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+   "summary": "This live blog is now closed. Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-19T02:55:44Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+   "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T02:44:29Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T01:58:10Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Belgian inmates stage prison break worthy of cinema",
+   "summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T01:34:42Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+   "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more…",
+   "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+   "source": "The Guardian World",
+   "published": "2026-12-19T01:17:07Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "summary": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T01:08:07Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T00:52:41Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+   "summary": "US defense secretary also took shots at trans rights and called university education ‘a scam’ Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements with an eccentric speech in which he boiled his worldview down to “bibles, babies, borders and bullets”. The…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+   "source": "The Guardian World",
+   "published": "2026-12-19T00:42:54Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T00:33:50Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+   "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+   "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T00:28:59Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+   "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T00:16:22Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+   "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+   "source": "The Guardian World",
+   "published": "2026-12-19T00:16:00Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T00:12:39Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+   "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding marked an end to a two-year saga…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+   "source": "The Guardian World",
+   "published": "2026-12-19T00:05:56Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "A little boy's thank you letter takes this Indian film to Oscars",
+   "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+   "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T00:01:55Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+   "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+   "source": "NPR World",
+   "published": "2026-12-18T23:51:57Z",
+   "region": "Europe",
    "category": "conflict"
   },
   {
@@ -34,24 +250,6 @@
    "category": "economy"
   },
   {
-   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T23:17:49Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-   "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
-   "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T23:01:59Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
    "title": "Late Christmas shopping surge 'essential' says retail association",
    "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
    "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
@@ -61,39 +259,12 @@
    "category": "economy"
   },
   {
-   "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-   "summary": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T22:59:22Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-   "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T22:43:57Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T22:41:40Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
-   "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-18T22:38:29Z",
-   "region": "Americas",
+   "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+   "summary": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, discussing how the Lords will be safeguarded…",
+   "link": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+   "source": "France 24",
+   "published": "2026-12-18T23:00:36Z",
+   "region": "Europe",
    "category": "news"
   },
   {
@@ -106,33 +277,6 @@
    "category": "news"
   },
   {
-   "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-   "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-   "source": "The Guardian World",
-   "published": "2026-12-18T22:26:37Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "How UNESCO’s intangible heritage list became a political flashpoint",
-   "summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-   "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T22:21:51Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "US government to extend Trump tariff refunds to small importers",
-   "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
-   "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T22:14:40Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
@@ -142,33 +286,6 @@
    "category": "economy"
   },
   {
-   "title": "China launches new remote sensing satellite",
-   "summary": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T22:02:14Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
-   "summary": "This live blog is now closed. You can read our full report here: Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-18T22:00:36Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
-   "summary": "The US commerce secretary’s pugnacious performance at a Senate panel may have pleased Trump but left critics cold Howard Lutnick did enough to stay in favour with the one man who matters. The commerce secretary defended himself “very well”, Donald Trump told the Fox Business network , adding: “I…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
-   "source": "The Guardian World",
-   "published": "2026-12-18T21:54:43Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
    "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
    "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
@@ -176,24 +293,6 @@
    "published": "2026-12-18T21:47:27Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T21:45:15Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-   "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-   "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T21:38:49Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -212,24 +311,6 @@
    "published": "2026-12-18T21:37:37Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-   "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T21:34:12Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-   "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
-   "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T21:29:35Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -259,30 +340,12 @@
    "category": "economy"
   },
   {
-   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-   "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T21:18:24Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
    "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and a 21-year-old woman are also in hospital after…",
    "link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
    "source": "The Guardian World",
    "published": "2026-12-18T20:55:57Z",
    "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-   "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
-   "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-18T20:53:31Z",
-   "region": "Americas",
    "category": "news"
   },
   {
@@ -313,15 +376,6 @@
    "category": "news"
   },
   {
-   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-   "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T20:23:54Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
    "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
    "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
@@ -331,15 +385,6 @@
    "category": "conflict"
   },
   {
-   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-   "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-   "source": "The Guardian World",
-   "published": "2026-12-18T20:06:26Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
    "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
@@ -347,24 +392,6 @@
    "published": "2026-12-18T19:58:58Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-   "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T19:57:35Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T19:55:02Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "The human cost of India’s growing coal industry",
@@ -390,15 +417,6 @@
    "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-18T19:17:00Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-   "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-18T19:09:26Z",
    "region": "Americas",
    "category": "news"
   },
@@ -473,15 +491,6 @@
    "published": "2026-12-18T15:54:49Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-   "summary": "In Namibia's capital, Windhoek, the region's three main dams are reportedly holding just 40% of their combined capacity. The El Niño phenomenon could make matters even worse. Authorities are preparing to tighten water restrictions. Regularly hit by drought, Namibia has developed several strategies…",
-   "link": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
-   "source": "France 24",
-   "published": "2026-12-18T15:50:58Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "China warns Japan to 'stop crossing the line' on Taiwan",
@@ -724,15 +733,6 @@
    "source": "NPR World",
    "published": "2026-12-17T10:22:33Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-   "source": "NPR World",
-   "published": "2026-12-17T09:26:44Z",
-   "region": "Americas",
    "category": "news"
   }
  ]
