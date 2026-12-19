@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:02:34Z",
+ "updatedAt": "2026-12-19T10:43:35Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,13 +16,310 @@
  "count": 80,
  "items": [
   {
-   "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-   "summary": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
-   "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+   "title": "French cities ramp up as students urge better school conditions",
+   "summary": "Alice de Brito, UNEF Vice President, is our guest.",
+   "link": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+   "source": "France 24",
+   "published": "2026-12-19T10:28:38Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "France faces a new day of protests amid Christmas shopping rush",
+   "summary": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+   "link": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+   "source": "France 24",
+   "published": "2026-12-19T10:18:49Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+   "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-19T04:54:24Z",
+   "published": "2026-12-19T10:17:20Z",
    "region": "Americas",
    "category": "news"
+  },
+  {
+   "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+   "summary": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords, Yvette Cooper has said, adding that…",
+   "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+   "source": "The Guardian World",
+   "published": "2026-12-19T10:12:25Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+   "summary": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s seizure. His sentence is expected to be…",
+   "link": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+   "source": "France 24",
+   "published": "2026-12-19T09:56:18Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "source": "CNBC World",
+   "published": "2026-12-19T09:46:52Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "'Yes, we Cannes': French right finds a new free market star",
+   "summary": "French right-winger David Lisnard, who pushes for free markets and social conservatism, has caused a stir by surging into third place in the country's presidential election race.",
+   "link": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+   "source": "France 24",
+   "published": "2026-12-19T09:43:36Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
+   "summary": "France are through to the final! The French women's handball team pulled off a major upset by eliminating the reigning Olympic, World and European champions in the semi-finals of the European Championship. The French secured victory after extra time and will face Germany in Sunday's final.",
+   "link": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+   "source": "France 24",
+   "published": "2026-12-19T09:43:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-19T09:01:46Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+   "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be…",
+   "link": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+   "source": "The Guardian World",
+   "published": "2026-12-19T09:00:32Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T08:55:02Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+   "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+   "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T08:53:59Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+   "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T08:41:21Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+   "summary": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the…",
+   "link": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+   "source": "France 24",
+   "published": "2026-12-19T08:33:13Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+   "summary": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
+   "link": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+   "source": "France 24",
+   "published": "2026-12-19T08:32:07Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+   "summary": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T08:31:49Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Somali refugees in the US face deportation under new plans",
+   "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T08:27:11Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+   "summary": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+   "source": "The Guardian World",
+   "published": "2026-12-19T08:25:03Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+   "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+   "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T08:11:10Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Chinese premiere of Dune: Part Three cancelled",
+   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T08:04:25Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+   "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T07:49:57Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+   "summary": "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
+   "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+   "source": "France 24",
+   "published": "2026-12-19T07:29:50Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US says thousands of Somali refugees could be deported",
+   "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T07:27:23Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+   "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+   "link": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T07:24:33Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+   "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+   "link": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-19T07:24:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Is it still affordable to study in Bristol?",
+   "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-19T07:20:07Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Flat owners complain about 'unfair' service charges",
+   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-19T07:12:39Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a…",
+   "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "source": "The Guardian World",
+   "published": "2026-12-19T06:49:56Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "What's your total Christmas present spend?",
+   "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-19T06:39:30Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "British man deported from Sweden ended up sleeping rough in UK",
+   "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with…",
+   "link": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+   "source": "The Guardian World",
+   "published": "2026-12-19T06:00:29Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "source": "CNBC World",
+   "published": "2026-12-19T06:00:01Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Several dead and many missing after floods in Ecuador",
+   "summary": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare a national state of emergency.",
+   "link": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+   "source": "France 24",
+   "published": "2026-12-19T05:58:46Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T05:13:33Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging…",
+   "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+   "source": "The Guardian World",
+   "published": "2026-12-19T05:00:28Z",
+   "region": "Europe",
+   "category": "conflict"
   },
   {
    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -43,16 +340,7 @@
    "category": "conflict"
   },
   {
-   "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-   "summary": "Hezbollah supporters launch fireworks toward govt headquarters",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T04:06:15Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -61,39 +349,12 @@
    "category": "news"
   },
   {
-   "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-   "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
-   "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T03:28:14Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Bolivian teachers clash with police at rally against education reforms",
-   "summary": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T03:16:04Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-12-19T03:10:23Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Secret burial sites found in Mexico amid outcry over missing",
-   "summary": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T03:06:36Z",
-   "region": "Americas",
    "category": "news"
   },
   {
@@ -106,15 +367,6 @@
    "category": "news"
   },
   {
-   "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-   "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-   "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T02:44:29Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -124,38 +376,11 @@
    "category": "news"
   },
   {
-   "title": "Belgian inmates stage prison break worthy of cinema",
-   "summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T01:34:42Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
    "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more…",
    "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
    "source": "The Guardian World",
    "published": "2026-12-19T01:17:07Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-   "summary": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-   "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T01:08:07Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-   "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T00:52:41Z",
    "region": "Americas",
    "category": "conflict"
   },
@@ -187,51 +412,6 @@
    "category": "news"
   },
   {
-   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-   "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-   "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-19T00:16:22Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-   "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-   "source": "The Guardian World",
-   "published": "2026-12-19T00:16:00Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-19T00:12:39Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-   "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding marked an end to a two-year saga…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-   "source": "The Guardian World",
-   "published": "2026-12-19T00:05:56Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "A little boy's thank you letter takes this Indian film to Oscars",
-   "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-   "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-19T00:01:55Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
    "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
@@ -239,42 +419,6 @@
    "published": "2026-12-18T23:51:57Z",
    "region": "Europe",
    "category": "conflict"
-  },
-  {
-   "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-   "summary": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two New Mexico immigration detention…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-   "source": "The Guardian World",
-   "published": "2026-12-18T23:26:27Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Late Christmas shopping surge 'essential' says retail association",
-   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-18T23:01:42Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "UK PM wants to replace the unelected chamber with an elected Senate",
-   "summary": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, discussing how the Lords will be safeguarded…",
-   "link": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-   "source": "France 24",
-   "published": "2026-12-18T23:00:36Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Scientists discover first new land mammal in the US for 88 years",
-   "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west…",
-   "link": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-   "source": "The Guardian World",
-   "published": "2026-12-18T22:38:28Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -304,15 +448,6 @@
    "category": "economy"
   },
   {
-   "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-   "summary": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-   "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-   "source": "France 24",
-   "published": "2026-12-18T21:37:37Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
@@ -322,15 +457,6 @@
    "category": "economy"
   },
   {
-   "title": "The World This Year. 2026 Wrapped. 2027 Foretold.",
-   "summary": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
-   "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
-   "source": "France 24",
-   "published": "2026-12-18T21:27:08Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "Gas bills to rise by £237 a year from January",
    "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
    "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
@@ -338,42 +464,6 @@
    "published": "2026-12-18T21:26:25Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
-   "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and a 21-year-old woman are also in hospital after…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-   "source": "The Guardian World",
-   "published": "2026-12-18T20:55:57Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "French government passes 2027 budget after surviving all no-confidence votes",
-   "summary": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
-   "link": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-   "source": "France 24",
-   "published": "2026-12-18T20:50:07Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-   "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at…",
-   "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-   "source": "The Guardian World",
-   "published": "2026-12-18T20:48:02Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-   "summary": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
-   "link": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
-   "source": "France 24",
-   "published": "2026-12-18T20:40:53Z",
-   "region": "Europe",
-   "category": "news"
   },
   {
    "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -394,24 +484,6 @@
    "category": "economy"
   },
   {
-   "title": "The human cost of India’s growing coal industry",
-   "summary": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-   "link": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-   "source": "France 24",
-   "published": "2026-12-18T19:27:44Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-   "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-   "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-   "source": "CNBC World",
-   "published": "2026-12-18T19:25:48Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
    "title": "What will happen to Epstein files after Congress overrides Trump veto?",
    "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
    "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
@@ -419,15 +491,6 @@
    "published": "2026-12-18T19:17:00Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-   "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-   "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "source": "CNBC World",
-   "published": "2026-12-18T17:50:23Z",
-   "region": "Global",
-   "category": "economy"
   },
   {
    "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
@@ -457,42 +520,6 @@
    "category": "conflict"
   },
   {
-   "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-   "summary": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recruit, a Filipino security guard, identified only as Juan, says he was promised a…",
-   "link": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-   "source": "France 24",
-   "published": "2026-12-18T16:10:16Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Haiti: Gangs under pressure, residents still at their mercy",
-   "summary": "Since November, joint military operations led by Haitian and Salvadoran forces have put gangs under pressure, forcing them to flee some areas of Port-au-Prince, Haiti's capital. Meanwhile, as an operation unfolds in Carrefour, a commune in the capital's metropolitan area, residents remain at the…",
-   "link": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-   "source": "France 24",
-   "published": "2026-12-18T16:09:43Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-   "summary": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's…",
-   "link": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-   "source": "France 24",
-   "published": "2026-12-18T15:55:31Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Bee Network fares frozen for whole of 2027",
-   "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-18T15:54:49Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "China warns Japan to 'stop crossing the line' on Taiwan",
    "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
    "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
@@ -509,24 +536,6 @@
    "published": "2026-12-18T13:35:00Z",
    "region": "Asia-Pacific",
    "category": "news"
-  },
-  {
-   "title": "Free activities for families over Christmas",
-   "summary": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-18T13:30:41Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Woman struggles to raise cash to keep elderly warm",
-   "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
-   "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-18T13:17:13Z",
-   "region": "Global",
-   "category": "economy"
   },
   {
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -619,15 +628,6 @@
    "category": "news"
   },
   {
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-18T08:12:12Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
    "title": "A reset of diplomatic ties between the EU and the Sahel?",
    "summary": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?",
    "link": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-world-4025-rdf",
@@ -653,15 +653,6 @@
    "published": "2026-12-17T19:32:00Z",
    "region": "Middle East",
    "category": "conflict"
-  },
-  {
-   "title": "US Congress overrides Trump's veto of Epstein files bill",
-   "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
-   "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-17T19:15:00Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
@@ -733,6 +724,15 @@
    "source": "NPR World",
    "published": "2026-12-17T10:22:33Z",
    "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+   "source": "NPR World",
+   "published": "2026-12-17T09:26:44Z",
+   "region": "Americas",
    "category": "news"
   }
  ]
