@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T22:35:25Z",
+ "updatedAt": "2026-12-22T03:53:06Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -14,15 +14,294 @@
  "failed": [
   "DW Business"
  ],
- "count": 72,
+ "count": 71,
  "items": [
+  {
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-22T03:36:05Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+   "summary": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore…",
+   "link": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+   "source": "France 24",
+   "published": "2026-12-22T03:29:42Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
+   "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "source": "The Guardian World",
+   "published": "2026-12-22T03:29:38Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "source": "CNBC World",
+   "published": "2026-12-22T03:10:35Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "UN Security Council recommends Catherine Pollard as interim chief",
+   "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+   "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T03:03:14Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-22T02:55:57Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "source": "CNBC World",
+   "published": "2026-12-22T02:52:26Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC World",
+   "published": "2026-12-22T02:48:32Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+   "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and…",
+   "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-22T02:35:45Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "SpaceX catches Starship booster, part one of double catch",
+   "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T02:33:04Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Eisenkot leaves for first meeting with President Trump",
+   "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T02:26:20Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+   "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T02:17:27Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+   "summary": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of…",
+   "link": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+   "source": "France 24",
+   "published": "2026-12-22T02:16:08Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+   "summary": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
+   "link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+   "source": "France 24",
+   "published": "2026-12-22T02:05:19Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+   "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+   "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T02:00:14Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+   "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+   "source": "The Guardian World",
+   "published": "2026-12-22T01:52:46Z",
+   "region": "Global",
+   "category": "news"
+  },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-21T22:31:20Z",
+   "published": "2026-12-22T01:35:15Z",
    "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Six-storey building collapses in Konya, Turkiye",
+   "summary": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T01:31:01Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC World",
+   "published": "2026-12-22T01:14:14Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+   "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T01:12:23Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+   "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-22T00:59:17Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "US lawmakers pass bill tightening AI chip exports to China",
+   "summary": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
+   "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+   "source": "France 24",
+   "published": "2026-12-22T00:22:19Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T00:20:07Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-22T00:01:13Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T00:00:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+   "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+   "source": "The Guardian World",
+   "published": "2026-12-21T23:33:40Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-21T23:06:49Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-21T23:02:47Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-21T22:46:57Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Security Council picks top official Pollard as interim UN chief",
+   "summary": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+   "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+   "source": "France 24",
+   "published": "2026-12-21T22:46:40Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-21T22:44:35Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+   "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online platform’s daily fantasy sports contests are illegal under state law and must be shut down in…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+   "source": "The Guardian World",
+   "published": "2026-12-21T22:34:24Z",
+   "region": "Global",
    "category": "news"
   },
   {
@@ -35,24 +314,6 @@
    "category": "news"
   },
   {
-   "title": "‘We must keep advanced technology out of the hands of our adversaries’: US lawmakers mark AI bill’s passage as Trump’s support uncertain – live",
-   "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-21T22:22:45Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "source": "CNBC World",
-   "published": "2026-12-21T22:08:34Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
@@ -60,15 +321,6 @@
    "published": "2026-12-21T22:08:11Z",
    "region": "Asia-Pacific",
    "category": "economy"
-  },
-  {
-   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-   "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T22:07:32Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
@@ -89,15 +341,6 @@
    "category": "news"
   },
   {
-   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-   "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T21:55:59Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "Christmas tree indicator points to cautious consumer spending",
    "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
@@ -113,69 +356,6 @@
    "source": "France 24",
    "published": "2026-12-21T21:46:20Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Famine threatens South Sudan as millions face worsening hunger",
-   "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T21:41:29Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
-   "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal. The AFL…",
-   "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-21T21:41:01Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-   "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T21:37:11Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-   "summary": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “ Trump accounts ” for US children, Donald Trump announced. Each account holder received…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-   "source": "The Guardian World",
-   "published": "2026-12-21T21:34:35Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Manchester United go rock bottom of the Premier League",
-   "summary": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T21:28:35Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
-   "summary": "David Hearn was charged with intentionally damaging the pool and court ordered case against him dismissed A former Olympic canoeist who was charged with intentionally damaging the Lincoln Memorial reflecting pool has taken a first step toward suing the federal government, submitting a…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
-   "source": "The Guardian World",
-   "published": "2026-12-21T21:27:51Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-   "summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-   "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T21:21:22Z",
-   "region": "Middle East",
    "category": "news"
   },
   {
@@ -206,15 +386,6 @@
    "category": "economy"
   },
   {
-   "title": "Four people killed in drone attack on Iraq highway",
-   "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T21:05:29Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
    "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
@@ -224,76 +395,13 @@
    "category": "economy"
   },
   {
-   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-   "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-   "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T20:59:07Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-   "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "source": "CNBC World",
-   "published": "2026-12-21T20:57:21Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Man who killed 10 at Buffalo grocery store convicted of racial hate crimes",
-   "summary": "Charge carries possible death sentence as Payton Gendron, 23, already serving life prison sentence for murder The white supremacist who killed 10 people at a grocery store in Buffalo, New York , in 2022 has been convicted of more than 20 racial hate crimes, a charge that carries a possible death…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
-   "source": "The Guardian World",
-   "published": "2026-12-21T20:50:56Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Egyptian music legend Mohamed Mounir dies at 72",
-   "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-21T20:50:13Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "published": "2026-12-21T20:46:23Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-   "summary": "Police allege the boy suffered head injury following incident at Seven Hills home Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home on…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-21T20:43:50Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "source": "CNBC World",
-   "published": "2026-12-21T20:09:14Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-21T19:58:49Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
@@ -303,15 +411,6 @@
    "published": "2026-12-21T19:52:12Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-21T19:12:03Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Two polar bears killed in Iceland after rare sighting in country",
@@ -341,69 +440,6 @@
    "category": "news"
   },
   {
-   "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-   "summary": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
-   "link": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
-   "source": "France 24",
-   "published": "2026-12-21T17:50:09Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Lebanon: Macron visits French peacekeepers",
-   "summary": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21. His trip comes amid heightened tension between the Lebanese government and #Hezbollah.",
-   "link": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-   "source": "France 24",
-   "published": "2026-12-21T17:34:46Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century",
-   "summary": "Jane Austen is a name nearly everyone knows, a famous literary author from ((the late 18th and)) early 19th century whose books have stood the test of time and been adapted multiple times into movies and television series... but what did she read and what about her contemporaries? But ever heard…",
-   "link": "https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century",
-   "source": "France 24",
-   "published": "2026-12-21T17:30:59Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
-   "summary": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp with a barbed-wire perimeter on another island where scores were allegedly held for ransom…",
-   "link": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
-   "source": "France 24",
-   "published": "2026-12-21T16:54:03Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-   "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-21T16:47:35Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Benin footballers duck for cover as bees swarm pitch",
-   "summary": "A football match in Benin took an unexpected turn when a swarm of bees invaded the pitch, sending players diving to the ground and crawling towards the changing rooms.",
-   "link": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
-   "source": "France 24",
-   "published": "2026-12-21T16:25:34Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "source": "CNBC World",
-   "published": "2026-12-21T16:02:38Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
    "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November…",
    "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
@@ -411,24 +447,6 @@
    "published": "2026-12-21T15:30:55Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-21T15:23:05Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-21T14:53:39Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "Why Asia continues to struggle with deadly mining accidents",
@@ -503,15 +521,6 @@
    "category": "economy"
   },
   {
-   "title": "We're optimistic about the new Spanish government",
-   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-21T00:27:51Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
@@ -519,15 +528,6 @@
    "published": "2026-12-20T22:28:46Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-20T20:05:13Z",
-   "region": "Americas",
-   "category": "economy"
   },
   {
    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
@@ -654,15 +654,6 @@
    "published": "2026-12-19T11:58:09Z",
    "region": "Africa",
    "category": "news"
-  },
-  {
-   "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-   "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-   "source": "NPR World",
-   "published": "2026-12-18T23:51:57Z",
-   "region": "Europe",
-   "category": "conflict"
   }
  ]
 }
