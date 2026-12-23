@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:54:15Z",
+ "updatedAt": "2026-12-23T13:39:36Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,124 +13,493 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 79,
+ "count": 80,
  "items": [
   {
-   "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-   "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
-   "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T05:14:58Z",
+   "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T13:37:26Z",
    "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
-   "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C Get our breaking news email , free app or daily news podcast Severe thunderstorms with damaging winds and heavy rainfall have been forecast for Sydney less than…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "title": "Home Bargains pays out nearly £60m to one of wealthiest families in Britain",
+   "summary": "Majority of £58m went to its billionaire founder Tom Morris, who set up first store in 1976 One of Britain’s richest families has received a near £60m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled. The vast majority of…",
+   "link": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
    "source": "The Guardian World",
-   "published": "2026-12-23T05:14:09Z",
+   "published": "2026-12-23T13:28:20Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+   "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T13:27:48Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T13:27:10Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Kenya’s all-female biker group raise road safety awareness",
+   "summary": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T13:21:50Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Mistletoe claims world record for largest genome ever assembled",
+   "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken the world record for the largest genome of any organism to be sequenced and…",
+   "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+   "source": "The Guardian World",
+   "published": "2026-12-23T13:20:10Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+   "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in…",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+   "source": "The Guardian World",
+   "published": "2026-12-23T13:19:24Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Jake Paul and his titanium jaw ready for boxing return",
+   "summary": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T13:19:08Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
+   "summary": "Veterans Stephen Curry, Draymond Green, Al Horford all rest for Warriors as Cooper Flagg nets 29 points for Mavericks.",
+   "link": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T13:10:46Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
+   "summary": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.",
+   "link": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T13:10:37Z",
    "region": "Asia-Pacific",
    "category": "news"
   },
   {
-   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-   "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news…",
-   "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-   "source": "The Guardian World",
-   "published": "2026-12-23T05:12:59Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "source": "CNBC World",
-   "published": "2026-12-23T05:07:39Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "US says all Somali refugees must leave by February 15 or face deportation",
-   "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
-   "link": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T04:54:18Z",
+   "title": "Nvidia scandal: Is the US national security at risk?",
+   "summary": "🚨 How could the Nvidia scandal jeopardise US national security? 🕵️ A romantic affair, an alleged spy and microchips smuggled to China... What began as an affair quickly spiralled into a much bigger story. It seems the future of US dominance in artificial intelligence is now at stake. 🇺🇸 🇨🇳 Is…",
+   "link": "https://www.france24.com/en/video/20261223-nvidia-scandal-is-the-us-national-security-at-risk",
+   "source": "France 24",
+   "published": "2026-12-23T13:04:43Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-   "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-   "source": "CNBC World",
-   "published": "2026-12-23T04:45:19Z",
-   "region": "Global",
+   "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+   "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December. Continue…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-23T13:03:10Z",
+   "region": "Europe",
    "category": "economy"
   },
   {
-   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-   "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+   "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
+   "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined €150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain town of Saalfelden near Salzburg, often…",
+   "link": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
    "source": "The Guardian World",
-   "published": "2026-12-23T04:42:33Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "UK man filmed threatening to ‘go to mosque and kill’",
-   "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T04:38:18Z",
+   "published": "2026-12-23T13:01:11Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "Clint Eastwood dead at 96",
-   "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T04:34:14Z",
+   "title": "MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina",
+   "summary": "Billionaire and ex-partner of Amazon’s Jeff Bezos gifts $10m total to support culture, education and food security in area Organizations across the South Carolina Lowcountry, including the Penn Center, a historic Gullah Geechee cultural and educational non-profit, have received a total of nearly…",
+   "link": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
+   "source": "The Guardian World",
+   "published": "2026-12-23T13:00:34Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-   "summary": "A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.",
-   "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-23T04:01:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T03:54:52Z",
-   "region": "Europe",
+   "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
+   "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth Top Democrats readying new investigations in Congress have Donald Trump’s sons Don Jr and Eric in their crosshairs as they look at conflict of interest and influence peddling concerns…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+   "source": "The Guardian World",
+   "published": "2026-12-23T13:00:32Z",
+   "region": "Americas",
    "category": "conflict"
   },
   {
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "source": "CNBC World",
-   "published": "2026-12-23T03:11:07Z",
+   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "summary": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T12:58:12Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "Plane’s dicey landing in Las Vegas",
-   "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+   "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+   "summary": "Analysts say new Israeli prime minister set for predecessor's policy continuity, with likely exception of Syria.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-23T03:10:49Z",
+   "published": "2026-12-23T12:55:20Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+   "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by…",
+   "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+   "source": "The Guardian World",
+   "published": "2026-12-23T12:48:31Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "summary": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T12:42:18Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+   "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year…",
+   "link": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+   "source": "The Guardian World",
+   "published": "2026-12-23T12:38:02Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-23T12:36:17Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+   "summary": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been trapped, of whom two are reported to have…",
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian World",
+   "published": "2026-12-23T12:33:43Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "source": "NPR World",
+   "published": "2026-12-23T12:14:37Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "US forces stage exercises near Cuba",
+   "summary": "Turning to Cuba, where the Pentagon is reportedly increasing its troop presence at the US naval base in Guantanamo Bay and stepping up surveillance flights along the Cuban coastline as part of a broader pressure campaign. One potential military target is reportedly believed to be Cuba's drone…",
+   "link": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
+   "source": "France 24",
+   "published": "2026-12-23T12:12:35Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "US President: \"No immediate plan\" for more stikres on Iran",
+   "summary": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further action was needed…",
+   "link": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+   "source": "France 24",
+   "published": "2026-12-23T12:11:20Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Can the US and China preserve their brittle truce in 2027?",
+   "summary": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
+   "link": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-23T12:09:00Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+   "summary": "Evacuations are intensifying from the Ukrainian cities of Sloviansk and Kramatorsk with volunteers and humanitarian workers taking enormous risks to evacuate civilians living just a few kilometres from the front line. However, despite the danger, some residents are still reluctant to leave their…",
+   "link": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+   "source": "France 24",
+   "published": "2026-12-23T12:03:51Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Clint Eastwood: Oscar-winning director and actor dies at 96",
+   "summary": "American actor and director Clint Eastwood, a Hollywood icon known for his roles as tough-talking cowboys and cops and a series of award-winning efforts behind the camera, died Tuesday at age 96, a family representative said.",
+   "link": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
+   "source": "France 24",
+   "published": "2026-12-23T12:01:08Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T12:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T12:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+   "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T11:45:11Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T11:40:56Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+   "summary": "Investors are anticipating Trump's final decision on a chip export bill, as a report emerges of possible retaliation measures from China.",
+   "link": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T11:12:49Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T11:09:01Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an…",
+   "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "source": "The Guardian Economics",
+   "published": "2026-12-23T11:00:31Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T10:59:03Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T10:54:54Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-23T10:39:00Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+   "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T10:18:51Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Treasury yields are little changed ahead of PCE inflation data",
+   "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T10:06:04Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-23T09:57:01Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+   "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T09:44:20Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Trump and Eisenkot meet at Mar-a-Lago",
+   "summary": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. High on the agenda was…",
+   "link": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+   "source": "France 24",
+   "published": "2026-12-23T09:42:02Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+   "summary": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has…",
+   "link": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+   "source": "France 24",
+   "published": "2026-12-23T09:39:50Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Spain's El Gordo lottery awards €2.9 billion",
+   "summary": "Spain’s highly anticipated El Gordo Christmas lottery took place on Tuesday, with the state-run lottery offering a record €2.9 billion in prize money. Spaniards spent an average of around €75 per person on tickets, hoping to win up to €400,000 before tax. And one town of just 34,000 residents…",
+   "link": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
+   "source": "France 24",
+   "published": "2026-12-23T09:38:20Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Clint Eastwood: From Hollywood to politics",
+   "summary": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Romney with a rambling speech addressed to an empty chair…",
+   "link": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+   "source": "France 24",
+   "published": "2026-12-23T09:36:50Z",
    "region": "Global",
    "category": "news"
+  },
+  {
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T08:46:15Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T08:04:26Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+   "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T08:03:46Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+   "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+   "link": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-23T07:57:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+   "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+   "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T07:17:30Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "source": "NPR World",
+   "published": "2026-12-23T06:11:14Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Cost of living squeeze hitting foodbank donations",
+   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-23T06:09:08Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+   "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-23T06:02:00Z",
+   "region": "Europe",
+   "category": "conflict"
   },
   {
    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -139,105 +508,6 @@
    "source": "BBC World",
    "published": "2026-12-23T03:03:02Z",
    "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-   "summary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
-   "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T02:55:49Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-   "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-   "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T02:55:23Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-   "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-23T02:50:06Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-   "summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell…",
-   "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-   "source": "France 24",
-   "published": "2026-12-23T02:22:24Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T02:16:02Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-   "summary": "",
-   "link": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
-   "source": "France 24",
-   "published": "2026-12-23T02:10:52Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-   "summary": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making…",
-   "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-   "source": "The Guardian World",
-   "published": "2026-12-23T02:07:09Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
-   "summary": "Singer and actor makes candid revelations in Timberlake docuseries, linking childhood trauma to alcohol use and a poor relationship with his father later in life Justin Timberlake has reflected further on the abuse he allegedly faced at the hands of a pastor linked to the daycare centre he attended…",
-   "link": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
-   "source": "The Guardian World",
-   "published": "2026-12-23T02:00:19Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
-   "summary": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.",
-   "link": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
-   "source": "France 24",
-   "published": "2026-12-23T01:54:07Z",
-   "region": "Africa",
-   "category": "economy"
-  },
-  {
-   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-   "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
-   "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T01:49:45Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Anti-Eisenkot government protests in Israel",
-   "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T01:48:47Z",
-   "region": "Middle East",
    "category": "news"
   },
   {
@@ -250,96 +520,6 @@
    "category": "news"
   },
   {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T01:08:35Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
-   "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-   "source": "The Guardian World",
-   "published": "2026-12-23T01:07:54Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-   "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-23T00:59:26Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-   "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an…",
-   "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-   "source": "The Guardian World",
-   "published": "2026-12-23T00:57:38Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-   "summary": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the…",
-   "link": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-   "source": "France 24",
-   "published": "2026-12-23T00:52:58Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "summary": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering…",
-   "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-   "source": "France 24",
-   "published": "2026-12-23T00:39:40Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T00:36:26Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-   "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-   "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T00:24:28Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-   "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-   "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T00:23:56Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-   "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-   "source": "CNBC World",
-   "published": "2026-12-23T00:08:53Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Why TV prices are beating inflation",
    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -349,74 +529,11 @@
    "category": "economy"
   },
   {
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T23:56:51Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Cramer's lightning round: Buy IBM",
-   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
-   "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T23:55:01Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-   "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T23:45:21Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Inside Trump's $25m deal to buy American Red Cross building",
-   "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-   "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T23:17:10Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T22:38:03Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Nigeria partially shuts Niger border over refugee influx",
-   "summary": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most…",
-   "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-   "source": "France 24",
-   "published": "2026-12-22T21:45:24Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
    "title": "Share Energy set to increase electricity prices by 21%",
    "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
    "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "published": "2026-12-22T21:37:36Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T21:20:44Z",
    "region": "Global",
    "category": "economy"
   },
@@ -430,39 +547,12 @@
    "category": "conflict"
   },
   {
-   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-   "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-22T20:38:00Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Christmas comes early for Spain's El Gordo lottery winners",
    "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
    "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-22T20:34:00Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "France faces drug 'crisis' amid record cocaine seizures",
-   "summary": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels.",
-   "link": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
-   "source": "France 24",
-   "published": "2026-12-22T20:21:40Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-   "summary": "",
-   "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-   "source": "France 24",
-   "published": "2026-12-22T20:17:52Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -538,15 +628,6 @@
    "category": "economy"
   },
   {
-   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-   "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
-   "link": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-22T14:39:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "China and EU criticise US move to restrict AI chip exports",
    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -592,38 +673,11 @@
    "category": "news"
   },
   {
-   "title": "Roblox sued for 'empty promises' over child safety",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-22T11:56:42Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "UK borrows less than expected in November as debt interest rates fall",
    "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National…",
    "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
    "source": "The Guardian Economics",
    "published": "2026-12-22T11:53:39Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "UK government borrows less than expected in November",
-   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-22T10:32:49Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-22T10:12:07Z",
    "region": "Europe",
    "category": "economy"
   },
@@ -646,15 +700,6 @@
    "category": "economy"
   },
   {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-22T07:28:17Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
    "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November…",
    "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
@@ -662,15 +707,6 @@
    "published": "2026-12-21T15:30:55Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Why Asia continues to struggle with deadly mining accidents",
-   "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
-   "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-21T13:44:00Z",
-   "region": "Asia-Pacific",
-   "category": "news"
   },
   {
    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
@@ -691,39 +727,12 @@
    "category": "conflict"
   },
   {
-   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-   "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-   "source": "NPR World",
-   "published": "2026-12-20T22:28:46Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "source": "NPR World",
-   "published": "2026-12-20T14:12:40Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
    "summary": "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift Get our breaking news email , free app or daily news podcast A sluggish Australian dollar has made many overseas destinations painfully expensive this summer, but there…",
    "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
    "source": "The Guardian Economics",
    "published": "2026-12-20T14:00:09Z",
    "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-   "summary": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for Britain. The government…",
-   "link": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
-   "source": "The Guardian Economics",
-   "published": "2026-12-20T13:07:30Z",
-   "region": "Europe",
    "category": "economy"
   }
  ]
