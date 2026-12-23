@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:49:44Z",
+ "updatedAt": "2026-12-23T05:54:15Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,8 +13,359 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 80,
+ "count": 79,
  "items": [
+  {
+   "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T05:14:58Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
+   "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C Get our breaking news email , free app or daily news podcast Severe thunderstorms with damaging winds and heavy rainfall have been forecast for Sydney less than…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "source": "The Guardian World",
+   "published": "2026-12-23T05:14:09Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+   "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news…",
+   "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+   "source": "The Guardian World",
+   "published": "2026-12-23T05:12:59Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T05:07:39Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "US says all Somali refugees must leave by February 15 or face deportation",
+   "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T04:54:18Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T04:45:19Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+   "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+   "source": "The Guardian World",
+   "published": "2026-12-23T04:42:33Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "UK man filmed threatening to ‘go to mosque and kill’",
+   "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T04:38:18Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Clint Eastwood dead at 96",
+   "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T04:34:14Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+   "summary": "A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.",
+   "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-23T04:01:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T03:54:52Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T03:11:07Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Plane’s dicey landing in Las Vegas",
+   "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T03:10:49Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T03:03:02Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+   "summary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T02:55:49Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+   "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+   "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T02:55:23Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+   "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-23T02:50:06Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+   "summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell…",
+   "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+   "source": "France 24",
+   "published": "2026-12-23T02:22:24Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T02:16:02Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+   "summary": "",
+   "link": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+   "source": "France 24",
+   "published": "2026-12-23T02:10:52Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+   "summary": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making…",
+   "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+   "source": "The Guardian World",
+   "published": "2026-12-23T02:07:09Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
+   "summary": "Singer and actor makes candid revelations in Timberlake docuseries, linking childhood trauma to alcohol use and a poor relationship with his father later in life Justin Timberlake has reflected further on the abuse he allegedly faced at the hands of a pastor linked to the daycare centre he attended…",
+   "link": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+   "source": "The Guardian World",
+   "published": "2026-12-23T02:00:19Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+   "summary": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.",
+   "link": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+   "source": "France 24",
+   "published": "2026-12-23T01:54:07Z",
+   "region": "Africa",
+   "category": "economy"
+  },
+  {
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T01:49:45Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Anti-Eisenkot government protests in Israel",
+   "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T01:48:47Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T01:18:57Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T01:08:35Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+   "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+   "source": "The Guardian World",
+   "published": "2026-12-23T01:07:54Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+   "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-23T00:59:26Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an…",
+   "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+   "source": "The Guardian World",
+   "published": "2026-12-23T00:57:38Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+   "summary": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the…",
+   "link": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+   "source": "France 24",
+   "published": "2026-12-23T00:52:58Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+   "summary": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering…",
+   "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+   "source": "France 24",
+   "published": "2026-12-23T00:39:40Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T00:36:26Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+   "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+   "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T00:24:28Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+   "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+   "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-23T00:23:56Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "source": "CNBC World",
+   "published": "2026-12-23T00:08:53Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Why TV prices are beating inflation",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-23T00:01:37Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "source": "CNBC World",
+   "published": "2026-12-22T23:56:51Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Cramer's lightning round: Buy IBM",
+   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+   "source": "CNBC World",
+   "published": "2026-12-22T23:55:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
   {
    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
    "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
@@ -25,84 +376,12 @@
    "category": "economy"
   },
   {
-   "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
-   "summary": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts A federal judge has blocked a New York City law requiring app-based ⁠delivery services to have ⁠just cause to deactivate ​drivers, siding with Amazon, Uber Technologies and…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
-   "source": "The Guardian World",
-   "published": "2026-12-22T23:42:52Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
-   "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "source": "The Guardian World",
-   "published": "2026-12-22T23:41:32Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "title": "Inside Trump's $25m deal to buy American Red Cross building",
+   "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+   "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-22T23:41:27Z",
+   "published": "2026-12-22T23:17:10Z",
    "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
-   "summary": "Kennedy’s son says the novelist, who won Pulitzer for Ironweed, stayed ‘sharp as a tack’ until week before death William Kennedy , the Pulitzer prize-winning author who spun tales about fixers, swells and drifters from New York state capital Albany’s wide-open past in such novels as Ironweed…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
-   "source": "The Guardian World",
-   "published": "2026-12-22T23:31:47Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-   "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T23:20:25Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-   "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-   "source": "The Guardian World",
-   "published": "2026-12-22T23:00:15Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-   "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin…",
-   "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-   "source": "The Guardian World",
-   "published": "2026-12-22T22:55:51Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-   "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T22:55:17Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-   "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-   "source": "The Guardian World",
-   "published": "2026-12-22T22:52:59Z",
-   "region": "Asia-Pacific",
    "category": "news"
   },
   {
@@ -113,60 +392,6 @@
    "published": "2026-12-22T22:38:03Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-   "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-   "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T22:36:31Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-   "summary": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London A 17-year-old boy has died after being found with stab wounds following a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-   "source": "The Guardian World",
-   "published": "2026-12-22T22:32:56Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Crane falls onto six-storey apartment building in Istanbul",
-   "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T22:17:06Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T22:17:03Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-   "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T22:13:39Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-   "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-   "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T22:06:12Z",
-   "region": "Europe",
-   "category": "news"
   },
   {
    "title": "Nigeria partially shuts Niger border over refugee influx",
@@ -187,92 +412,11 @@
    "category": "economy"
   },
   {
-   "title": "Maradona’s medical team sentenced over football legend’s death",
-   "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T21:34:26Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-   "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among the injured…",
-   "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "source": "The Guardian World",
-   "published": "2026-12-22T21:33:45Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T21:32:03Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "summary": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T21:31:52Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
-   "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously, for the first time. As it was grabbed…",
-   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-   "source": "The Guardian World",
-   "published": "2026-12-22T21:31:11Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Are Hezbollah protests an existential fight?",
-   "summary": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T21:26:19Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T21:22:48Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
-   "title": "Blackouts and high prices dim Christmas in Cuba",
-   "summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-22T21:21:46Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
    "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
    "source": "CNBC World",
    "published": "2026-12-22T21:20:44Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T21:02:42Z",
    "region": "Global",
    "category": "economy"
   },
@@ -322,60 +466,6 @@
    "category": "news"
   },
   {
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T20:17:23Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "SpaceX makes historic double catch of Starship rocket",
-   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T20:13:34Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "What we know about Ukraine's new ballistic missile",
-   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T20:04:03Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
-   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T19:55:42Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "How the Nvidia scandal rattled the US in the AI race with China",
-   "summary": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the…",
-   "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-   "source": "France 24",
-   "published": "2026-12-22T19:25:05Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-   "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "source": "CNBC World",
-   "published": "2026-12-22T18:44:50Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
    "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump’s favourite president just slashed his way into recession? It seems so. Argentina’s far‑right leader, Javier Milei, had…",
    "link": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
@@ -383,51 +473,6 @@
    "published": "2026-12-22T18:25:10Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-   "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T18:05:19Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T17:58:06Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-   "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T17:38:10Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Lebanon: French president has vowed to support government",
-   "summary": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is…",
-   "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-   "source": "France 24",
-   "published": "2026-12-22T17:12:37Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Houthis and Yemen government trade blame after strike kills 17",
-   "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-   "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-22T17:11:51Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
@@ -439,39 +484,12 @@
    "category": "news"
   },
   {
-   "title": "Macron pledges support for Lebanese reconstruction",
-   "summary": "🇱🇧 🇫🇷 #French President Emmanuel #Macron affirmed his support for Lebanese sovereignty and reconstruction on Tuesday. It came as he wrapped up a two-day trip to #Lebanon that included a visit to French peacekeepers serving with #UNIFIL, whose mandate is set to expire in 2027.",
-   "link": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-   "source": "France 24",
-   "published": "2026-12-22T16:46:12Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
    "summary": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
    "link": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-22T16:42:00Z",
    "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Knesset to probe claims of Iran strike",
-   "summary": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was sworn in. The move comes just a day after Netanyahu claimed that it was Eisenkot…",
-   "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "source": "France 24",
-   "published": "2026-12-22T16:10:32Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-   "summary": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions race to move their collections to safety, a conservation official denounced attacks he said are intended to “destroy…",
-   "link": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-   "source": "France 24",
-   "published": "2026-12-22T15:48:05Z",
-   "region": "Europe",
    "category": "conflict"
   },
   {
@@ -637,24 +655,6 @@
    "category": "economy"
   },
   {
-   "title": "Families to miss out on free Christmas holiday clubs",
-   "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
-   "link": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-22T06:16:27Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-22T03:30:59Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
    "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November…",
    "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
@@ -670,15 +670,6 @@
    "source": "DW World",
    "published": "2026-12-21T13:44:00Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
-   "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-21T13:36:00Z",
-   "region": "Middle East",
    "category": "news"
   },
   {
