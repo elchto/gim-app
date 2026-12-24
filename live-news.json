@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:06:49Z",
+ "updatedAt": "2026-12-24T13:44:47Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -15,6 +15,501 @@
  "failed": [],
  "count": 80,
  "items": [
+  {
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+   "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "source": "CNBC World",
+   "published": "2026-12-24T13:43:10Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+   "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+   "source": "CNBC World",
+   "published": "2026-12-24T13:37:52Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+   "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and 1989. So reports…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-24T13:30:15Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T13:27:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Huge fire rips through hundreds of homes in Cape Town",
+   "summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T13:18:14Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T13:07:54Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+   "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security…",
+   "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "source": "The Guardian World",
+   "published": "2026-12-24T13:07:52Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "They were promised student loan forgiveness. Then nothing happened",
+   "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo…",
+   "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+   "source": "The Guardian World",
+   "published": "2026-12-24T13:00:25Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Trump administration to scrap rules around preventing methane emissions",
+   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "source": "The Guardian World",
+   "published": "2026-12-24T13:00:25Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
+   "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an inconvenient and outdated medium. But in…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
+   "source": "The Guardian World",
+   "published": "2026-12-24T13:00:24Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "When the US banned Christmas",
+   "summary": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful…",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+   "source": "The Guardian World",
+   "published": "2026-12-24T13:00:24Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+   "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T13:00:19Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "How advertising and commerce shaped Christmas traditions",
+   "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
+   "link": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T12:58:09Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "India and Pakistan close 2026 with old rows, new accusations",
+   "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
+   "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-24T12:56:00Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+   "summary": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
+   "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-24T12:55:00Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T12:52:12Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "It should be easier for women to have more babies, says minister – UK politics live",
+   "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Yesterday I did a Q&A with readers on the blog. Here are answers to some of the questions I would have dealt with yesterday if I had had more time. dr8765 asked: As…",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+   "source": "The Guardian World",
+   "published": "2026-12-24T12:50:50Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "France prepares for the traditional Christmas Eve feast",
+   "summary": "In France as elsewhere, people prepare well in advance for the Christmas festivities. As early as November, the avenues are garlanded with lights and the streets are packed with holiday shoppers preparing for a traditional holiday feast. Historically, Christmas Eve dinner was the big, traditional…",
+   "link": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+   "source": "France 24",
+   "published": "2026-12-24T12:50:09Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
+   "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-24T12:47:00Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T12:46:02Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T12:32:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+   "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T12:22:55Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+   "summary": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials.",
+   "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+   "source": "France 24",
+   "published": "2026-12-24T12:22:21Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
+   "summary": "At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation…",
+   "link": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
+   "source": "France 24",
+   "published": "2026-12-24T12:21:48Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather…",
+   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "source": "The Guardian World",
+   "published": "2026-12-24T12:13:31Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Nigel Farage to be given taxpayer-funded armed security",
+   "summary": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faced serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said he faced serious threats. The new provision will be the first time that the Reform UK…",
+   "link": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+   "source": "The Guardian World",
+   "published": "2026-12-24T12:02:41Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+   "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T12:00:14Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-24T11:59:46Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+   "summary": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
+   "link": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T11:49:04Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+   "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling…",
+   "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+   "source": "The Guardian World",
+   "published": "2026-12-24T11:45:47Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Turkiye begins transfer of Russian S-400 missile systems",
+   "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+   "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T11:43:44Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+   "summary": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day.",
+   "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+   "source": "France 24",
+   "published": "2026-12-24T11:40:28Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Bangladesh: Hasina plans return despite death sentence",
+   "summary": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political…",
+   "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+   "source": "France 24",
+   "published": "2026-12-24T11:37:09Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+   "summary": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
+   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T11:32:38Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "source": "NPR World",
+   "published": "2026-12-24T11:30:18Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Australian mainland set for first white Christmas in 20 years",
+   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T11:29:05Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+   "summary": "LeBron James move comes after Kevin Durant was dropped by Nike because of his Futures Basketball League investment.",
+   "link": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T11:27:19Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+   "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-24T11:15:33Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "source": "NPR World",
+   "published": "2026-12-24T11:13:06Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+   "summary": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
+   "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T11:11:38Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.",
+   "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+   "source": "France 24",
+   "published": "2026-12-24T11:08:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+   "summary": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US…",
+   "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+   "source": "France 24",
+   "published": "2026-12-24T11:03:44Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+   "summary": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from…",
+   "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+   "source": "France 24",
+   "published": "2026-12-24T10:07:41Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Ukraine: Foster families offer children a new home amid war",
+   "summary": "The war in Ukraine has left many children without parents or unable to live with their families. As Russia continues to hold thousands of Ukrainian children it unlawfully deported, the country is seeking to move away from institutional care and expand small, family-type homes. Our correspondent…",
+   "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
+   "source": "France 24",
+   "published": "2026-12-24T10:01:22Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-24T10:01:04Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "source": "NPR World",
+   "published": "2026-12-24T10:00:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+   "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "source": "NPR World",
+   "published": "2026-12-24T09:46:32Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+   "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+   "source": "NPR World",
+   "published": "2026-12-24T09:46:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-24T07:51:44Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "source": "CNBC World",
+   "published": "2026-12-24T06:41:17Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "source": "NPR World",
+   "published": "2026-12-24T06:33:05Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Almost four out of 10 pints are short measures",
+   "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
+   "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-24T06:25:07Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Record numbers juggling two jobs, university says",
+   "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-24T06:22:37Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Foodbank welcomes Christmas vouchers to help families",
+   "summary": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-24T06:13:23Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "source": "CNBC World",
+   "published": "2026-12-24T06:07:43Z",
+   "region": "Europe",
+   "category": "economy"
+  },
   {
    "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
    "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate…",
@@ -43,78 +538,6 @@
    "category": "conflict"
   },
   {
-   "title": "Community spirit helps people in need at Christmas",
-   "summary": "Volunteers and organisations in Handsworth share meals, gifts and festive support with people in need.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T05:58:39Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T05:45:04Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-   "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-24T05:32:10Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
-   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-24T05:21:40Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-   "summary": "Student movement that won October's election names Soskic its prime minister designate.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T05:21:14Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T05:17:54Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving…",
-   "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "source": "The Guardian World",
-   "published": "2026-12-24T05:02:56Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-   "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-   "source": "The Guardian World",
-   "published": "2026-12-24T04:56:33Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
    "title": "US and China agree to extend trade truce by six months",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -124,183 +547,12 @@
    "category": "conflict"
   },
   {
-   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "summary": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T04:36:40Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
-   "summary": "Pakistani airstrikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that has killed hundreds of…",
-   "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-   "source": "France 24",
-   "published": "2026-12-24T04:19:44Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-   "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45…",
-   "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-   "source": "The Guardian World",
-   "published": "2026-12-24T04:17:18Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
-   "summary": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with…",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-   "source": "The Guardian World",
-   "published": "2026-12-24T04:10:09Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Finland shoots down flying object, probes suspected airspace violation",
-   "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T03:46:57Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Trump signs $1.4 trillion farm bill into law",
-   "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T03:43:41Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Two Indigenous people die in custody on the same day in Western Australia",
-   "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-24T03:43:01Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Peru landslide death toll jumps as rescue efforts continue",
-   "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
-   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-24T03:38:18Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
-   "summary": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors.",
-   "link": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
-   "source": "France 24",
-   "published": "2026-12-24T03:31:05Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-   "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T03:25:47Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "source": "BBC Business",
    "published": "2026-12-24T03:20:17Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Can West Africa stay economically united after the Sahel split?",
-   "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T02:33:44Z",
-   "region": "Africa",
-   "category": "economy"
-  },
-  {
-   "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-   "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T02:10:17Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-   "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide has said. Despite facing a…",
-   "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-   "source": "The Guardian World",
-   "published": "2026-12-24T02:00:38Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-24T01:46:12Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-24T01:12:41Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-   "summary": "The Wilson government says it will allow more gas exploration but experts say that won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-   "source": "The Guardian World",
-   "published": "2026-12-24T01:07:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-   "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas. “Wilber Rafael Garces Perez has finally been…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-   "source": "The Guardian World",
-   "published": "2026-12-24T00:56:48Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "US and China extend trade truce by six months, freezing tariffs until July",
-   "summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
-   "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-   "source": "France 24",
-   "published": "2026-12-24T00:54:09Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
-   "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T00:40:47Z",
-   "region": "Global",
    "category": "economy"
   },
   {
@@ -311,51 +563,6 @@
    "published": "2026-12-23T23:58:09Z",
    "region": "Asia-Pacific",
    "category": "economy"
-  },
-  {
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T23:54:02Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
-   "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-   "source": "France 24",
-   "published": "2026-12-23T23:38:15Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-   "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-   "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T23:00:52Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T23:00:48Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "The doctor taking on India's healthcare giants to save children",
-   "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-23T22:54:43Z",
-   "region": "Asia-Pacific",
-   "category": "news"
   },
   {
    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -385,92 +592,11 @@
    "category": "conflict"
   },
   {
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "source": "CNBC World",
-   "published": "2026-12-23T21:37:12Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC World",
-   "published": "2026-12-23T21:10:57Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-   "summary": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to…",
-   "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-   "source": "France 24",
-   "published": "2026-12-23T21:05:23Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Spain's conservatives take control of new parliament with support from far right",
-   "summary": "Spain's conservative Popular Party took control of both chambers in Spain's newly elected parliament on Wednesday thanks to support from far-right Vox lawmakers, cementing its control over budgets and bills. Cayetana Alvarez de Toledo, a Spanish-French-Argentine marchioness known for her…",
-   "link": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
-   "source": "France 24",
-   "published": "2026-12-23T19:00:10Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "How the ‘pink city’ of Toulouse became France’s third largest",
-   "summary": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot…",
-   "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-   "source": "France 24",
-   "published": "2026-12-23T18:49:29Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
-   "summary": "Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country following student protests against her autocratic rule in 2024, announced her desire to return. Violent clashes involving Hasina’s supporters have broken out and leaders of the 2024 July protest movement…",
-   "link": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
-   "source": "France 24",
-   "published": "2026-12-23T17:55:11Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Bad weather threatens havoc on US holiday travel",
-   "summary": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions.",
-   "link": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
-   "source": "France 24",
-   "published": "2026-12-23T17:33:39Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Christmas hamper scheme marks 15th anniversary",
-   "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
-   "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-23T17:15:48Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "FTSE 100 jumps 1% in Santa rally, as Imperial Brands receives ‘best and final’ takeover offer – as it happened",
    "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December. Continue…",
    "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
    "source": "The Guardian Economics",
    "published": "2026-12-23T16:48:28Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-23T15:14:00Z",
    "region": "Europe",
    "category": "economy"
   },
@@ -511,15 +637,6 @@
    "category": "conflict"
   },
   {
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-23T12:36:17Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
    "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
    "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -543,15 +660,6 @@
    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
    "source": "The Guardian Economics",
    "published": "2026-12-23T11:00:31Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-23T09:57:01Z",
    "region": "Americas",
    "category": "economy"
   },
@@ -583,57 +691,12 @@
    "category": "news"
   },
   {
-   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "source": "NPR World",
-   "published": "2026-12-23T06:11:14Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Cost of living squeeze hitting foodbank donations",
-   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-23T06:09:08Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
    "summary": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.",
    "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-23T04:01:00Z",
    "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-23T03:03:02Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-   "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-22T20:41:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Christmas comes early for Spain's El Gordo lottery winners",
-   "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
-   "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-22T20:34:00Z",
-   "region": "Europe",
    "category": "news"
   },
   {
@@ -644,15 +707,6 @@
    "published": "2026-12-22T18:25:10Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-   "summary": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.",
-   "link": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-22T17:11:00Z",
-   "region": "Middle East",
-   "category": "news"
   },
   {
    "title": "Oil price jumps over 3% after latest Middle East tanker attacks – as it happened",
@@ -673,66 +727,12 @@
    "category": "economy"
   },
   {
-   "title": "As famine looms, the people of the world's youngest nation are losing hope",
-   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "source": "NPR World",
-   "published": "2026-12-22T14:43:21Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "source": "NPR World",
-   "published": "2026-12-22T13:19:50Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-   "source": "NPR World",
-   "published": "2026-12-22T13:13:23Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-   "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-   "source": "NPR World",
-   "published": "2026-12-22T13:10:33Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-   "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-   "source": "NPR World",
-   "published": "2026-12-22T12:16:06Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
    "title": "UK borrows less than expected in November as debt interest rates fall",
    "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National…",
    "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
    "source": "The Guardian Economics",
    "published": "2026-12-22T11:53:39Z",
    "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "How AI is raising cybersecurity risks for digital banking",
-   "summary": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
-   "link": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-bus-2091-rdf",
-   "source": "DW Business",
-   "published": "2026-12-22T09:04:00Z",
-   "region": "Global",
    "category": "economy"
   }
  ]
