@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:53:12Z",
+ "updatedAt": "2026-12-25T13:38:23Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,157 +16,328 @@
  "count": 80,
  "items": [
   {
-   "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-   "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of…",
-   "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-   "source": "France 24",
-   "published": "2026-12-25T05:42:05Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-25T05:28:55Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-   "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-25T05:24:13Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-   "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever…",
-   "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "source": "The Guardian World",
-   "published": "2026-12-25T05:00:46Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service…",
-   "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-   "source": "The Guardian World",
-   "published": "2026-12-25T05:00:45Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-   "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts…",
-   "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-   "source": "The Guardian World",
-   "published": "2026-12-25T05:00:43Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-   "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T04:58:44Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T04:52:42Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Christmas Eve flooding hits California’s Bay Area",
-   "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T04:23:51Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-   "summary": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T04:16:29Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-   "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-   "source": "The Guardian World",
-   "published": "2026-12-25T04:15:30Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T03:58:01Z",
+   "published": "2026-12-25T13:23:27Z",
    "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "summary": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T03:45:37Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-   "summary": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T03:31:33Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T03:16:22Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-   "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T03:07:41Z",
+   "title": "Iran: Victims without justice one year after protests",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-25T13:20:00Z",
    "region": "Middle East",
    "category": "news"
   },
   {
-   "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-   "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow…",
-   "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-   "source": "The Guardian World",
-   "published": "2026-12-25T02:59:32Z",
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-25T13:03:48Z",
    "region": "Europe",
    "category": "conflict"
+  },
+  {
+   "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+   "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the…",
+   "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+   "source": "The Guardian World",
+   "published": "2026-12-25T13:00:54Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
+   "summary": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women that inspired the world.",
+   "link": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
+   "source": "France 24",
+   "published": "2026-12-25T12:50:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T12:38:55Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "source": "NPR World",
+   "published": "2026-12-25T12:21:37Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T12:20:19Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Pope seeks end to humanity's darkness",
+   "summary": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting.",
+   "link": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+   "source": "France 24",
+   "published": "2026-12-25T12:18:27Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+   "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T12:05:58Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T12:05:27Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Epstein scandal to continue in 2027 as Trump veto fuels outrage",
+   "summary": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+   "source": "The Guardian World",
+   "published": "2026-12-25T12:00:54Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "source": "CNBC World",
+   "published": "2026-12-25T12:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire…",
+   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "source": "The Guardian World",
+   "published": "2026-12-25T11:58:39Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Santa visits war-torn Goma, DRC",
+   "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
+   "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+   "source": "France 24",
+   "published": "2026-12-25T11:37:59Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Kyiv, Moscow trade blame over ceasefire violations",
+   "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack…",
+   "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "source": "France 24",
+   "published": "2026-12-25T11:33:43Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T11:32:57Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T11:17:31Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR World",
+   "published": "2026-12-25T10:56:42Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+   "summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+   "source": "The Guardian World",
+   "published": "2026-12-25T10:51:45Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Georgia's surrogacy industry is booming, but at what cost?",
+   "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+   "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-25T10:51:00Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T10:48:41Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+   "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
+   "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+   "source": "France 24",
+   "published": "2026-12-25T10:38:01Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+   "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T10:37:24Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+   "summary": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
+   "link": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
+   "source": "France 24",
+   "published": "2026-12-25T10:24:36Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+   "summary": "The UN names its first female Secretary-General — but only for two months.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+   "source": "NPR World",
+   "published": "2026-12-25T09:47:23Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Several UK festive swims cancelled over new water safety guidelines",
+   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+   "source": "The Guardian World",
+   "published": "2026-12-25T09:45:58Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+   "summary": "Bangladesh's ousted prime minister Sheikh Hasina is planning to return to her country by Monday through a land border, her party said. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans.",
+   "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+   "source": "France 24",
+   "published": "2026-12-25T09:42:12Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump refuses to rule out military action against Cuba",
+   "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the…",
+   "link": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+   "source": "France 24",
+   "published": "2026-12-25T09:37:54Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+   "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of…",
+   "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+   "source": "The Guardian World",
+   "published": "2026-12-25T08:50:57Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+   "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations…",
+   "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+   "source": "France 24",
+   "published": "2026-12-25T08:22:34Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-25T08:19:46Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+   "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising…",
+   "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+   "source": "The Guardian World",
+   "published": "2026-12-25T08:00:47Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+   "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to…",
+   "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+   "source": "The Guardian World",
+   "published": "2026-12-25T08:00:47Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-25T07:52:16Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+   "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer…",
+   "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+   "source": "The Guardian World",
+   "published": "2026-12-25T06:00:45Z",
+   "region": "Global",
+   "category": "news"
   },
   {
    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -178,15 +349,6 @@
    "category": "economy"
   },
   {
-   "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-   "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-25T02:23:50Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
@@ -194,15 +356,6 @@
    "published": "2026-12-25T01:21:15Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "source": "The Guardian World",
-   "published": "2026-12-25T00:33:24Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -232,15 +385,6 @@
    "category": "news"
   },
   {
-   "title": "Kate says need for connection ‘never greater’ in Christmas message",
-   "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human connection has never been greater” in a Christmas message. Catherine said there were “times when grief, illness, loneliness…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-   "source": "The Guardian World",
-   "published": "2026-12-24T23:31:04Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
    "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
@@ -250,15 +394,6 @@
    "category": "conflict"
   },
   {
-   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T22:54:03Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
    "title": "Storms spark US holiday travel chaos",
    "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
    "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
@@ -266,15 +401,6 @@
    "published": "2026-12-24T21:31:00Z",
    "region": "Americas",
    "category": "news"
-  },
-  {
-   "title": "Trump says weighing whether Cuba military action necessary",
-   "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
-   "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-   "source": "France 24",
-   "published": "2026-12-24T21:29:40Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
@@ -304,15 +430,6 @@
    "category": "news"
   },
   {
-   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-   "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
-   "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-   "source": "France 24",
-   "published": "2026-12-24T19:54:09Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
    "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
    "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
@@ -340,15 +457,6 @@
    "category": "conflict"
   },
   {
-   "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-   "summary": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as…",
-   "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-   "source": "France 24",
-   "published": "2026-12-24T18:59:47Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
    "summary": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
    "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
@@ -356,33 +464,6 @@
    "published": "2026-12-24T18:05:01Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Christmas: What do Ukrainians and Russians think about the truce?",
-   "summary": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of…",
-   "link": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-   "source": "France 24",
-   "published": "2026-12-24T17:15:11Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-   "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
-   "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-   "source": "France 24",
-   "published": "2026-12-24T17:03:38Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
-   "summary": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv…",
-   "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-   "source": "France 24",
-   "published": "2026-12-24T17:01:11Z",
-   "region": "Europe",
-   "category": "conflict"
   },
   {
    "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -400,24 +481,6 @@
    "source": "CNBC World",
    "published": "2026-12-24T16:34:28Z",
    "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more.",
-   "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "source": "France 24",
-   "published": "2026-12-24T15:54:34Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "How to navigate hot-button debates during the Christmas holidays",
-   "summary": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing without falling out with Alexander Hurst, Europe columnist…",
-   "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-   "source": "France 24",
-   "published": "2026-12-24T15:53:37Z",
-   "region": "Europe",
    "category": "conflict"
   },
   {
@@ -565,38 +628,11 @@
    "category": "news"
   },
   {
-   "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-   "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-   "source": "NPR World",
-   "published": "2026-12-24T09:46:00Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
-   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T07:51:44Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
    "source": "CNBC World",
    "published": "2026-12-24T06:41:17Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "U.S. and China agree to extend their trade truce for 6 months",
-   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "source": "NPR World",
-   "published": "2026-12-24T06:33:05Z",
    "region": "Asia-Pacific",
    "category": "economy"
   },
@@ -626,15 +662,6 @@
    "published": "2026-12-24T06:00:53Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-   "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-   "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T06:00:02Z",
-   "region": "Global",
-   "category": "conflict"
   },
   {
    "title": "FTSE 100 jumps 1% in Santa rally, as Imperial Brands receives ‘best and final’ takeover offer – as it happened",
@@ -682,24 +709,6 @@
    "category": "conflict"
   },
   {
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "source": "NPR World",
-   "published": "2026-12-23T12:14:37Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Can the US and China preserve their brittle truce in 2027?",
-   "summary": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
-   "link": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-23T12:09:00Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
    "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an…",
    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
@@ -707,15 +716,6 @@
    "published": "2026-12-23T11:00:31Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-   "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
-   "link": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-23T07:57:00Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
