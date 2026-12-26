@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:46:08Z",
+ "updatedAt": "2026-12-26T12:54:52Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,34 +16,385 @@
  "count": 78,
  "items": [
   {
-   "title": "At least 14 die in retirement home fire in Brazil",
-   "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the…",
-   "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-   "source": "The Guardian World",
-   "published": "2026-12-26T05:27:33Z",
+   "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+   "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+   "source": "NPR World",
+   "published": "2026-12-26T12:38:11Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "As the US threatens Cuba, what are the possible scenarios?",
+   "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T12:17:42Z",
    "region": "Americas",
    "category": "conflict"
   },
   {
-   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-26T05:23:39Z",
+   "published": "2026-12-26T12:10:29Z",
    "region": "Americas",
    "category": "conflict"
   },
   {
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-   "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay…",
+   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the…",
+   "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "source": "The Guardian World",
+   "published": "2026-12-26T12:00:22Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+   "summary": "Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemaking We are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list. Politicians will collect gongs for being loyal and possibly…",
+   "link": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+   "source": "The Guardian World",
+   "published": "2026-12-26T12:00:22Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+   "summary": "Fox News and Wall Street Journal have ramped up attacks on vice-president – could that open the door to Marco Rubio? Danny Boyle’s new film Ink , a drama about Rupert Murdoch’s first year as owner of Britain’s Sun newspaper, includes a scene in which the Australian media entrepreneur tells his…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+   "source": "The Guardian World",
+   "published": "2026-12-26T12:00:21Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+   "summary": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks Pickles on a burger: classic. In a deli sandwich: essential. But as a soft drink flavour? Surely not. Yet pickle-flavoured drinks are in demand this Christmas as adults opt for…",
+   "link": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+   "source": "The Guardian World",
+   "published": "2026-12-26T12:00:20Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+   "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T11:50:13Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+   "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members…",
+   "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+   "source": "The Guardian World",
+   "published": "2026-12-26T11:41:53Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T11:35:49Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Boko Haram attack kills dozens of Chadian soldiers",
+   "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "source": "NPR World",
+   "published": "2026-12-26T11:32:03Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "summary": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that…",
    "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
    "source": "The Guardian World",
-   "published": "2026-12-26T05:10:34Z",
+   "published": "2026-12-26T11:31:04Z",
    "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "Japan's defence minister admits communication failures in soldier's death",
+   "title": "India’s women Gen Z protesters fighting for change",
+   "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
+   "link": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T11:30:00Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+   "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of…",
+   "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+   "source": "France 24",
+   "published": "2026-12-26T11:11:43Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+   "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "source": "The Guardian World",
+   "published": "2026-12-26T11:00:21Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+   "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the…",
+   "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+   "source": "The Guardian World",
+   "published": "2026-12-26T11:00:21Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Far right in power: How Europe's parties compare to AfD",
+   "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
+   "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-26T10:58:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US warship spotted off Cuban coast",
+   "summary": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard a cruise ship around 12 kilometres from the Cuban coast. President Donald…",
+   "link": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+   "source": "France 24",
+   "published": "2026-12-26T10:48:12Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+   "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+   "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-26T10:48:00Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+   "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+   "link": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T10:31:39Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+   "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T10:25:09Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "China says US must ‘stop threatening Cuba’",
+   "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T10:24:52Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
+   "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day. The Met Office issued a yellow warning for rain…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+   "source": "The Guardian World",
+   "published": "2026-12-26T10:23:41Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+   "summary": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment.",
+   "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+   "source": "France 24",
+   "published": "2026-12-26T10:12:49Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+   "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+   "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-26T10:10:00Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-26T09:50:53Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "What’s happening along the Sudan-Ethiopia border?",
+   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T09:48:32Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Peru mudslide death toll rises to 73",
+   "summary": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official…",
+   "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+   "source": "France 24",
+   "published": "2026-12-26T09:37:55Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Ex PM Hasina to return to Bangladesh on Monday",
+   "summary": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role…",
+   "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+   "source": "France 24",
+   "published": "2026-12-26T09:36:30Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T09:35:41Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T09:35:19Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Vucic's SNS boycotting presidential vote",
+   "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist Students List, is the frontrunner, campaigning on advancing Serbia's…",
+   "link": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+   "source": "France 24",
+   "published": "2026-12-26T09:34:27Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Suspected Russian plane near Porvoo",
+   "summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down…",
+   "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+   "source": "France 24",
+   "published": "2026-12-26T09:31:29Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+   "summary": "",
+   "link": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+   "source": "France 24",
+   "published": "2026-12-26T09:27:39Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR World",
+   "published": "2026-12-26T09:09:57Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T08:34:20Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+   "summary": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday.",
+   "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+   "source": "France 24",
+   "published": "2026-12-26T08:25:23Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can…",
+   "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "source": "The Guardian Economics",
+   "published": "2026-12-26T08:00:16Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Iran: Victims without justice one year after protests",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-26T07:40:00Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Are influencers changing the way we see car boot sales?",
+   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-26T07:11:56Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T07:05:51Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "source": "CNBC World",
+   "published": "2026-12-26T06:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Japan's defence minister admits failures over soldier's death",
    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -52,120 +403,12 @@
    "category": "conflict"
   },
   {
-   "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-   "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T05:01:44Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-   "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-   "source": "The Guardian World",
-   "published": "2026-12-26T05:00:13Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-   "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-26T04:59:12Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-   "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T04:53:51Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-   "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T04:19:01Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-   "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-   "source": "The Guardian World",
-   "published": "2026-12-26T04:12:09Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "MahamaCares: After US aid cuts, Ghana looks within",
-   "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T03:54:11Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
    "title": "Rescuers search for survivors after deadly Ecuador landslides",
    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
    "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "published": "2026-12-26T03:50:18Z",
    "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-   "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T03:39:42Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-   "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T03:31:11Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-   "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T03:30:33Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-   "summary": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T03:26:31Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Families in DR Congo grieve over Christmas after deadly floods",
-   "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T02:48:15Z",
-   "region": "Africa",
    "category": "conflict"
   },
   {
@@ -178,42 +421,6 @@
    "category": "news"
   },
   {
-   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-   "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2026-12-26T02:14:08Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile…",
-   "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-   "source": "The Guardian World",
-   "published": "2026-12-25T22:54:57Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-   "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation…",
-   "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-   "source": "France 24",
-   "published": "2026-12-25T22:07:57Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-   "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls…",
-   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "source": "The Guardian World",
-   "published": "2026-12-25T21:54:32Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -223,47 +430,11 @@
    "category": "news"
   },
   {
-   "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
-   "summary": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
-   "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
-   "source": "France 24",
-   "published": "2026-12-25T20:29:56Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "New York governor extends moratorium on datacenters until end of 2027",
-   "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-   "source": "The Guardian World",
-   "published": "2026-12-25T20:12:36Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-25T19:26:38Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-   "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-   "source": "The Guardian World",
-   "published": "2026-12-25T19:15:56Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-   "summary": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
-   "link": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-   "source": "France 24",
-   "published": "2026-12-25T18:45:39Z",
+   "published": "2026-12-25T21:01:04Z",
    "region": "Americas",
    "category": "news"
   },
@@ -286,60 +457,6 @@
    "category": "news"
   },
   {
-   "title": "Harry Potter fans and critics give their verdicts on new TV show",
-   "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-   "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T17:42:42Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
-   "summary": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
-   "link": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
-   "source": "France 24",
-   "published": "2026-12-25T17:18:34Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Ex-PM Hasina plans to enter Bangladesh",
-   "summary": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh…",
-   "link": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-   "source": "France 24",
-   "published": "2026-12-25T16:42:59Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T16:09:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Myanmar: Tense Christmas in Karen region",
-   "summary": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues…",
-   "link": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-   "source": "France 24",
-   "published": "2026-12-25T14:50:44Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-   "summary": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been…",
-   "link": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-   "source": "France 24",
-   "published": "2026-12-25T14:42:36Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "China warns of global economic chaos over US chip law",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -349,39 +466,12 @@
    "category": "economy"
   },
   {
-   "title": "Ndjili River overflows banks, causing landslides",
-   "summary": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems…",
-   "link": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-   "source": "France 24",
-   "published": "2026-12-25T13:54:41Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
    "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
    "summary": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
    "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-25T13:34:00Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Iran: Victims without justice one year after protests",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-25T13:20:00Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-   "summary": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
-   "link": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-   "source": "France 24",
-   "published": "2026-12-25T12:50:00Z",
-   "region": "Europe",
    "category": "news"
   },
   {
@@ -565,15 +655,6 @@
    "category": "conflict"
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T14:25:11Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
@@ -592,42 +673,6 @@
    "category": "economy"
   },
   {
-   "title": "Giant airship company goes into administration",
-   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T13:34:28Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "India and Pakistan close 2026 with old rows, new accusations",
-   "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
-   "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-24T12:56:00Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-   "summary": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
-   "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-24T12:55:00Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
-   "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-24T12:47:00Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
@@ -635,42 +680,6 @@
    "published": "2026-12-24T11:30:18Z",
    "region": "Europe",
    "category": "conflict"
-  },
-  {
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "source": "NPR World",
-   "published": "2026-12-24T11:13:06Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-   "source": "NPR World",
-   "published": "2026-12-24T10:00:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-   "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-   "source": "NPR World",
-   "published": "2026-12-24T09:46:32Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T06:41:17Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
   },
   {
    "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
@@ -706,15 +715,6 @@
    "source": "DW Business",
    "published": "2026-12-23T13:33:00Z",
    "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-   "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an…",
-   "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "source": "The Guardian Economics",
-   "published": "2026-12-23T11:00:31Z",
-   "region": "Americas",
    "category": "economy"
   }
  ]
