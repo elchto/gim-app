@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:56:35Z",
+ "updatedAt": "2026-12-26T05:46:08Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,24 +13,177 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 77,
+ "count": 78,
  "items": [
   {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the…",
+   "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "source": "The Guardian World",
+   "published": "2026-12-26T05:27:33Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-25T23:21:36Z",
+   "published": "2026-12-26T05:23:39Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+   "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay…",
+   "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "source": "The Guardian World",
+   "published": "2026-12-26T05:10:34Z",
    "region": "Europe",
    "category": "conflict"
   },
   {
-   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "title": "Japan's defence minister admits communication failures in soldier's death",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T05:10:00Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+   "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2026-12-25T23:08:46Z",
+   "published": "2026-12-26T05:01:44Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+   "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "source": "The Guardian World",
+   "published": "2026-12-26T05:00:13Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+   "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T04:59:12Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+   "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T04:53:51Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+   "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T04:19:01Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+   "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+   "source": "The Guardian World",
+   "published": "2026-12-26T04:12:09Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "MahamaCares: After US aid cuts, Ghana looks within",
+   "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T03:54:11Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Rescuers search for survivors after deadly Ecuador landslides",
+   "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T03:50:18Z",
    "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+   "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T03:39:42Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+   "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T03:31:11Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+   "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T03:30:33Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+   "summary": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T03:26:31Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Families in DR Congo grieve over Christmas after deadly floods",
+   "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T02:48:15Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T02:46:24Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+   "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2026-12-26T02:14:08Z",
+   "region": "Middle East",
    "category": "news"
   },
   {
@@ -43,29 +196,11 @@
    "category": "conflict"
   },
   {
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T22:13:39Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
    "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation…",
    "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
    "source": "France 24",
    "published": "2026-12-25T22:07:57Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-   "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T21:58:09Z",
    "region": "Asia-Pacific",
    "category": "news"
   },
@@ -88,24 +223,6 @@
    "category": "news"
   },
   {
-   "title": "UK homeless remain on streets despite PM’s festive pledge",
-   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T20:56:10Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T20:51:52Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
    "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
    "summary": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
    "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
@@ -115,39 +232,12 @@
    "category": "news"
   },
   {
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T20:18:38Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-   "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T20:12:52Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "New York governor extends moratorium on datacenters until end of 2027",
    "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning…",
    "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
    "source": "The Guardian World",
    "published": "2026-12-25T20:12:36Z",
    "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T19:45:43Z",
-   "region": "Asia-Pacific",
    "category": "news"
   },
   {
@@ -166,15 +256,6 @@
    "source": "The Guardian World",
    "published": "2026-12-25T19:15:56Z",
    "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Israeli strikes leave widespread destruction across Gaza",
-   "summary": "Israeli strikes leave widespread destruction across Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T19:15:44Z",
-   "region": "Middle East",
    "category": "conflict"
   },
   {
@@ -205,12 +286,12 @@
    "category": "news"
   },
   {
-   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-   "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were…",
-   "link": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-   "source": "The Guardian World",
-   "published": "2026-12-25T18:06:22Z",
-   "region": "Europe",
+   "title": "Harry Potter fans and critics give their verdicts on new TV show",
+   "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-25T17:42:42Z",
+   "region": "Global",
    "category": "news"
   },
   {
@@ -220,15 +301,6 @@
    "source": "France 24",
    "published": "2026-12-25T17:18:34Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-   "summary": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-   "source": "The Guardian World",
-   "published": "2026-12-25T16:49:53Z",
-   "region": "Americas",
    "category": "news"
   },
   {
@@ -247,42 +319,6 @@
    "source": "BBC World",
    "published": "2026-12-25T16:09:00Z",
    "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-   "summary": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death Wham! have secured this year’s UK Christmas No 1 with their festive classic Last Christmas, coinciding with the 10th anniversary of George Michael’s death. Michael and his fellow Wham! star, Andrew Ridgeley…",
-   "link": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-   "source": "The Guardian World",
-   "published": "2026-12-25T15:30:56Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-   "source": "The Guardian World",
-   "published": "2026-12-25T15:10:36Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Potent US Christmas storm knocks out power and disrupts travel",
-   "summary": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-   "source": "The Guardian World",
-   "published": "2026-12-25T15:00:48Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T14:55:53Z",
-   "region": "Americas",
    "category": "conflict"
   },
   {
@@ -307,7 +343,7 @@
    "title": "China warns of global economic chaos over US chip law",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "source": "BBC Business",
    "published": "2026-12-25T14:01:20Z",
    "region": "Americas",
    "category": "economy"
@@ -421,13 +457,13 @@
    "category": "economy"
   },
   {
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T00:22:28Z",
-   "region": "Asia-Pacific",
-   "category": "news"
+   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+   "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+   "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+   "source": "CNBC World",
+   "published": "2026-12-25T01:00:01Z",
+   "region": "Global",
+   "category": "economy"
   },
   {
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -437,24 +473,6 @@
    "published": "2026-12-25T00:22:25Z",
    "region": "Middle East",
    "category": "economy"
-  },
-  {
-   "title": "The Nairobi roundabout home to 50 churches",
-   "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-   "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T00:09:13Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-   "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-25T00:02:53Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "Storms spark US holiday travel chaos",
@@ -652,15 +670,6 @@
    "source": "CNBC World",
    "published": "2026-12-24T06:41:17Z",
    "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
-   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T06:07:43Z",
-   "region": "Europe",
    "category": "economy"
   },
   {
