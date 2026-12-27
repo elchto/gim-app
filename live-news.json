@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T01:28:07Z",
+ "updatedAt": "2026-12-27T08:45:48Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -14,34 +14,268 @@
  "failed": [
   "DW Business"
  ],
- "count": 77,
+ "count": 75,
  "items": [
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T08:33:11Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "summary": "UN migration agency says 5,000 people flee the town in a single day.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T08:23:42Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+   "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in the mid-1950s and putting it on track…",
+   "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+   "source": "The Guardian World",
+   "published": "2026-12-27T08:00:45Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+   "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen little visible campaigning since the deadly blasts on December 12 in town of…",
+   "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+   "source": "France 24",
+   "published": "2026-12-27T07:54:49Z",
+   "region": "Europe",
+   "category": "news"
+  },
   {
    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-27T00:40:13Z",
+   "published": "2026-12-27T07:45:52Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "source": "NPR World",
+   "published": "2026-12-27T07:31:29Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T07:26:19Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-27T07:22:19Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "The parkour coach helping children find their courage",
+   "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-27T07:20:53Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T07:17:03Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+   "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "source": "The Guardian World",
+   "published": "2026-12-27T07:15:17Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump has not lost his power to shape US politics",
+   "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T07:04:44Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "source": "The Guardian World",
+   "published": "2026-12-27T07:00:46Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+   "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "source": "The Guardian World",
+   "published": "2026-12-27T07:00:44Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+   "summary": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending A heavily pregnant woman was being told off by a judge. She was in court for stealing hundreds of pounds’ worth of wine from a shop in Bristol, the sort of offence she had committed on a string of…",
+   "link": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+   "source": "The Guardian World",
+   "published": "2026-12-27T07:00:44Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "One killed as two trains collide in northern Egypt",
+   "summary": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T06:59:13Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+   "summary": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T06:58:06Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-27T00:38:41Z",
+   "published": "2026-12-27T06:48:17Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "Arab bus driver attacked by group of yeshiva Jews",
-   "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T00:12:17Z",
+   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+   "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+   "source": "The Guardian World",
+   "published": "2026-12-27T06:21:25Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+   "summary": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a…",
+   "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+   "source": "France 24",
+   "published": "2026-12-27T06:03:18Z",
    "region": "Middle East",
    "category": "conflict"
+  },
+  {
+   "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+   "summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T06:03:04Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+   "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and…",
+   "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+   "source": "The Guardian World",
+   "published": "2026-12-27T06:00:43Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+   "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "source": "CNBC World",
+   "published": "2026-12-27T06:00:01Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+   "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new…",
+   "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "source": "The Guardian World",
+   "published": "2026-12-27T05:40:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+   "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+   "source": "The Guardian World",
+   "published": "2026-12-27T05:12:28Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+   "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T05:06:12Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+   "source": "NPR World",
+   "published": "2026-12-27T04:25:20Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Israel releases footage of deadly airstrike in southern Syria",
+   "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T04:11:01Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "summary": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:55:34Z",
+   "region": "Europe",
+   "category": "news"
   },
   {
    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
@@ -51,69 +285,6 @@
    "published": "2026-12-27T00:03:03Z",
    "region": "Africa",
    "category": "news"
-  },
-  {
-   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-   "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-   "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T00:00:02Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T00:00:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-   "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T23:53:03Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
-   "summary": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan-African festive holiday. Celebrations of the…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
-   "source": "The Guardian World",
-   "published": "2026-12-26T23:44:34Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-   "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T23:26:07Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-   "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
-   "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T23:25:44Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
-   "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-   "source": "The Guardian World",
-   "published": "2026-12-26T23:24:00Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
@@ -134,16 +305,7 @@
    "category": "news"
   },
   {
-   "title": "How Europe’s security organisation narrowly avoided a breakdown",
-   "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T23:05:52Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "title": "Beirut suspends all flights as protests block roads after Christmas pause",
    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -152,13 +314,13 @@
    "category": "news"
   },
   {
-   "title": "Three people die in ICE custody in December, marking grim record",
-   "summary": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detention on record. Two men, Wilmer Omar Rivera Yáñez…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-   "source": "The Guardian World",
-   "published": "2026-12-26T22:44:23Z",
+   "title": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
+   "summary": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday. The movements came as speculation grew that the United States could launch an operation to oust the…",
+   "link": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+   "source": "France 24",
+   "published": "2026-12-26T22:57:41Z",
    "region": "Americas",
-   "category": "news"
+   "category": "conflict"
   },
   {
    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
@@ -168,33 +330,6 @@
    "published": "2026-12-26T22:21:34Z",
    "region": "Global",
    "category": "news"
-  },
-  {
-   "title": "Who are Manchester United’s top five January transfer window targets?",
-   "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
-   "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T22:19:57Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-   "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese…",
-   "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-   "source": "The Guardian World",
-   "published": "2026-12-26T21:51:28Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Halal butchery in France faces online Islamophobic attacks",
-   "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T21:44:53Z",
-   "region": "Europe",
-   "category": "conflict"
   },
   {
    "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -224,15 +359,6 @@
    "category": "news"
   },
   {
-   "title": "Watch: Landslide captured on CCTV in Indonesia",
-   "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-   "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-26T20:33:37Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
    "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
    "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese…",
    "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
@@ -240,15 +366,6 @@
    "published": "2026-12-26T19:35:39Z",
    "region": "Middle East",
    "category": "conflict"
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-26T19:03:59Z",
-   "region": "Middle East",
-   "category": "news"
   },
   {
    "title": "Mada Masr case puts press freedom on trial in Egypt",
@@ -276,15 +393,6 @@
    "published": "2026-12-26T18:08:04Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-   "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender Jeffrey Epstein , with California congressman…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-   "source": "The Guardian World",
-   "published": "2026-12-26T17:24:42Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -323,15 +431,6 @@
    "category": "conflict"
   },
   {
-   "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
-   "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-   "source": "The Guardian World",
-   "published": "2026-12-26T16:50:08Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Watch: Are Boxing Day sales as popular as they used to be?",
    "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
    "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
@@ -339,24 +438,6 @@
    "published": "2026-12-26T16:45:35Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-   "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-   "source": "The Guardian World",
-   "published": "2026-12-26T16:44:55Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-   "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The…",
-   "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-   "source": "The Guardian World",
-   "published": "2026-12-26T16:23:08Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
@@ -375,33 +456,6 @@
    "published": "2026-12-26T15:50:00Z",
    "region": "Global",
    "category": "news"
-  },
-  {
-   "title": "King Charles wins Christmas Day TV ratings battle",
-   "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Christmas address was…",
-   "link": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-   "source": "The Guardian World",
-   "published": "2026-12-26T15:41:59Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Russia restarts strikes across Ukraine",
-   "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the…",
-   "link": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-   "source": "France 24",
-   "published": "2026-12-26T14:18:37Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "South America is grappling with El Niño weather phenomenon",
-   "summary": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while the Paraguay River has reached record levels in the capital…",
-   "link": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-   "source": "France 24",
-   "published": "2026-12-26T14:17:16Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
@@ -438,15 +492,6 @@
    "published": "2026-12-26T13:00:23Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-   "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France…",
-   "link": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-   "source": "France 24",
-   "published": "2026-12-26T12:55:31Z",
-   "region": "Europe",
-   "category": "conflict"
   },
   {
    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
@@ -575,21 +620,21 @@
    "category": "news"
   },
   {
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "source": "CNBC World",
+   "published": "2026-12-25T12:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
    "source": "NPR World",
    "published": "2026-12-25T10:56:42Z",
    "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-   "summary": "The UN names its first female Secretary-General — but only for two months.",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-   "source": "NPR World",
-   "published": "2026-12-25T09:47:23Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -638,75 +683,12 @@
    "category": "economy"
   },
   {
-   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "source": "NPR World",
-   "published": "2026-12-24T21:27:24Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T19:16:27Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-   "summary": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
-   "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T18:05:01Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-24T16:40:54Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
    "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
    "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains – something it has only managed once…",
    "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
    "source": "The Guardian Economics",
    "published": "2026-12-24T15:44:59Z",
    "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-   "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "source": "CNBC World",
-   "published": "2026-12-24T14:18:35Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-   "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate…",
-   "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-   "source": "The Guardian Economics",
-   "published": "2026-12-24T06:00:54Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-   "summary": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis sparked by the Iran war intensifies. Four…",
-   "link": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-   "source": "The Guardian Economics",
-   "published": "2026-12-24T06:00:53Z",
-   "region": "Europe",
    "category": "economy"
   }
  ]
