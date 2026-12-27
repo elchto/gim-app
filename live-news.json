@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:06:08Z",
+ "updatedAt": "2026-12-27T20:38:02Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -14,15 +14,267 @@
  "failed": [
   "DW Business"
  ],
- "count": 75,
+ "count": 74,
  "items": [
+  {
+   "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+   "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T20:01:39Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Can Iraq’s PM bring armed factions under government control?",
+   "summary": "He has pledged to end their activities within six months.",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T19:53:49Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+   "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "source": "The Guardian World",
+   "published": "2026-12-27T19:52:14Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+   "summary": "Serbia’s student movement declared on Sunday that its candidate, 65-year-old chemistry professor Radomir Saicic, had won the country’s presidential election with 86.6 percent of the ballots, although final official results were not yet released. The three-way race was overshadowed by a recent arms…",
+   "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+   "source": "France 24",
+   "published": "2026-12-27T19:33:40Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+   "summary": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+   "source": "The Guardian World",
+   "published": "2026-12-27T19:29:13Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T19:27:35Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T19:20:39Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-27T19:16:26Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
+   "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+   "link": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-27T19:13:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+   "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "source": "NPR World",
+   "published": "2026-12-27T19:07:38Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T19:07:14Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Inside the student movement reshaping Serbia",
+   "summary": "Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković.",
+   "link": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+   "source": "France 24",
+   "published": "2026-12-27T19:06:15Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T19:04:23Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T18:46:51Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+   "summary": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+   "source": "The Guardian World",
+   "published": "2026-12-27T18:46:12Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+   "summary": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate incidents at an east London mosque. Worshippers had been praying inside the…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+   "source": "The Guardian World",
+   "published": "2026-12-27T18:34:35Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "source": "The Guardian World",
+   "published": "2026-12-27T18:18:58Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
   {
    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2026-12-27T16:00:48Z",
+   "published": "2026-12-27T18:18:37Z",
    "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+   "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King…",
+   "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+   "source": "The Guardian World",
+   "published": "2026-12-27T18:09:21Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T18:04:36Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T18:01:45Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Helicopter crash in Nepal kills all four on board",
+   "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T17:59:10Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+   "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T17:54:48Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T17:51:10Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Gunshots at one of the biggest US malls prompts large police response",
+   "summary": "No injuries were reported after shots were fired at the American Dream Mall in New Jersey on Saturday Visitors to one of the US ’s largest and most unusual malls got a scare when shots fired over the weekend prompted a large police response that by Sunday morning had not resulted in arrests. The…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+   "source": "The Guardian World",
+   "published": "2026-12-27T17:14:56Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+   "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "source": "The Guardian World",
+   "published": "2026-12-27T17:13:32Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+   "summary": "‘I want to understand what’s going on,’ Gretchen Whitmer said in an interview when talking about 2020 kidnap plot Gretchen Whitmer, Michigan’s outgoing governor, said she would like meet the men who plotted to kidnap her in 2020 – but the Democrat has been advised not to do so until the appeals…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+   "source": "The Guardian World",
+   "published": "2026-12-27T16:55:38Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T16:40:24Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T16:09:39Z",
+   "region": "Europe",
    "category": "news"
   },
   {
@@ -53,120 +305,12 @@
    "category": "conflict"
   },
   {
-   "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-   "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-   "source": "The Guardian World",
-   "published": "2026-12-27T15:28:41Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave UK, says NIO",
-   "summary": "Ireland’s incoming taoiseach, Simon Harris, said there was momentum towards reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-   "source": "The Guardian World",
-   "published": "2026-12-27T15:25:24Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-   "summary": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T15:23:21Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-   "summary": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T15:23:16Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-   "summary": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
-   "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T15:21:37Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The…",
-   "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-   "source": "The Guardian World",
-   "published": "2026-12-27T15:18:24Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-   "summary": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T15:06:02Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-   "summary": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T15:00:43Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
    "source": "NPR World",
    "published": "2026-12-27T14:56:47Z",
    "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-   "summary": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T14:54:31Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-   "summary": "A crowd crush has killed at least nine concertgoers in Cameroon.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T14:50:32Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-   "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King…",
-   "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-   "source": "The Guardian World",
-   "published": "2026-12-27T14:46:18Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
-   "summary": "Authorities say the police officer who fatally shot Katie Timmerman in a grocery store parking lot was put on leave Oregon authorities have said there is video of the recent deadly police shooting that killed a 26-year-old woman in the parking lot of a grocery store – and that the officer who…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
-   "source": "The Guardian World",
-   "published": "2026-12-27T14:30:26Z",
-   "region": "Global",
    "category": "conflict"
   },
   {
@@ -186,42 +330,6 @@
    "published": "2026-12-27T14:21:48Z",
    "region": "Europe",
    "category": "news"
-  },
-  {
-   "title": "Tracking the US warship spotted off Cuba",
-   "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-   "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T14:02:39Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-   "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an…",
-   "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-   "source": "The Guardian World",
-   "published": "2026-12-27T14:00:56Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-   "summary": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general election. Downing Street said it had no record of…",
-   "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-   "source": "The Guardian World",
-   "published": "2026-12-27T14:00:54Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-27T14:00:47Z",
-   "region": "Europe",
-   "category": "economy"
   },
   {
    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
@@ -251,15 +359,6 @@
    "category": "news"
   },
   {
-   "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-   "summary": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets remained stretched and worsening weather deterred consumers from making a dash later in the day…",
-   "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-   "source": "The Guardian World",
-   "published": "2026-12-27T13:21:26Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Ex PM Hasina to return to Bangladesh",
    "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown…",
    "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
@@ -276,42 +375,6 @@
    "published": "2026-12-27T13:16:36Z",
    "region": "Europe",
    "category": "news"
-  },
-  {
-   "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-   "summary": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces…",
-   "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-   "source": "France 24",
-   "published": "2026-12-27T13:15:52Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Israeli forces bombard several areas of southern Syria",
-   "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-27T13:09:16Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-27T12:53:59Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-   "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas…",
-   "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-   "source": "The Guardian World",
-   "published": "2026-12-27T12:44:01Z",
-   "region": "Europe",
-   "category": "conflict"
   },
   {
    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -332,15 +395,6 @@
    "category": "economy"
   },
   {
-   "title": "El Nino to persist well into 2027",
-   "summary": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenomenon. Elsewhere in South America, El Niño has been associated with heavy rainfall and flooding. In Paraguay, authorities…",
-   "link": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
-   "source": "France 24",
-   "published": "2026-12-27T11:17:39Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
    "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
    "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
@@ -359,33 +413,6 @@
    "category": "news"
   },
   {
-   "title": "Serbia votes for president in shadow of factory blasts",
-   "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
-   "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-27T09:46:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-27T09:18:03Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-27T09:13:58Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
    "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
    "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
@@ -395,22 +422,13 @@
    "category": "conflict"
   },
   {
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-27T08:33:11Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-   "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-   "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-27T07:58:57Z",
-   "region": "Middle East",
-   "category": "news"
+   "title": "Record rush to court before no-fault evictions ended",
+   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-27T08:03:38Z",
+   "region": "Global",
+   "category": "economy"
   },
   {
    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -611,15 +629,6 @@
    "category": "economy"
   },
   {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "source": "NPR World",
-   "published": "2026-12-26T09:09:57Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
    "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can…",
    "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
@@ -647,30 +656,12 @@
    "category": "economy"
   },
   {
-   "title": "China warns of global economic chaos over US chip law",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-25T14:01:20Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
    "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
    "source": "CNBC World",
    "published": "2026-12-25T12:00:01Z",
    "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-25T08:19:46Z",
-   "region": "Middle East",
    "category": "economy"
   },
   {
