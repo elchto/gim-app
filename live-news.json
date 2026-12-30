@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T00:33:40Z",
+ "updatedAt": "2026-12-30T07:52:33Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,8 +13,395 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 77,
+ "count": 78,
  "items": [
+  {
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T07:50:23Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T07:49:43Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
+   "summary": "Average house price fell in December for fourth month running Here’s some early reaction to this morning’s house price data from Nationwide , showing prices fell slightly over the last year. Karen Noye, mortgage expert at wealth manager Quilter : “The housing market will be hoping for a fresh start…",
+   "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "source": "The Guardian Economics",
+   "published": "2026-12-30T07:47:27Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Landmark EU anti-deforestation law takes effect",
+   "summary": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a breakthrough in the fight to protect nature and combat climate change.",
+   "link": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+   "source": "France 24",
+   "published": "2026-12-30T07:43:40Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US mother arrested for leaving baby alone in car while shopping",
+   "summary": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T07:40:23Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T07:34:28Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
+   "summary": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T07:29:05Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+   "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
+   "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T07:24:08Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
+   "summary": "Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T07:20:31Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Vikings lead traditional torchlight procession in Scotland",
+   "summary": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T07:19:56Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+   "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T07:09:20Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+   "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’ The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next year to end the racist presentation of world cultures as “savage” or “civilised”. In 2027, the…",
+   "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+   "source": "The Guardian World",
+   "published": "2026-12-30T07:00:15Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
+   "summary": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in January In a few weeks, a once valued informant for the UK’s foreign intelligence service may finally be released from a British jail. It could be another pivotal moment in the remarkable…",
+   "link": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
+   "source": "The Guardian World",
+   "published": "2026-12-30T07:00:13Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
+   "summary": "With the end of the year comes the start of the transfer window. As the January transfer window opens on Friday, PSG are ready to make their move. The French side have identified several targets to strengthen their squad following the injuries to Khvicha Kvaratskhelia and Désiré Doué, including…",
+   "link": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
+   "source": "France 24",
+   "published": "2026-12-30T06:59:55Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "New Zealand denied historic Test series win over Australia by rain",
+   "summary": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86.",
+   "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T06:56:51Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+   "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T06:44:35Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Young people have 'important part' in politics",
+   "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+   "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-30T06:38:21Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+   "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+   "link": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T06:28:42Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T06:23:11Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T06:10:02Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T06:07:04Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+   "summary": "Delhi-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to islands.",
+   "link": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T06:05:55Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "'The space mission that's kept me awake at night'",
+   "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+   "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T06:05:25Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "source": "The Guardian World",
+   "published": "2026-12-30T06:05:02Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Google says hackers stole code from Gemini AI models",
+   "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+   "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T06:03:52Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+   "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the…",
+   "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+   "source": "The Guardian Economics",
+   "published": "2026-12-30T06:00:13Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T06:00:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+   "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its…",
+   "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+   "source": "The Guardian World",
+   "published": "2026-12-30T05:40:44Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Adoption rights campaigner Philomena Lee dies",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T05:07:00Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+   "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T05:02:01Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Lebanon’s video game developers on a quest to remake their country",
+   "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in…",
+   "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+   "source": "The Guardian World",
+   "published": "2026-12-30T05:00:11Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T04:51:27Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "source": "CNBC World",
+   "published": "2026-12-30T04:37:33Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+   "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+   "source": "The Guardian World",
+   "published": "2026-12-30T04:36:50Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "China nearing completion of new military runway in disputed South China Sea",
+   "summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of the world’s most…",
+   "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+   "source": "The Guardian World",
+   "published": "2026-12-30T04:00:10Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T03:43:45Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+   "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+   "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T03:31:51Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+   "summary": "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials. Follow our liveblog for the latest updates.",
+   "link": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+   "source": "France 24",
+   "published": "2026-12-30T03:20:20Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T02:28:36Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Opponents of Congo president released from 20-year prison sentence",
+   "summary": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
+   "link": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+   "source": "France 24",
+   "published": "2026-12-30T02:12:03Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "India's biggest corporate feuds that went public in 2026",
+   "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-30T01:40:10Z",
+   "region": "Asia-Pacific",
+   "category": "economy"
+  },
+  {
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2026-12-30T01:03:49Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+   "summary": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes continued to cripple Ukraine's power and heating…",
+   "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+   "source": "France 24",
+   "published": "2026-12-30T00:59:52Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
   {
    "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
    "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within…",
@@ -23,132 +410,6 @@
    "published": "2026-12-30T00:19:55Z",
    "region": "Americas",
    "category": "conflict"
-  },
-  {
-   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-   "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in…",
-   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-   "source": "The Guardian World",
-   "published": "2026-12-30T00:05:50Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-   "summary": "Border residents weigh security concerns against family ties and livelihoods.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-30T00:01:08Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
-   "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to…",
-   "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "source": "The Guardian World",
-   "published": "2026-12-30T00:00:10Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-30T00:00:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T23:59:49Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
-   "title": "Astronauts complete spacewalk to repair ISS cooling system",
-   "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T23:58:34Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Manchester City draw at Everton to stumble in Premier League title race",
-   "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-   "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T23:52:07Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T23:46:29Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-   "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-   "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T23:44:52Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-   "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T23:42:03Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-   "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-   "source": "The Guardian World",
-   "published": "2026-12-29T23:41:23Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-   "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T23:24:49Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-   "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T23:12:08Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
-   "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
-   "source": "The Guardian World",
-   "published": "2026-12-29T23:05:41Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "UN Condemns U.S. Strikes while Miami cheers",
@@ -160,31 +421,13 @@
    "category": "conflict"
   },
   {
-   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including…",
-   "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-   "source": "The Guardian World",
-   "published": "2026-12-29T22:09:49Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-   "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-   "source": "The Guardian World",
-   "published": "2026-12-29T21:59:52Z",
-   "region": "Americas",
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+   "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "source": "CNBC World",
+   "published": "2026-12-29T21:53:43Z",
+   "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-   "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-   "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-29T21:44:57Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "Trump plans to ban money transfers from the US to Somalia",
@@ -192,15 +435,6 @@
    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
    "source": "France 24",
    "published": "2026-12-29T21:44:47Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international…",
-   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "source": "The Guardian World",
-   "published": "2026-12-29T21:44:29Z",
    "region": "Americas",
    "category": "conflict"
   },
@@ -214,65 +448,11 @@
    "category": "news"
   },
   {
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T21:34:32Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T21:31:47Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi…",
-   "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "source": "The Guardian World",
-   "published": "2026-12-29T21:16:47Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
-   "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T21:11:17Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T21:08:46Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
    "title": "By attacking Cuba, what is Trump trying to achieve?",
    "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
    "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-29T21:04:00Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T20:40:58Z",
    "region": "Americas",
    "category": "conflict"
   },
@@ -293,15 +473,6 @@
    "published": "2026-12-29T20:01:21Z",
    "region": "Middle East",
    "category": "news"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T19:26:38Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "Cuba warns UN Security Council that US strikes threaten regional security",
@@ -331,24 +502,6 @@
    "category": "conflict"
   },
   {
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T17:54:00Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-   "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T17:48:33Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
    "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
    "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
@@ -374,69 +527,6 @@
    "published": "2026-12-29T17:19:00Z",
    "region": "Middle East",
    "category": "news"
-  },
-  {
-   "title": "US strikes on Havana: What prompted the attack and why now?",
-   "summary": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by US adversaries. The White House faced new pressure on Tuesday to provide…",
-   "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-   "source": "France 24",
-   "published": "2026-12-29T17:10:12Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Gaza: Holding on to joy in an act of defiance",
-   "summary": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedding, Palestinians are finding ways to celebrate life despite the devastation…",
-   "link": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-   "source": "France 24",
-   "published": "2026-12-29T17:04:58Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
-   "summary": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of…",
-   "link": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
-   "source": "France 24",
-   "published": "2026-12-29T17:04:09Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Amazon shares are doing something unusual",
-   "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-   "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T16:55:33Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-   "summary": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the…",
-   "link": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-   "source": "France 24",
-   "published": "2026-12-29T16:48:03Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-   "summary": "He has only ever known a Cuba ruled by the Castros. Yet he is not one of them. Born in 1960, a year after the Cuban revolution, Miguel Díaz-Canel became president in 2019 before consolidating his power in 2021 as head of the Communist Party, becoming the first non-Castro to lead the country since…",
-   "link": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
-   "source": "France 24",
-   "published": "2026-12-29T16:46:29Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-   "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T16:44:33Z",
-   "region": "Europe",
-   "category": "conflict"
   },
   {
    "title": "Discount retailer Poundstretcher on brink of administration",
@@ -475,15 +565,6 @@
    "category": "economy"
   },
   {
-   "title": "How the rivalry between the US and Cuba began",
-   "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T15:02:48Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
    "summary": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the…",
    "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
@@ -491,33 +572,6 @@
    "published": "2026-12-29T15:00:02Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "One dead and five injured after California Sikh temple shooting",
-   "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-   "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-29T14:27:41Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-   "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T13:11:50Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T13:00:11Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
@@ -536,15 +590,6 @@
    "published": "2026-12-29T12:24:00Z",
    "region": "Asia-Pacific",
    "category": "news"
-  },
-  {
-   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-   "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-   "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T12:03:33Z",
-   "region": "Middle East",
-   "category": "economy"
   },
   {
    "title": "Fact check: Old videos falsely linked to US attack on Cuba",
@@ -570,15 +615,6 @@
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "source": "NPR World",
    "published": "2026-12-29T11:20:54Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Markets shrug off U.S. strike on Cuba",
-   "summary": "The U.S. strike on Cuba has led to a muted market reaction, even as it raises questions about what the Trump administration plans to do next on the island.",
-   "link": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
-   "source": "CNBC World",
-   "published": "2026-12-29T11:05:10Z",
    "region": "Americas",
    "category": "conflict"
   },
@@ -664,38 +700,11 @@
    "category": "economy"
   },
   {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-28T08:29:23Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-28T03:37:58Z",
-   "region": "Asia-Pacific",
-   "category": "economy"
-  },
-  {
    "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
    "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned…",
    "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
    "source": "The Guardian Economics",
    "published": "2026-12-28T00:01:05Z",
-   "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-27T19:16:26Z",
    "region": "Europe",
    "category": "economy"
   },
