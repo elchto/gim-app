@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:40:42Z",
+ "updatedAt": "2027-01-01T00:27:10Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -13,16 +13,322 @@
   "CNBC World"
  ],
  "failed": [],
- "count": 79,
+ "count": 80,
  "items": [
   {
-   "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
-   "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and…",
-   "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+   "title": "Potentially catastrophic new year storm bears down on California",
+   "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
    "source": "The Guardian World",
-   "published": "2026-12-31T18:24:38Z",
+   "published": "2027-01-01T00:19:54Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2027-01-01T00:15:13Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2027-01-01T00:03:35Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "New Traitors contestants include professional poker player and wrestler",
+   "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which starts on New…",
+   "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+   "source": "The Guardian World",
+   "published": "2027-01-01T00:01:04Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+   "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+   "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T00:00:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T23:49:15Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+   "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T23:47:25Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T23:45:46Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year…",
+   "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+   "source": "The Guardian World",
+   "published": "2026-12-31T23:30:03Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "source": "CNBC World",
+   "published": "2026-12-31T23:22:08Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada…",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "source": "The Guardian World",
+   "published": "2026-12-31T23:20:27Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+   "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+   "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+   "source": "CNBC World",
+   "published": "2026-12-31T22:58:21Z",
+   "region": "Americas",
+   "category": "economy"
+  },
+  {
+   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "source": "The Guardian World",
+   "published": "2026-12-31T22:48:10Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour…",
+   "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "source": "The Guardian World",
+   "published": "2026-12-31T22:45:18Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+   "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T22:27:48Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+   "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found guilty in December…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+   "source": "The Guardian World",
+   "published": "2026-12-31T22:14:26Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T22:01:34Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+   "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in…",
+   "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+   "source": "France 24",
+   "published": "2026-12-31T21:51:20Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T21:46:27Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "source": "CNBC World",
+   "published": "2026-12-31T21:18:13Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T21:17:56Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T21:12:28Z",
    "region": "Americas",
    "category": "conflict"
+  },
+  {
+   "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+   "summary": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "source": "CNBC World",
+   "published": "2026-12-31T21:09:58Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T21:09:02Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+   "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+   "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-31T21:01:00Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Lula excludes former environment minister from new cabinet",
+   "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T20:56:00Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T20:46:16Z",
+   "region": "Asia-Pacific",
+   "category": "conflict"
+  },
+  {
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T20:34:16Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Gurez avalanche in Kashmir region reported days after it struck",
+   "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T20:28:53Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T20:15:31Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC World",
+   "published": "2026-12-31T20:07:56Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+   "summary": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the countries' differences could be tackled through \"respectful…",
+   "link": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+   "source": "France 24",
+   "published": "2026-12-31T19:54:04Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+   "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to celebrate the new…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+   "source": "The Guardian World",
+   "published": "2026-12-31T19:04:51Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T18:59:27Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+   "summary": "",
+   "link": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+   "source": "France 24",
+   "published": "2026-12-31T18:58:36Z",
+   "region": "Europe",
+   "category": "news"
   },
   {
    "title": "India's space start-ups struggle to lift off commercially",
@@ -34,57 +340,12 @@
    "category": "news"
   },
   {
-   "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-   "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-   "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T18:20:35Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Cuba deploys military vehicle in Havana after US strike",
-   "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T18:16:35Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-   "summary": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-   "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T18:13:52Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "France takes down ID and passport website as a precaution after hacks",
    "summary": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country…",
    "link": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
    "source": "France 24",
    "published": "2026-12-31T18:12:23Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call…",
-   "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "source": "The Guardian World",
-   "published": "2026-12-31T18:09:38Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-   "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
-   "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T18:01:29Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -97,6 +358,15 @@
    "category": "news"
   },
   {
+   "title": "'This is no way to live': Cubans call for change after US strikes",
+   "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+   "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-31T17:51:20Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
    "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
    "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
@@ -106,65 +376,11 @@
    "category": "economy"
   },
   {
-   "title": "One million brave the rain for Sydney’s New Year celebrations",
-   "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-   "source": "The Guardian World",
-   "published": "2026-12-31T17:28:39Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
    "source": "NPR World",
    "published": "2026-12-31T17:24:51Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "summary": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T17:19:31Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T17:09:13Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "2026 in review: Wars, elections and the year’s biggest stories",
-   "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T17:06:28Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait…",
-   "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "source": "The Guardian World",
-   "published": "2026-12-31T17:05:15Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-   "summary": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-   "source": "The Guardian World",
-   "published": "2026-12-31T17:03:59Z",
    "region": "Europe",
    "category": "news"
   },
@@ -187,42 +403,6 @@
    "category": "economy"
   },
   {
-   "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-   "summary": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and Asian communities by lending credibility to claims of…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-   "source": "The Guardian World",
-   "published": "2026-12-31T17:00:01Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "What’s next for the global economy in 2027?",
-   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T17:00:00Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-   "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-   "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T16:58:52Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T16:52:54Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
    "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
    "summary": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
    "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
@@ -232,30 +412,12 @@
    "category": "news"
   },
   {
-   "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-   "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T16:33:09Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
    "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
    "summary": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to…",
    "link": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
    "source": "France 24",
    "published": "2026-12-31T16:26:03Z",
    "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-   "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-31T16:12:15Z",
-   "region": "Africa",
    "category": "conflict"
   },
   {
@@ -277,31 +439,13 @@
    "category": "economy"
   },
   {
-   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour…",
-   "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-   "source": "The Guardian World",
-   "published": "2026-12-31T15:55:50Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
    "summary": "London receives four times more investment per person from public financial institutions than West Midlands, research by Demos finds Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more…",
    "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-   "source": "The Guardian World",
+   "source": "The Guardian Economics",
    "published": "2026-12-31T15:51:05Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-   "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in…",
-   "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-   "source": "The Guardian World",
-   "published": "2026-12-31T15:46:13Z",
-   "region": "Europe",
-   "category": "news"
+   "category": "economy"
   },
   {
    "title": "After US airstrikes, an uneasy calm in Havana",
@@ -316,10 +460,10 @@
    "title": "Why has the US banned Chinese cars?",
    "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "source": "BBC Business",
    "published": "2026-12-31T15:16:36Z",
    "region": "Asia-Pacific",
-   "category": "news"
+   "category": "economy"
   },
   {
    "title": "Madagascar: Children with autism left without adequate support",
@@ -338,60 +482,6 @@
    "published": "2026-12-31T15:07:18Z",
    "region": "Africa",
    "category": "news"
-  },
-  {
-   "title": "Storm Eric to disrupt New Year's Day rail travel across swaths of France",
-   "summary": "A powerful winter storm will begin lashing France with strong winds and heavy rains in the early hours of New Year's Day, halting rail traffic in Brittany and Normandy as well as disrupting travel in the Paris region and northern Hauts-de-France. The government has urged people to \"avoid…",
-   "link": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
-   "source": "France 24",
-   "published": "2026-12-31T14:59:25Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T14:55:56Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "US intelligence contradicts Trump's justification for Cuba strikes",
-   "summary": "US intelligence assessments appear to contradict President Donald Trump's justification for the strikes on Cuba. Speaking to reporters on Monday, following early-morning strikes on military sites in Havana, Trump said he had ordered the operation to destroy what he described as a covert programme…",
-   "link": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
-   "source": "France 24",
-   "published": "2026-12-31T14:52:45Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Puppy love: The dogs who made headlines in 2026",
-   "summary": "At the end of each year, we traditionally look back at the trials and triumphs of humankind. But what about man's best friend? How was 2026 for our four-legged companions? FRANCE 24's Solange Mougin looks back at some of the year's most heartwarming dog stories.",
-   "link": "https://www.france24.com/en/video/20261231-puppy-love-the-dogs-who-made-headlines-in-2026",
-   "source": "France 24",
-   "published": "2026-12-31T14:52:02Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T14:48:18Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T12:33:17Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
@@ -421,15 +511,6 @@
    "category": "economy"
   },
   {
-   "title": "Wall Street's last test of 2026",
-   "summary": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
-   "link": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T11:22:00Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
    "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
@@ -439,15 +520,6 @@
    "category": "conflict"
   },
   {
-   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-   "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T11:08:35Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "US housing market is in a slump – and next year might not be much better",
    "summary": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The housing market was looking up at the beginning of 2026. Mortgage rates were…",
    "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
@@ -455,24 +527,6 @@
    "published": "2026-12-31T11:00:48Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T10:52:37Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
-   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2026-12-31T10:26:02Z",
-   "region": "Africa",
-   "category": "news"
   },
   {
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -520,24 +574,6 @@
    "category": "economy"
   },
   {
-   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T06:00:01Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
-   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-   "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T03:26:20Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -545,15 +581,6 @@
    "published": "2026-12-31T01:52:39Z",
    "region": "Asia-Pacific",
    "category": "conflict"
-  },
-  {
-   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-31T00:07:05Z",
-   "region": "Europe",
-   "category": "economy"
   },
   {
    "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
@@ -589,15 +616,6 @@
    "source": "The Guardian Economics",
    "published": "2026-12-30T17:00:09Z",
    "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "published": "2026-12-30T16:27:31Z",
-   "region": "Global",
    "category": "economy"
   },
   {
@@ -707,15 +725,6 @@
    "published": "2026-12-30T08:00:15Z",
    "region": "Middle East",
    "category": "economy"
-  },
-  {
-   "title": "By attacking Cuba, what is Trump trying to achieve?",
-   "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
-   "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-29T21:04:00Z",
-   "region": "Americas",
-   "category": "conflict"
   },
   {
    "title": "5 global economic risks in 2027",
