@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:38:12Z",
+ "updatedAt": "2027-01-01T22:41:51Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -17,103 +17,319 @@
  "count": 78,
  "items": [
   {
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2027-01-01T16:37:30Z",
+   "published": "2027-01-01T22:20:53Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+   "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+   "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+   "source": "France 24",
+   "published": "2027-01-01T21:59:01Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western…",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "source": "The Guardian World",
+   "published": "2027-01-01T21:59:00Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House…",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "source": "The Guardian World",
+   "published": "2027-01-01T21:56:51Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+   "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+   "source": "The Guardian World",
+   "published": "2027-01-01T21:54:17Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Chinese astronauts ring in 2027 from orbit",
-   "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+   "title": "Several injured after truck explodes in New York",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-01T16:30:47Z",
-   "region": "Asia-Pacific",
+   "published": "2027-01-01T21:49:52Z",
+   "region": "Global",
    "category": "news"
   },
   {
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "published": "2027-01-01T16:22:45Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
-   "summary": "New Year’s Day racing meet at Cheltenham cancelled as southern England and Wales hit with heavy snow Weather warnings for ice have been issued across large parts of the UK after snow and heavy rain caused widespread disruption in southern Wales and central England. Drivers were stranded on roads…",
-   "link": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-   "source": "The Guardian World",
-   "published": "2027-01-01T16:18:14Z",
-   "region": "Europe",
+   "published": "2027-01-01T21:48:47Z",
+   "region": "Global",
    "category": "news"
   },
   {
-   "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
-   "summary": "UK stargazers could be treated to spectacular display in the early hours, with little interference from moonlight While many people will have welcomed in 2027 with rockets, sparklers and Roman candles, nature’s fireworks promise their own display with the Quadrantid meteor shower peaking on Sunday…",
-   "link": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
-   "source": "The Guardian World",
-   "published": "2027-01-01T16:03:57Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-   "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-   "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+   "title": "New year storm hits California",
+   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-01T16:00:13Z",
-   "region": "Americas",
+   "published": "2027-01-01T21:46:06Z",
+   "region": "Global",
    "category": "news"
   },
   {
-   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
    "source": "The Guardian World",
-   "published": "2027-01-01T15:56:35Z",
-   "region": "Middle East",
-   "category": "conflict"
+   "published": "2027-01-01T21:32:45Z",
+   "region": "Global",
+   "category": "news"
   },
   {
-   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-   "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-   "source": "The Guardian World",
-   "published": "2027-01-01T15:49:49Z",
+   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+   "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for…",
+   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+   "source": "France 24",
+   "published": "2027-01-01T21:31:53Z",
    "region": "Africa",
    "category": "conflict"
   },
   {
-   "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-   "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+   "title": "French police investigate new year explosion that injured dozens",
+   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-01T15:48:31Z",
+   "published": "2027-01-01T21:27:54Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+   "source": "The Guardian World",
+   "published": "2027-01-01T21:20:29Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "source": "CNBC World",
+   "published": "2027-01-01T21:01:48Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T20:52:08Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T20:41:10Z",
+   "region": "Global",
+   "category": "conflict"
+  },
+  {
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T20:38:39Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+   "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T20:18:34Z",
+   "region": "Middle East",
+   "category": "news"
+  },
+  {
+   "title": "Murder of 9-year-old Roma girl shocks Hungary",
+   "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
+   "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2027-01-01T20:03:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Thousands take part in Dutch new year dive into sea",
+   "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T20:00:43Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+   "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T19:59:05Z",
+   "region": "Africa",
+   "category": "conflict"
+  },
+  {
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T19:52:32Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "California starts new year drenched by powerful winter storm",
+   "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+   "source": "The Guardian World",
+   "published": "2027-01-01T19:29:08Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T19:23:44Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+   "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+   "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T19:15:02Z",
    "region": "Americas",
    "category": "news"
   },
   {
-   "title": "Kashmiri man mourns 28 family members killed in avalanche",
-   "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T15:42:13Z",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties…",
+   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "source": "The Guardian World",
+   "published": "2027-01-01T18:28:40Z",
    "region": "Asia-Pacific",
    "category": "conflict"
   },
   {
-   "title": "Cuba’s Castro makes first address since US attack",
-   "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T15:30:23Z",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T18:18:02Z",
    "region": "Americas",
    "category": "conflict"
+  },
+  {
+   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+   "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of…",
+   "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+   "source": "France 24",
+   "published": "2027-01-01T18:02:14Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Virginia governor declares state of emergency to tackle cyber threats",
+   "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+   "source": "The Guardian World",
+   "published": "2027-01-01T17:41:06Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T17:37:50Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T17:12:38Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+   "summary": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m…",
+   "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+   "source": "The Guardian World",
+   "published": "2027-01-01T17:06:05Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Russia, Ukraine accuse each other of ceasefire violations",
+   "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000…",
+   "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+   "source": "France 24",
+   "published": "2027-01-01T16:50:24Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Uk enforces \"smoke-free generation\" law",
+   "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act…",
+   "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+   "source": "France 24",
+   "published": "2027-01-01T16:48:56Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Macron delivers his final New Year's address ahead of departure this spring",
+   "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+   "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+   "source": "France 24",
+   "published": "2027-01-01T16:41:20Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Europe's crucial elections: What to expect in 2027",
+   "summary": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
+   "link": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2027-01-01T16:14:00Z",
+   "region": "Europe",
+   "category": "news"
   },
   {
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -122,24 +338,6 @@
    "source": "BBC World",
    "published": "2027-01-01T15:21:46Z",
    "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-   "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as his best man. The Reform UK leader invited…",
-   "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-   "source": "The Guardian World",
-   "published": "2027-01-01T15:21:39Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Tens of thousands rally in Istanbul in support of Palestine",
-   "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T15:14:24Z",
-   "region": "Middle East",
    "category": "conflict"
   },
   {
@@ -161,138 +359,12 @@
    "category": "economy"
   },
   {
-   "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
-   "summary": "Chief justice of US supreme court also warns of ‘inappropriate political influence’ in his year-end report The chief justice of the US supreme court has warned of the dangers of threats to judges on America’s highest legal body in an end-of-year message. Chief Justice John Roberts wrote that while…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
-   "source": "The Guardian World",
-   "published": "2027-01-01T15:01:16Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI…",
-   "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-   "source": "The Guardian World",
-   "published": "2027-01-01T15:00:22Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to…",
-   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-   "source": "The Guardian World",
-   "published": "2027-01-01T14:59:02Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-   "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T14:57:25Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-   "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T14:51:36Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
-   "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-   "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T14:47:35Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-   "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
-   "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T14:39:55Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
-   "summary": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. National grid operator Enedis said it was racing to restore power to close to half a million households.",
+   "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+   "summary": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households.",
    "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
    "source": "France 24",
    "published": "2027-01-01T14:39:32Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
-   "summary": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
-   "link": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-   "source": "France 24",
-   "published": "2027-01-01T14:33:31Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Hundreds of people in Birmingham attend fake NYE fireworks – for third year",
-   "summary": "Despite explicit warnings from the council that no display was planned, crowds gathered in Centenary Square As predictable as the clock striking midnight, hundreds of people have been tricked into attending a non-existent New Year’s Eve fireworks display in Birmingham – for the third year running…",
-   "link": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
-   "source": "The Guardian World",
-   "published": "2027-01-01T14:33:03Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-   "summary": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
-   "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-   "source": "France 24",
-   "published": "2027-01-01T13:34:34Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T13:10:09Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Powerful storm batters California",
-   "summary": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25…",
-   "link": "https://www.france24.com/en/powerful-storm-batters-california",
-   "source": "France 24",
-   "published": "2027-01-01T13:06:55Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Trump raises Castro family on Cuba",
-   "summary": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what…",
-   "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-   "source": "France 24",
-   "published": "2027-01-01T13:03:19Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "2026 in Review: The year's best sports moments",
-   "summary": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026",
-   "link": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
-   "source": "France 24",
-   "published": "2027-01-01T12:46:27Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -302,15 +374,6 @@
    "source": "NPR World",
    "published": "2027-01-01T12:23:19Z",
    "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-   "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
-   "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T12:16:53Z",
-   "region": "Global",
    "category": "conflict"
   },
   {
@@ -332,24 +395,6 @@
    "category": "news"
   },
   {
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-   "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T11:47:07Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Six civilians killed in Ukraine truce",
-   "summary": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more…",
-   "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-   "source": "France 24",
-   "published": "2027-01-01T11:44:04Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
    "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -357,15 +402,6 @@
    "published": "2027-01-01T10:43:50Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T10:41:37Z",
-   "region": "Americas",
-   "category": "news"
   },
   {
    "title": "Energy bills are soaring - here are four things you can do",
@@ -411,15 +447,6 @@
    "published": "2027-01-01T06:18:08Z",
    "region": "Europe",
    "category": "economy"
-  },
-  {
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T06:13:43Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
@@ -539,15 +566,6 @@
    "category": "conflict"
   },
   {
-   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-   "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T17:37:44Z",
-   "region": "Global",
-   "category": "economy"
-  },
-  {
    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
@@ -629,6 +647,15 @@
    "category": "news"
   },
   {
+   "title": "Honoring the team behind NPR's Morning Edition in 2026",
+   "summary": "NPR's A Martínez gives a year-end shoutout to the people who bring Morning Edition to listeners every day.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
+   "source": "NPR World",
+   "published": "2026-12-31T09:47:56Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
    "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
    "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers…",
    "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
@@ -671,33 +698,6 @@
    "source": "DW World",
    "published": "2026-12-30T16:04:00Z",
    "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "India's astrologers losing customers to AI apps",
-   "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
-   "link": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-30T15:14:00Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "African states condemn US strikes on Cuba",
-   "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
-   "link": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-30T13:29:00Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "source": "NPR World",
-   "published": "2026-12-30T12:46:19Z",
-   "region": "Americas",
    "category": "conflict"
   },
   {
