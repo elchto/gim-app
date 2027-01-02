@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:41:51Z",
+ "updatedAt": "2027-01-02T03:25:19Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -16,6 +16,213 @@
  ],
  "count": 78,
  "items": [
+  {
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+   "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he…",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "source": "The Guardian World",
+   "published": "2027-01-02T03:00:24Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T02:47:19Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T02:43:38Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "US and Israel launch strikes on Iran",
+   "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+   "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+   "source": "France 24",
+   "published": "2027-01-02T02:29:23Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "source": "The Guardian World",
+   "published": "2027-01-02T02:24:40Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and…",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "source": "The Guardian World",
+   "published": "2027-01-02T02:14:50Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T02:06:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+   "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
+   "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+   "source": "France 24",
+   "published": "2027-01-02T02:04:40Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across…",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "source": "The Guardian World",
+   "published": "2027-01-02T01:52:09Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "source": "CNBC World",
+   "published": "2027-01-02T01:47:44Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T01:30:16Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T01:29:08Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "California hit by flash floods on New Year’s Day",
+   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T01:07:09Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
+   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T00:55:24Z",
+   "region": "Africa",
+   "category": "news"
+  },
+  {
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major…",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "source": "The Guardian World",
+   "published": "2027-01-02T00:30:16Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T00:24:43Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "source": "The Guardian World",
+   "published": "2027-01-02T00:17:54Z",
+   "region": "Global",
+   "category": "news"
+  },
+  {
+   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+   "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T00:00:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "source": "NPR World",
+   "published": "2027-01-01T23:48:46Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-01T23:42:46Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Avalanches kill dozens in the Indian Himalayas",
+   "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+   "source": "NPR World",
+   "published": "2027-01-01T23:13:48Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves…",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "source": "The Guardian World",
+   "published": "2027-01-01T22:48:52Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+   "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+   "source": "NPR World",
+   "published": "2027-01-01T22:42:49Z",
+   "region": "Europe",
+   "category": "news"
+  },
   {
    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -44,29 +251,11 @@
    "category": "conflict"
   },
   {
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "source": "The Guardian World",
-   "published": "2027-01-01T21:56:51Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
    "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer…",
    "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
    "source": "The Guardian World",
    "published": "2027-01-01T21:54:17Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Several injured after truck explodes in New York",
-   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T21:49:52Z",
    "region": "Global",
    "category": "news"
   },
@@ -80,24 +269,6 @@
    "category": "news"
   },
   {
-   "title": "New year storm hits California",
-   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T21:46:06Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-   "source": "The Guardian World",
-   "published": "2027-01-01T21:32:45Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "DR Congo and rebel alliance agree to month-long ceasefire",
    "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for…",
    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
@@ -107,48 +278,12 @@
    "category": "conflict"
   },
   {
-   "title": "French police investigate new year explosion that injured dozens",
-   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T21:27:54Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-   "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-   "source": "The Guardian World",
-   "published": "2027-01-01T21:20:29Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
    "source": "CNBC World",
    "published": "2027-01-01T21:01:48Z",
    "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T20:52:08Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T20:41:10Z",
-   "region": "Global",
    "category": "conflict"
   },
   {
@@ -161,15 +296,6 @@
    "category": "news"
   },
   {
-   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-   "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T20:18:34Z",
-   "region": "Middle East",
-   "category": "news"
-  },
-  {
    "title": "Murder of 9-year-old Roma girl shocks Hungary",
    "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
    "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
@@ -179,24 +305,6 @@
    "category": "news"
   },
   {
-   "title": "Thousands take part in Dutch new year dive into sea",
-   "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T20:00:43Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T19:59:05Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
    "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
    "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
@@ -204,42 +312,6 @@
    "published": "2027-01-01T19:52:32Z",
    "region": "Global",
    "category": "news"
-  },
-  {
-   "title": "California starts new year drenched by powerful winter storm",
-   "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-   "source": "The Guardian World",
-   "published": "2027-01-01T19:29:08Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-   "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T19:23:44Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-   "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
-   "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T19:15:02Z",
-   "region": "Americas",
-   "category": "news"
-  },
-  {
-   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-   "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "source": "The Guardian World",
-   "published": "2027-01-01T18:28:40Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
   },
   {
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -260,15 +332,6 @@
    "category": "news"
   },
   {
-   "title": "Virginia governor declares state of emergency to tackle cyber threats",
-   "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-   "source": "The Guardian World",
-   "published": "2027-01-01T17:41:06Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
@@ -285,15 +348,6 @@
    "published": "2027-01-01T17:12:38Z",
    "region": "Americas",
    "category": "conflict"
-  },
-  {
-   "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-   "summary": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m…",
-   "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-   "source": "The Guardian World",
-   "published": "2027-01-01T17:06:05Z",
-   "region": "Europe",
-   "category": "news"
   },
   {
    "title": "Russia, Ukraine accuse each other of ceasefire violations",
@@ -350,24 +404,6 @@
    "category": "news"
   },
   {
-   "title": "Trump escalates trade war with Canada over vehicle tariffs",
-   "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
-   "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-   "source": "France 24",
-   "published": "2027-01-01T15:07:29Z",
-   "region": "Americas",
-   "category": "economy"
-  },
-  {
-   "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
-   "summary": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households.",
-   "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-   "source": "France 24",
-   "published": "2027-01-01T14:39:32Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
    "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
    "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -420,15 +456,6 @@
    "published": "2027-01-01T08:59:50Z",
    "region": "Global",
    "category": "economy"
-  },
-  {
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "source": "CNBC World",
-   "published": "2027-01-01T08:05:30Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "Why it's getting easier to end your subscriptions",
@@ -629,30 +656,12 @@
    "category": "economy"
   },
   {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "source": "NPR World",
-   "published": "2026-12-31T09:56:52Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
    "summary": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.",
    "link": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2026-12-31T09:48:00Z",
    "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Honoring the team behind NPR's Morning Edition in 2026",
-   "summary": "NPR's A Martínez gives a year-end shoutout to the people who bring Morning Edition to listeners every day.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
-   "source": "NPR World",
-   "published": "2026-12-31T09:47:56Z",
-   "region": "Global",
    "category": "news"
   },
   {
@@ -672,15 +681,6 @@
    "published": "2026-12-30T21:20:02Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "source": "NPR World",
-   "published": "2026-12-30T17:31:40Z",
-   "region": "Middle East",
-   "category": "news"
   },
   {
    "title": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
