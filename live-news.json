@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:25:19Z",
+ "updatedAt": "2027-01-02T11:24:19Z",
  "sources": [
   "BBC World",
   "BBC Business",
@@ -17,165 +17,390 @@
  "count": 78,
  "items": [
   {
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
-   "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he…",
-   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "source": "The Guardian World",
-   "published": "2027-01-02T03:00:24Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T02:47:19Z",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "source": "CNBC World",
+   "published": "2027-01-02T11:23:56Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
-   "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "title": "Why have the US and Israel launched fresh strikes on Iran?",
+   "summary": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
+   "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T11:15:04Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T11:13:58Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+   "summary": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the early 2000s, the weapon was dropped on an Iranian island on Saturday, marking only its second use in combat after a 2017…",
+   "link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+   "source": "France 24",
+   "published": "2027-01-02T11:05:05Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel",
+   "summary": "Paymon Azmoudeh, specialist in Middle Eastern geopolitical, governance and civil society issues, gives us more.",
+   "link": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel",
+   "source": "France 24",
+   "published": "2027-01-02T11:03:28Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "America’s military supremacy is exposing the limits of its power",
+   "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-02T02:43:38Z",
-   "region": "Global",
+   "published": "2027-01-02T11:02:26Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+   "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted…",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "source": "The Guardian World",
+   "published": "2027-01-02T11:01:01Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+   "summary": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says When Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a rightwing remake of the US’s laws. Instead…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+   "source": "The Guardian World",
+   "published": "2027-01-02T11:00:47Z",
+   "region": "Americas",
    "category": "news"
   },
   {
-   "title": "US and Israel launch strikes on Iran",
-   "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
-   "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-   "source": "France 24",
-   "published": "2027-01-02T02:29:23Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+   "summary": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations Doctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately whole organs for infants and babies born with…",
+   "link": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
    "source": "The Guardian World",
-   "published": "2027-01-02T02:24:40Z",
+   "published": "2027-01-02T11:00:46Z",
    "region": "Americas",
-   "category": "conflict"
+   "category": "news"
   },
   {
-   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "source": "The Guardian World",
-   "published": "2027-01-02T02:14:50Z",
+   "title": "Israel and the United States launched joint strikes against Iran",
+   "summary": "Ershad Alijani, observers journalist for France 24, joins us on set.",
+   "link": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
+   "source": "France 24",
+   "published": "2027-01-02T10:59:19Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-   "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "published": "2027-01-02T10:51:56Z",
+   "region": "Middle East",
+   "category": "economy"
+  },
+  {
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-02T02:06:00Z",
+   "published": "2027-01-02T10:43:57Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
+   "summary": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai.",
+   "link": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
+   "source": "France 24",
+   "published": "2027-01-02T10:42:26Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "source": "CNBC World",
+   "published": "2027-01-02T10:42:00Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+   "summary": "Inzamam Rashid is live from Dubai.",
+   "link": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+   "source": "France 24",
+   "published": "2027-01-02T10:36:45Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Middle East: US and Israel target Iran's leadership in overnight strikes",
+   "summary": "Israel and the United States launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy. Peter O’Brien brings us the latest.",
+   "link": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
+   "source": "France 24",
+   "published": "2027-01-02T10:32:58Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+   "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "source": "CNBC World",
+   "published": "2027-01-02T10:28:23Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Iran war reignited with new strikes from US and Israel",
+   "summary": "Sina Azodi, Director of the Middle East Studies program at George Washington University, is our guest.",
+   "link": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+   "source": "France 24",
+   "published": "2027-01-02T10:19:49Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "US and Israel target Iran's leadership in overnight strikes relaunching war",
+   "summary": "Shirli Sitbon shares her analysis.",
+   "link": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
+   "source": "France 24",
+   "published": "2027-01-02T10:16:56Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+   "summary": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures show Drivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows. As the 12 days of Christmas count down, evidence has emerged…",
+   "link": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "source": "The Guardian World",
+   "published": "2027-01-02T10:00:46Z",
    "region": "Europe",
    "category": "news"
   },
   {
-   "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-   "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
-   "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-   "source": "France 24",
-   "published": "2027-01-02T02:04:40Z",
+   "title": "As US, Israel resume strikes on Iran, what happens next?",
+   "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+   "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T10:00:45Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across…",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "summary": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before…",
+   "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
    "source": "The Guardian World",
-   "published": "2027-01-02T01:52:09Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "source": "CNBC World",
-   "published": "2027-01-02T01:47:44Z",
+   "published": "2027-01-02T09:56:52Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-02T01:30:16Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T01:29:08Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "California hit by flash floods on New Year’s Day",
-   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T01:07:09Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Uganda’s Mount Elgon families fight to keep their land",
-   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-   "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-02T00:55:24Z",
-   "region": "Africa",
-   "category": "news"
-  },
-  {
-   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-   "source": "The Guardian World",
-   "published": "2027-01-02T00:30:16Z",
+   "published": "2027-01-02T09:48:13Z",
    "region": "Americas",
    "category": "conflict"
   },
   {
-   "title": "Explosions reported in Tel Aviv and Jerusalem",
-   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-02T00:24:43Z",
+   "published": "2027-01-02T09:43:48Z",
    "region": "Middle East",
    "category": "conflict"
   },
   {
-   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
-   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-   "source": "The Guardian World",
-   "published": "2027-01-02T00:17:54Z",
+   "title": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+   "summary": "One of two people injured by falling debris from a missile interception in Jerusalem was in serious condition on Saturday, Israel’s rescue services said. Noga Tarnopolsky has more.",
+   "link": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
+   "source": "France 24",
+   "published": "2027-01-02T09:41:07Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Brighton vs Manchester United LIVE: Premier League",
+   "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+   "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T09:32:50Z",
    "region": "Global",
    "category": "news"
   },
   {
-   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-   "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
-   "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
    "source": "Al Jazeera",
-   "published": "2027-01-02T00:00:00Z",
+   "published": "2027-01-02T09:03:12Z",
    "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "source": "The Guardian World",
+   "published": "2027-01-02T09:01:35Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+   "summary": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business…",
+   "link": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+   "source": "The Guardian World",
+   "published": "2027-01-02T09:00:43Z",
+   "region": "Europe",
+   "category": "economy"
+  },
+  {
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+   "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:57:50Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+   "summary": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+   "link": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2027-01-02T08:52:00Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:48:47Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+   "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T08:45:58Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries…",
+   "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "source": "The Guardian World",
+   "published": "2027-01-02T08:00:45Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T06:53:12Z",
+   "region": "Middle East",
+   "category": "conflict"
+  },
+  {
+   "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+   "summary": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an increasingly polarised society. Scott Green, of…",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+   "source": "The Guardian World",
+   "published": "2027-01-02T06:42:20Z",
+   "region": "Europe",
+   "category": "news"
+  },
+  {
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T06:01:22Z",
+   "region": "Europe",
+   "category": "conflict"
+  },
+  {
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+   "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "source": "CNBC World",
+   "published": "2027-01-02T05:01:01Z",
+   "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+   "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "source": "NPR World",
+   "published": "2027-01-02T03:38:24Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T03:28:53Z",
+   "region": "Americas",
+   "category": "conflict"
+  },
+  {
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T02:33:52Z",
+   "region": "Asia-Pacific",
+   "category": "news"
+  },
+  {
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+   "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T01:47:25Z",
+   "region": "Americas",
+   "category": "news"
+  },
+  {
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+   "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T01:07:52Z",
+   "region": "Global",
    "category": "conflict"
   },
   {
@@ -188,15 +413,6 @@
    "category": "conflict"
   },
   {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T23:42:46Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
    "title": "Avalanches kill dozens in the Indian Himalayas",
    "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
    "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
@@ -204,15 +420,6 @@
    "published": "2027-01-01T23:13:48Z",
    "region": "Asia-Pacific",
    "category": "news"
-  },
-  {
-   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-   "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "source": "The Guardian World",
-   "published": "2027-01-01T22:48:52Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
@@ -224,60 +431,6 @@
    "category": "news"
   },
   {
-   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T22:20:53Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
-   "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-   "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
-   "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-   "source": "France 24",
-   "published": "2027-01-01T21:59:01Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
-   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western…",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
-   "source": "The Guardian World",
-   "published": "2027-01-01T21:59:00Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-   "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-   "source": "The Guardian World",
-   "published": "2027-01-01T21:54:17Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T21:48:47Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
-   "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for…",
-   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
-   "source": "France 24",
-   "published": "2027-01-01T21:31:53Z",
-   "region": "Africa",
-   "category": "conflict"
-  },
-  {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
@@ -285,15 +438,6 @@
    "published": "2027-01-01T21:01:48Z",
    "region": "Middle East",
    "category": "conflict"
-  },
-  {
-   "title": "Truck explosion in New York City injures eight people",
-   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T20:38:39Z",
-   "region": "Global",
-   "category": "news"
   },
   {
    "title": "Murder of 9-year-old Roma girl shocks Hungary",
@@ -305,101 +449,11 @@
    "category": "news"
   },
   {
-   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
-   "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T19:52:32Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T18:18:02Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-   "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of…",
-   "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-   "source": "France 24",
-   "published": "2027-01-01T18:02:14Z",
-   "region": "Asia-Pacific",
-   "category": "news"
-  },
-  {
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T17:37:50Z",
-   "region": "Global",
-   "category": "news"
-  },
-  {
-   "title": "Inside Havana shipyard targeted by US strikes",
-   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T17:12:38Z",
-   "region": "Americas",
-   "category": "conflict"
-  },
-  {
-   "title": "Russia, Ukraine accuse each other of ceasefire violations",
-   "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000…",
-   "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-   "source": "France 24",
-   "published": "2027-01-01T16:50:24Z",
-   "region": "Europe",
-   "category": "conflict"
-  },
-  {
-   "title": "Uk enforces \"smoke-free generation\" law",
-   "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act…",
-   "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-   "source": "France 24",
-   "published": "2027-01-01T16:48:56Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "Macron delivers his final New Year's address ahead of departure this spring",
-   "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
-   "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-   "source": "France 24",
-   "published": "2027-01-01T16:41:20Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
    "title": "Europe's crucial elections: What to expect in 2027",
    "summary": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
    "link": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
    "source": "DW World",
    "published": "2027-01-01T16:14:00Z",
-   "region": "Europe",
-   "category": "news"
-  },
-  {
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "published": "2027-01-01T15:21:46Z",
-   "region": "Global",
-   "category": "conflict"
-  },
-  {
-   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as…",
-   "link": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-   "source": "France 24",
-   "published": "2027-01-01T15:08:50Z",
    "region": "Europe",
    "category": "news"
   },
@@ -455,6 +509,15 @@
    "source": "BBC Business",
    "published": "2027-01-01T08:59:50Z",
    "region": "Global",
+   "category": "economy"
+  },
+  {
+   "title": "US raises tariffs on Canadian vehicles, auto parts",
+   "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+   "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2027-01-01T08:37:00Z",
+   "region": "Americas",
    "category": "economy"
   },
   {
@@ -548,15 +611,6 @@
    "category": "conflict"
   },
   {
-   "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-   "summary": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T21:09:58Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
    "title": "Pakistan: Dozens killed as Baloch rebels target army post",
    "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
    "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
@@ -566,15 +620,6 @@
    "category": "conflict"
   },
   {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T20:07:56Z",
-   "region": "Middle East",
-   "category": "economy"
-  },
-  {
    "title": "India's space start-ups struggle to lift off commercially",
    "summary": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
    "link": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
@@ -582,15 +627,6 @@
    "published": "2026-12-31T18:22:00Z",
    "region": "Asia-Pacific",
    "category": "news"
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "source": "CNBC World",
-   "published": "2026-12-31T17:45:33Z",
-   "region": "Middle East",
-   "category": "conflict"
   },
   {
    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
@@ -638,15 +674,6 @@
    "category": "news"
   },
   {
-   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-   "source": "NPR World",
-   "published": "2026-12-31T11:13:35Z",
-   "region": "Asia-Pacific",
-   "category": "conflict"
-  },
-  {
    "title": "US housing market is in a slump – and next year might not be much better",
    "summary": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The housing market was looking up at the beginning of 2026. Mortgage rates were…",
    "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
@@ -654,15 +681,6 @@
    "published": "2026-12-31T11:00:48Z",
    "region": "Americas",
    "category": "economy"
-  },
-  {
-   "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
-   "summary": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.",
-   "link": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-31T09:48:00Z",
-   "region": "Europe",
-   "category": "news"
   },
   {
    "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
@@ -692,30 +710,12 @@
    "category": "economy"
   },
   {
-   "title": "Emirati business women hit new record in 2026 ― despite gender bias",
-   "summary": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?",
-   "link": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
-   "source": "DW World",
-   "published": "2026-12-30T16:04:00Z",
-   "region": "Middle East",
-   "category": "conflict"
-  },
-  {
    "title": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
    "summary": "Polly Toynbee’s column on her generation’s good fortune and its legacy has provoked a wide range of responses To mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her generation has been . Born into Labour’s welfare state, the postwar generation benefited from a new…",
    "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
    "source": "The Guardian Economics",
    "published": "2026-12-30T12:10:13Z",
    "region": "Europe",
-   "category": "economy"
-  },
-  {
-   "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
-   "summary": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never got around to sending in her university applications. Instead, she started…",
-   "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
-   "source": "The Guardian Economics",
-   "published": "2026-12-30T11:00:18Z",
-   "region": "Global",
    "category": "economy"
   }
  ]
